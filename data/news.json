@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T03:54:05.242198Z",
+  "generatedAt": "2026-11-29T03:01:56.450956Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -81,6 +81,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "fbfcf56e67bbe252",
+      "publishedAt": "2026-11-25T18:59:13Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34930v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 44,
+      "title": {
+        "ko": "A gene informed benchmark for BioScoring of pathology foundation models",
+        "en": "A gene informed benchmark for BioScoring of pathology foundation models"
+      },
+      "summary": {
+        "ko": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embedd",
+        "en": "Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the reference. A sparse autoencoder splits the encoder's patch embedd"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "e653365b440ea301",
       "publishedAt": "2026-11-25T18:59:11Z",
       "source": "arXiv",
@@ -125,6 +147,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "3daf9c389bad927c",
+      "publishedAt": "2026-11-25T18:29:36Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34862v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 45,
+      "title": {
+        "ko": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+        "en": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding"
+      },
+      "summary": {
+        "ko": "We introduce BOP-Refer, the first benchmark for monocular 3D and 2D grounding of everyday and industrial objects sourced from 9 diverse BOP datasets. We pair images from these datasets with VLM-generated and human-verified referring expressions, and derive accurate ground-truth 3D and 2D bounding boxes of the referred objects from their 3D models and 6DoF pose annotations. Our systematic evaluation of 17 frontier VLMs across the major proprietary and open-",
+        "en": "We introduce BOP-Refer, the first benchmark for monocular 3D and 2D grounding of everyday and industrial objects sourced from 9 diverse BOP datasets. We pair images from these datasets with VLM-generated and human-verified referring expressions, and derive accurate ground-truth 3D and 2D bounding boxes of the referred objects from their 3D models and 6DoF pose annotations. Our systematic evaluation of 17 frontier VLMs across the major proprietary and open-"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "50f0b45bf5f82a35",
       "publishedAt": "2026-11-25T18:27:48Z",
       "source": "arXiv",
@@ -161,6 +205,28 @@
       "summary": {
         "ko": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from the teacher. We propose a targeted repair framework based on",
         "en": "Knowledge distillation enables the deployment of large language models through smaller student models, but the compression process can introduce regressions in trustworthiness even when downstream performance is preserved. Repairing such failures is challenging because the original distillation corpus is often unavailable, while direct preference optimization may alter capabilities inherited from the teacher. We propose a targeted repair framework based on"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c2e5e1cd925539e5",
+      "publishedAt": "2026-11-25T18:01:49Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34816v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Transferring Architecture as an Optimization Prior",
+        "en": "Transferring Architecture as an Optimization Prior"
+      },
+      "summary": {
+        "ko": "Initialization determines the optimization \"fate\" of a model, going far beyond just setting the scale of its weights. It establishes a fundamental initial geometry over the input data, dictating certain aspects such as which examples are considered close and which representations gradient descent will naturally refine first. In this paper, we view the initial geometry of a network as an optimization prior and ask whether a network can change its optimizati",
+        "en": "Initialization determines the optimization \"fate\" of a model, going far beyond just setting the scale of its weights. It establishes a fundamental initial geometry over the input data, dictating certain aspects such as which examples are considered close and which representations gradient descent will naturally refine first. In this paper, we view the initial geometry of a network as an optimization prior and ask whether a network can change its optimizati"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -323,6 +389,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "53a33e684a88d46a",
+      "publishedAt": "2026-11-25T16:25:19Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34646v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 44,
+      "title": {
+        "ko": "REE: A Scientific Research Entrance Exam for AI Agents",
+        "en": "REE: A Scientific Research Entrance Exam for AI Agents"
+      },
+      "summary": {
+        "ko": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100",
+        "en": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems and measure improvements over established scientific methods. We introduce REE (Research Entrance Exam), a benchmark that tests AI agents on scientific research. It consists of 100"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "ee78c13e958a35f0",
       "publishedAt": "2026-11-25T16:11:53Z",
       "source": "arXiv",
@@ -389,6 +477,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "58a627290feb8a3f",
+      "publishedAt": "2026-11-25T14:19:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34434v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 37,
+      "title": {
+        "ko": "Counting Classical Fullerenes VII: Arithmetic Unranking of Fullerene Isomers",
+        "en": "Counting Classical Fullerenes VII: Arithmetic Unranking of Fullerene Isomers"
+      },
+      "summary": {
+        "ko": "Given a vertex number $2m$ and a rank, we construct the corresponding ordinary fullerene as a planar adjacency list. Choosing the rank uniformly therefore samples ordinary isomorphism classes exactly from the vertex number alone. We select an integral period by counting lattice points on a quadratic level in polytopes with fixed facet directions. For a fixed positive semidefinite integral form on a box of radius $H$, with a linear term of coefficients $O(H",
+        "en": "Given a vertex number $2m$ and a rank, we construct the corresponding ordinary fullerene as a planar adjacency list. Choosing the rank uniformly therefore samples ordinary isomorphism classes exactly from the vertex number alone. We select an integral period by counting lattice points on a quadratic level in polytopes with fixed facet directions. For a fixed positive semidefinite integral form on a box of radius $H$, with a linear term of coefficients $O(H"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "45fe60381cb350ff",
       "publishedAt": "2026-11-25T14:13:16Z",
       "source": "arXiv",
@@ -433,6 +543,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "692ebe480ba06a31",
+      "publishedAt": "2026-11-25T13:03:16Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34317v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 39,
+      "title": {
+        "ko": "Generic bi-stochastic semigroups are flows",
+        "en": "Generic bi-stochastic semigroups are flows"
+      },
+      "summary": {
+        "ko": "We demonstrate genericity wrt. the weak polynomial topology of the space $\\mathrm{Aut}(X, μ)$ of invertible measure-preserving transformations within the space of bi-stochastic operators over $L^{2}(X, μ)$ for standard probability spaces $(X, μ)$. This improves upon the approximation and residuality results established by Brown [4] and Kim [26] (cf. also [16]). We make crucial use of a reformulation of the Birkhoff--von Neumann theorem [2, 43] due to Kim f",
+        "en": "We demonstrate genericity wrt. the weak polynomial topology of the space $\\mathrm{Aut}(X, μ)$ of invertible measure-preserving transformations within the space of bi-stochastic operators over $L^{2}(X, μ)$ for standard probability spaces $(X, μ)$. This improves upon the approximation and residuality results established by Brown [4] and Kim [26] (cf. also [16]). We make crucial use of a reformulation of the Birkhoff--von Neumann theorem [2, 43] due to Kim f"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "5eada6e2d12f0d9a",
       "publishedAt": "2026-11-25T13:00:07Z",
       "source": "arXiv",
@@ -469,6 +601,28 @@
       "summary": {
         "ko": "For a random Littlewood polynomial $q_n(z)=\\sum_{j=0}^{n-1}\\varepsilon_jz^j$ with independent Rademacher coefficients, let $S_n(θ)=|q_n(e^{iθ})|^2/n$ be its normalized angular intensity. Its positive moments $T_n^{(p)}=\\|q_n\\|_p^p/n^{p/2}$ form the moment profile of the intensity distribution under normalized arc measure on the unit circle. We prove a joint functional central limit theorem for this profile. For $p$ in a compact interval $K\\subset(0,\\infty)",
         "en": "For a random Littlewood polynomial $q_n(z)=\\sum_{j=0}^{n-1}\\varepsilon_jz^j$ with independent Rademacher coefficients, let $S_n(θ)=|q_n(e^{iθ})|^2/n$ be its normalized angular intensity. Its positive moments $T_n^{(p)}=\\|q_n\\|_p^p/n^{p/2}$ form the moment profile of the intensity distribution under normalized arc measure on the unit circle. We prove a joint functional central limit theorem for this profile. For $p$ in a compact interval $K\\subset(0,\\infty)"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2e51ed0d497f3376",
+      "publishedAt": "2026-11-25T12:57:02Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.34304v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "Converse comparison of $g$-expectations and uniqueness of generators of BSDEs: a novel approach and some sharp results",
+        "en": "Converse comparison of $g$-expectations and uniqueness of generators of BSDEs: a novel approach and some sharp results"
+      },
+      "summary": {
+        "ko": "This paper investigates inverse problems for backward stochastic differential equations (BSDEs), with a particular focus on the converse comparison theorem and the uniqueness of generators solely through the initial values of the corresponding solutions. To this end, we develop a forward-SDE representation approach that combines a contradiction argument with a representation of generators in terms of solutions to associated forward stochastic differential ",
+        "en": "This paper investigates inverse problems for backward stochastic differential equations (BSDEs), with a particular focus on the converse comparison theorem and the uniqueness of generators solely through the initial values of the corresponding solutions. To this end, we develop a forward-SDE representation approach that combines a contradiction argument with a representation of generators in terms of solutions to associated forward stochastic differential "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -645,6 +799,28 @@
       "summary": {
         "ko": "What does the topos of a higher-dimensional automaton know about its infinite behaviour that its language does not? We write partial HDAs with an infinite run as models of a geometric theory over an intuitionistic metatheory with no choice. The topos of a machine is that of sheaves on its prefixes. The label word of a prefix records the shape and acceptance bit of each cell with the ipomset of each step. Under unique choice these words give a geometric mor",
         "en": "What does the topos of a higher-dimensional automaton know about its infinite behaviour that its language does not? We write partial HDAs with an infinite run as models of a geometric theory over an intuitionistic metatheory with no choice. The topos of a machine is that of sheaves on its prefixes. The label word of a prefix records the shape and acceptance bit of each cell with the ipomset of each step. Under unique choice these words give a geometric mor"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "324a58cfc0cce280",
+      "publishedAt": "2026-11-25T05:02:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.33778v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "The Dolbeault geometric Langlands-type conjecture for smooth surfaces",
+        "en": "The Dolbeault geometric Langlands-type conjecture for smooth surfaces"
+      },
+      "summary": {
+        "ko": "Using a general theory of limit categories for symmetric stacks, we construct their semiorthogonal decompositions for moduli stacks of pure one-dimensional coherent sheaves on smooth surfaces with nef anti-canonical divisors. The components of these semiorthogonal decompositions are quasi-BPS categories associated with the corresponding local Calabi--Yau threefolds. By comparing these semiorthogonal decompositions with those of dg-categories of coherent sh",
+        "en": "Using a general theory of limit categories for symmetric stacks, we construct their semiorthogonal decompositions for moduli stacks of pure one-dimensional coherent sheaves on smooth surfaces with nef anti-canonical divisors. The components of these semiorthogonal decompositions are quasi-BPS categories associated with the corresponding local Calabi--Yau threefolds. By comparing these semiorthogonal decompositions with those of dg-categories of coherent sh"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Agentic Entity Resolution (ER) systems iteratively plan actions, retrieve evidence, revise hypotheses, and propose graph mutations. An erroneous identity hypothesis may condition later retrieval and produce apparent confirmation. This paper proposes a Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI)-informed authorization boundary between evidence available for agent reasoning and evidence eligible to authorize persistent identity",
         "en": "Agentic Entity Resolution (ER) systems iteratively plan actions, retrieve evidence, revise hypotheses, and propose graph mutations. An erroneous identity hypothesis may condition later retrieval and produce apparent confirmation. This paper proposes a Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI)-informed authorization boundary between evidence available for agent reasoning and evidence eligible to authorize persistent identity"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6cb927f001331e97",
-      "publishedAt": "2026-10-27T15:12:22Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37388v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Para-Gaussian Approximations of Random Deep Neural Networks",
-        "en": "Para-Gaussian Approximations of Random Deep Neural Networks"
-      },
-      "summary": {
-        "ko": "It is known that randomly initialized neural networks have Gaussian behaviour in the $n\\to \\infty$ limit. Unfortunately, this approximation can be poor for finite $n$ and gets worse as one goes deeper into the network. In this work, we develop a more accurate approximation that is \\emph{slightly} non-Gaussian, which we call the para-Gaussian distribution and is constructed from the Hermite polynomials. We show how this para-Gaussian approximation can lead ",
-        "en": "It is known that randomly initialized neural networks have Gaussian behaviour in the $n\\to \\infty$ limit. Unfortunately, this approximation can be poor for finite $n$ and gets worse as one goes deeper into the network. In this work, we develop a more accurate approximation that is \\emph{slightly} non-Gaussian, which we call the para-Gaussian distribution and is constructed from the Hermite polynomials. We show how this para-Gaussian approximation can lead "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5fc0e98aa4422b42",
-      "publishedAt": "2026-10-27T15:02:29Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37370v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 70,
-      "title": {
-        "ko": "The Geometry of Manifold Learning: Singular foliations via Deep Learning models",
-        "en": "The Geometry of Manifold Learning: Singular foliations via Deep Learning models"
-      },
-      "summary": {
-        "ko": "Deep learning algorithms have become widely used and successful across a wide range of tasks. A key challenge is determining whether these algorithms truly capture the intrinsic geometry of their training data in order to better understand what they learn from data. In this theoretical work, we explore a new geometric structure defined on the data space by a trained neural network through the Data Information Matrix (DIM), a variation of the Fisher Informa",
-        "en": "Deep learning algorithms have become widely used and successful across a wide range of tasks. A key challenge is determining whether these algorithms truly capture the intrinsic geometry of their training data in order to better understand what they learn from data. In this theoretical work, we explore a new geometric structure defined on the data space by a trained neural network through the Data Information Matrix (DIM), a variation of the Fisher Informa"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1e3ebf94e41ebe19",
-      "publishedAt": "2026-10-27T15:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/retell-ai",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Retell uses OpenAI models to help power 100M monthly calls",
-        "en": "Retell uses OpenAI models to help power 100M monthly calls"
-      },
-      "summary": {
-        "ko": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-        "en": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f36588d4ae914191",
-      "publishedAt": "2026-10-27T14:33:14Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37320v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "The window process of slightly subcritical frozen percolation",
-        "en": "The window process of slightly subcritical frozen percolation"
-      },
-      "summary": {
-        "ko": "We study the frozen percolation model on the complete graph $K_n$, where each edge appears at rate~$1/n$ and connected components are destroyed by lightning strikes hitting vertices at rate $λ_n$ (thus the rate at which a connected component is destroyed is linear in its size). We focus on the slightly subcritical sub-regime of the self-organized critical (SOC) regime, assuming $(\\ln n)^{4/3}n^{-1/3} \\ll λ_n \\ll 1$. Our main object of study is the so-calle",
-        "en": "We study the frozen percolation model on the complete graph $K_n$, where each edge appears at rate~$1/n$ and connected components are destroyed by lightning strikes hitting vertices at rate $λ_n$ (thus the rate at which a connected component is destroyed is linear in its size). We focus on the slightly subcritical sub-regime of the self-organized critical (SOC) regime, assuming $(\\ln n)^{4/3}n^{-1/3} \\ll λ_n \\ll 1$. Our main object of study is the so-calle"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "687393fb1cf50fc6",
-      "publishedAt": "2026-10-27T14:08:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37281v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport",
-        "en": "RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport"
-      },
-      "summary": {
-        "ko": "Sequential recommendation predicts a user's next interaction from historical behavior. Recent LLM-based methods recast this task as generative recommendation and increasingly adopt reinforcement learning such as GRPO for post-training. However, these methods suffer from two limitations, namely credit-blind optimization, where a sequence-level reward is shared across all generated tokens, and collaborative-blind supervision, where each training signal is de",
-        "en": "Sequential recommendation predicts a user's next interaction from historical behavior. Recent LLM-based methods recast this task as generative recommendation and increasingly adopt reinforcement learning such as GRPO for post-training. However, these methods suffer from two limitations, namely credit-blind optimization, where a sequence-level reward is shared across all generated tokens, and collaborative-blind supervision, where each training signal is de"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f680968378df04e2",
-      "publishedAt": "2026-10-27T13:59:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37266v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Watermark Basins: Black-Box Detection of Distilled LLMs",
-        "en": "Watermark Basins: Black-Box Detection of Distilled LLMs"
-      },
-      "summary": {
-        "ko": "Proprietary language models and their reasoning traces are vulnerable to API-based distillation, where an adversary trains a student model on the teacher model's outputs. To obtain evidence of distillation, model providers can watermark the teacher's outputs, aiming to leave a radioactive signal in the student's outputs. Existing black-box detectors search for such radioactivity using token-level statistics of the suspect model's outputs. However, token-le",
-        "en": "Proprietary language models and their reasoning traces are vulnerable to API-based distillation, where an adversary trains a student model on the teacher model's outputs. To obtain evidence of distillation, model providers can watermark the teacher's outputs, aiming to leave a radioactive signal in the student's outputs. Existing black-box detectors search for such radioactivity using token-level statistics of the suspect model's outputs. However, token-le"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "006e800c98233f68",
-      "publishedAt": "2026-10-27T13:52:25Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37255v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Your Policy Is Secretly a Harness: The Decision Geometry of Agent Interfaces",
-        "en": "Your Policy Is Secretly a Harness: The Decision Geometry of Agent Interfaces"
-      },
-      "summary": {
-        "ko": "Language model agents are post-trained and deployed through a harness, the prompts, tools, and control logic that present a task to the model and execute its outputs. Harnesses are often revised and judged by how an already trained model performs under them, which assumes that what the model learned under one harness carries over to the next. We ask what a policy learns from its harness and what survives when the harness changes. Under KL-regularized contr",
-        "en": "Language model agents are post-trained and deployed through a harness, the prompts, tools, and control logic that present a task to the model and execute its outputs. Harnesses are often revised and judged by how an already trained model performs under them, which assumes that what the model learned under one harness carries over to the next. We ask what a policy learns from its harness and what survives when the harness changes. Under KL-regularized contr"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d2b3c127749566e8",
-      "publishedAt": "2026-10-27T13:42:48Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37237v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "GraphRAGProv: GraphRAG Meets How-Provenance",
-        "en": "GraphRAGProv: GraphRAG Meets How-Provenance"
-      },
-      "summary": {
-        "ko": "GraphRAG systems often use knowledge graphs to retrieve relevant context for an LLM that produces the final answer. That makes answers more inscrutable and therefore less appealing for domains where transparency is paramount. We present GraphRAGProv, an architecture that executes SPARQL queries over source-grounded RDF graphs to compute answers and their how-provenance polynomials. These polynomials record which statement occurrences were used and how they",
-        "en": "GraphRAG systems often use knowledge graphs to retrieve relevant context for an LLM that produces the final answer. That makes answers more inscrutable and therefore less appealing for domains where transparency is paramount. We present GraphRAGProv, an architecture that executes SPARQL queries over source-grounded RDF graphs to compute answers and their how-provenance polynomials. These polynomials record which statement occurrences were used and how they"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

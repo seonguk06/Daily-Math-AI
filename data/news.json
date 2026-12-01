@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:25:50.128712Z",
+  "generatedAt": "2026-12-01T10:54:11.039073Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -58,6 +58,314 @@
     }
   ],
   "articles": [
+    {
+      "id": "ab252292ce925c3f",
+      "publishedAt": "2026-11-30T18:54:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41888v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "The Emergence of Action Spaces in Reinforcement Learning",
+        "en": "The Emergence of Action Spaces in Reinforcement Learning"
+      },
+      "summary": {
+        "ko": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environment determines whether it can execute each value. We used t",
+        "en": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environment determines whether it can execute each value. We used t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "27a46af2a6d9ea15",
+      "publishedAt": "2026-11-30T18:27:01Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41820v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+        "en": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model"
+      },
+      "summary": {
+        "ko": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drive",
+        "en": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for particular problems. A single open-weight LLM, Qwen3.8-Flash-Next in its FP8 release without fine-tuning, is served with vLLM on four A100 80 GB GPUs and drive"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "70aea0a1336b25df",
+      "publishedAt": "2026-11-30T18:24:26Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41809v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 66,
+      "title": {
+        "ko": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+        "en": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design"
+      },
+      "summary": {
+        "ko": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-",
+        "en": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen, a multi-agent framework that brings this paradigm to physics-driven design, applied to multiscale materials. Agents formalize published mechanisms as category-"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "bf048d949ed81176",
+      "publishedAt": "2026-11-30T16:14:58Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41522v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "Can We Tell What GRPO Post-Training Added? A Cross-Scorer Study Across Math and Code",
+        "en": "Can We Tell What GRPO Post-Training Added? A Cross-Scorer Study Across Math and Code"
+      },
+      "summary": {
+        "ko": "Does the scorer change how much improvement we measure after Group Relative Policy Optimization (GRPO)? We train Qwen-2.5-7B-Instruct on math and code with five reward designs, then evaluate the same saved answers with different scorers. Pass@32 is the share of problems where a scorer accepts at least one of 32 answers. On math, all five scorers find gains of 28 to 33 percentage points. For any given checkpoint, their gain estimates differ by at most 1.1 p",
+        "en": "Does the scorer change how much improvement we measure after Group Relative Policy Optimization (GRPO)? We train Qwen-2.5-7B-Instruct on math and code with five reward designs, then evaluate the same saved answers with different scorers. Pass@32 is the share of problems where a scorer accepts at least one of 32 answers. On math, all five scorers find gains of 28 to 33 percentage points. For any given checkpoint, their gain estimates differ by at most 1.1 p"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0f959239c215d14c",
+      "publishedAt": "2026-11-30T15:14:15Z",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+      "category": "ai",
+      "kind": "article",
+      "score": 38,
+      "title": {
+        "ko": "Does Behavior Emerge From Beyond the Physical World?",
+        "en": "Does Behavior Emerge From Beyond the Physical World?"
+      },
+      "summary": {
+        "ko": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
+        "en": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcb",
+      "publishedAt": "2026-11-30T15:10:01Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      },
+      "summary": {
+        "ko": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "en": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d8208a813dc89423",
+      "publishedAt": "2026-11-30T14:49:41Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41323v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Derived algebraic cobordism and Chow motives over prisms",
+        "en": "Derived algebraic cobordism and Chow motives over prisms"
+      },
+      "summary": {
+        "ko": "We construct non-$\\mathbb{A}^1$-invariant derived algebraic cobordism for $\\infty$-categories equipped with a universal line datum and apply this construction to derived formal schemes over prisms. Over a perfect prism $(\\mathbb{A}_{\\inf R}, I_R)$, cotangent and relative tangential excisive approximations induce symmetric monoidal almost tilting equivalences between the arithmetic, prismatic, and tilted cobordism categories, as well as derived base-change ",
+        "en": "We construct non-$\\mathbb{A}^1$-invariant derived algebraic cobordism for $\\infty$-categories equipped with a universal line datum and apply this construction to derived formal schemes over prisms. Over a perfect prism $(\\mathbb{A}_{\\inf R}, I_R)$, cotangent and relative tangential excisive approximations induce symmetric monoidal almost tilting equivalences between the arithmetic, prismatic, and tilted cobordism categories, as well as derived base-change "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "08fba4038b5b168c",
+      "publishedAt": "2026-11-30T13:56:10Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "AutoFA: Towards Targeted AI Improvement",
+        "en": "AutoFA: Towards Targeted AI Improvement"
+      },
+      "summary": {
+        "ko": "AutoFA: Towards Targeted AI Improvement",
+        "en": "AutoFA: Towards Targeted AI Improvement"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "6ce4b169d3102a81",
+      "publishedAt": "2026-11-30T13:52:32Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41211v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "A simple proof of the Slicing Theorem via Gaussian transport",
+        "en": "A simple proof of the Slicing Theorem via Gaussian transport"
+      },
+      "summary": {
+        "ko": "We give a simple short proof of Bourgain's Slicing Problem, resolved by Klartag and Lehec, by using optimal transport from the Gaussian measure. Our argument yields the (non-sharp) explicit bound $L_μ < 1$ for the isotropic constant of any even log-concave measure $μ$, and $L_K < \\sqrt{2}/e$ for any convex body $K$. The proof is entirely self-contained, and does not use any tools from asymptotic geometric analysis such as (reverse) Blaschke-Santaló, (rever",
+        "en": "We give a simple short proof of Bourgain's Slicing Problem, resolved by Klartag and Lehec, by using optimal transport from the Gaussian measure. Our argument yields the (non-sharp) explicit bound $L_μ < 1$ for the isotropic constant of any even log-concave measure $μ$, and $L_K < \\sqrt{2}/e$ for any convex body $K$. The proof is entirely self-contained, and does not use any tools from asymptotic geometric analysis such as (reverse) Blaschke-Santaló, (rever"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "670efe4adbcf9654",
+      "publishedAt": "2026-11-30T13:41:29Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41187v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Zariski geometry in topological fields",
+        "en": "Zariski geometry in topological fields"
+      },
+      "summary": {
+        "ko": "We extend an old result of Ritt to all non-discrete algebraically closed V-topological fields, using model-theoretic methods.",
+        "en": "We extend an old result of Ritt to all non-discrete algebraically closed V-topological fields, using model-theoretic methods."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4fbd6baf78dccf7e",
+      "publishedAt": "2026-11-30T13:10:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2611.41136v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Krull dimension is a Fourier--Mukai invariant",
+        "en": "Krull dimension is a Fourier--Mukai invariant"
+      },
+      "summary": {
+        "ko": "We prove that Krull dimension is invariant under Fourier--Mukai partnerships between algebraic spaces which are proper over an arbitrary field. The key step is showing that Fourier--Mukai partners have the same set of depths at closed points. We also show that Fourier--Mukai partners have matching connected components of the same Krull dimension. Moreover, if one of the partners is Cohen--Macaulay, then so is the other. In addition, we prove the relative v",
+        "en": "We prove that Krull dimension is invariant under Fourier--Mukai partnerships between algebraic spaces which are proper over an arbitrary field. The key step is showing that Fourier--Mukai partners have the same set of depths at closed points. We also show that Fourier--Mukai partners have matching connected components of the same Krull dimension. Moreover, if one of the partners is Cohen--Macaulay, then so is the other. In addition, we prove the relative v"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "6852b0c2f6764cdd",
+      "publishedAt": "2026-11-30T11:16:32Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Edge AI in wonderland",
+        "en": "Edge AI in wonderland"
+      },
+      "summary": {
+        "ko": "Edge AI in wonderland",
+        "en": "Edge AI in wonderland"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c342853d324ffd16",
+      "publishedAt": "2026-11-30T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "Netomi unlocks the agentic web for the enterprise",
+        "en": "Netomi unlocks the agentic web for the enterprise"
+      },
+      "summary": {
+        "ko": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "en": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ed36a6f663ddfbb0",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "People must remain in control of the future",
+        "en": "People must remain in control of the future"
+      },
+      "summary": {
+        "ko": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "en": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "a734da9d3a1d8760",
       "publishedAt": "2026-11-26T11:37:17Z",
@@ -7663,314 +7971,6 @@
       "summary": {
         "ko": "Kellerhals, Krebs, Nichterlein, and Schmid introduced the optimization problem Tree in Binary Tree (TBT), where, given a tree $T$, the task is to find a binary tree $S^*$ with $V(T)=V(S^*)$ that minimizes $\\sum_{uv\\in E(T)} \\operatorname{dist}_{S^*}(u,v)$. They also introduced the variant Tree in Binary Tree With Steiner Nodes (TBT-SN), where the condition $V(T)=V(S^*)$ is relaxed to $V(T)\\subseteq V(S^*)$. We give a simple linear-time $\\frac{8}{3}$-approx",
         "en": "Kellerhals, Krebs, Nichterlein, and Schmid introduced the optimization problem Tree in Binary Tree (TBT), where, given a tree $T$, the task is to find a binary tree $S^*$ with $V(T)=V(S^*)$ that minimizes $\\sum_{uv\\in E(T)} \\operatorname{dist}_{S^*}(u,v)$. They also introduced the variant Tree in Binary Tree With Steiner Nodes (TBT-SN), where the condition $V(T)=V(S^*)$ is relaxed to $V(T)\\subseteq V(S^*)$. We give a simple linear-time $\\frac{8}{3}$-approx"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e52c52626111e47b",
-      "publishedAt": "2026-10-29T11:34:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39856v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Moments of characteristic polynomials at random matrix Gram points",
-        "en": "Moments of characteristic polynomials at random matrix Gram points"
-      },
-      "summary": {
-        "ko": "We evaluate the characteristic polynomial of a random unitary matrix at the points on the unit circle where the polynomial takes real values. In analogy to the Riemann zeta function we call these the ``random matrix Gram points''. On the random matrix side we answer in the affirmative a question of Richard Hall, who expected that zeta on the Gram points should be larger than typical. We prove that for any fixed positive $k$, the $2k$th moment of the charac",
-        "en": "We evaluate the characteristic polynomial of a random unitary matrix at the points on the unit circle where the polynomial takes real values. In analogy to the Riemann zeta function we call these the ``random matrix Gram points''. On the random matrix side we answer in the affirmative a question of Richard Hall, who expected that zeta on the Gram points should be larger than typical. We prove that for any fixed positive $k$, the $2k$th moment of the charac"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d358e0409f5ef2a1",
-      "publishedAt": "2026-10-29T10:44:59Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39799v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Solid Arithmetic D-modules",
-        "en": "Solid Arithmetic D-modules"
-      },
-      "summary": {
-        "ko": "We introduce a solid ring of arithmetic differential operators analogue to Berthelot's D-dagger, and its derived infinity-category of solid quasi-coherent modules. We show that there is a fully faithful functor from Berthelot's derived category of bounded complexes of D-dagger-modules with coherent cohomology into our new category.",
-        "en": "We introduce a solid ring of arithmetic differential operators analogue to Berthelot's D-dagger, and its derived infinity-category of solid quasi-coherent modules. We show that there is a fully faithful functor from Berthelot's derived category of bounded complexes of D-dagger-modules with coherent cohomology into our new category."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0f01adb2acab0a67",
-      "publishedAt": "2026-10-29T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "How we detect frontier model misalignment",
-        "en": "How we detect frontier model misalignment"
-      },
-      "summary": {
-        "ko": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate.",
-        "en": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d948735545c20cf3",
-      "publishedAt": "2026-10-29T07:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/ropes-gray-ai-diligence",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "How Ropes & Gray is developing AI for transactional diligence",
-        "en": "How Ropes & Gray is developing AI for transactional diligence"
-      },
-      "summary": {
-        "ko": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
-        "en": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "85f94c0fe8f02a81",
-      "publishedAt": "2026-10-29T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/credit-saison",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-        "en": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot"
-      },
-      "summary": {
-        "ko": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-        "en": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "718617961cab3abc",
-      "publishedAt": "2026-10-29T00:00:00Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-        "en": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready"
-      },
-      "summary": {
-        "ko": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-        "en": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "16681fd606d5f699",
-      "publishedAt": "2026-10-28T19:40:49Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/ads/customers/evernote",
-      "category": "ai",
-      "kind": "article",
-      "score": 56,
-      "title": {
-        "ko": "Evernote turns AI-driven discovery into paid subscriptions",
-        "en": "Evernote turns AI-driven discovery into paid subscriptions"
-      },
-      "summary": {
-        "ko": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-        "en": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "3e32bae570ff21ee",
-      "publishedAt": "2026-10-28T17:00:58Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Gemini 4 Carbon: Our next frontier model",
-        "en": "Gemini 4 Carbon: Our next frontier model"
-      },
-      "summary": {
-        "ko": "Gemini 4 Carbon: Our next frontier model",
-        "en": "Gemini 4 Carbon: Our next frontier model"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a395c7da350b5086",
-      "publishedAt": "2026-10-28T13:15:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-        "en": "OpenAI and ServiceNow expand partnership across enterprise workflows"
-      },
-      "summary": {
-        "ko": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-        "en": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e2ed7680c50ae3f0",
-      "publishedAt": "2026-10-28T10:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/the-future-of-the-firm",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "The future of the firm",
-        "en": "The future of the firm"
-      },
-      "summary": {
-        "ko": "How AI might enter the org chart—beneath, beside, and between us.",
-        "en": "How AI might enter the org chart—beneath, beside, and between us."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "709cc8e2bd467b79",
-      "publishedAt": "2026-10-28T09:30:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/legora",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Legora is building the agentic operating system for legal work",
-        "en": "Legora is building the agentic operating system for legal work"
-      },
-      "summary": {
-        "ko": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-        "en": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6e30f27552cd05a0",
-      "publishedAt": "2026-10-27T17:21:19Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37580v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 49,
-      "title": {
-        "ko": "Spectral Braids: A Topological Descriptor for Dynamic Directed Networks",
-        "en": "Spectral Braids: A Topological Descriptor for Dynamic Directed Networks"
-      },
-      "summary": {
-        "ko": "Eigenvalues are a workhorse of graph machine learning: spectral clustering, spectral graph neural networks, and graph kernels all summarize a network by the eigenvalues of a matrix. These eigenvalues are almost always treated as a static list of numbers. When a graph changes, however, its eigenvalues move, and when the matrix is not symmetric, they move in the complex plane, where they can wind around each other. The pattern of this winding is a braid, a c",
-        "en": "Eigenvalues are a workhorse of graph machine learning: spectral clustering, spectral graph neural networks, and graph kernels all summarize a network by the eigenvalues of a matrix. These eigenvalues are almost always treated as a static list of numbers. When a graph changes, however, its eigenvalues move, and when the matrix is not symmetric, they move in the complex plane, where they can wind around each other. The pattern of this winding is a braid, a c"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1c5b51464767c2ad",
-      "publishedAt": "2026-10-27T17:16:52Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "Build specialized multimodal models with LFM3",
-        "en": "Build specialized multimodal models with LFM3"
-      },
-      "summary": {
-        "ko": "Build specialized multimodal models with LFM3",
-        "en": "Build specialized multimodal models with LFM3"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "838eb06eb48323c2",
-      "publishedAt": "2026-10-27T17:15:15Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.37570v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "LCM-Promo: An LLM-Based Uplift Model for Promotion Allocation",
-        "en": "LCM-Promo: An LLM-Based Uplift Model for Promotion Allocation"
-      },
-      "summary": {
-        "ko": "We present LCM-Promo, an LLM-based uplift model for promotion allocation. LCM-Promo is a task-specific Large Commerce Model (LCM): a finetuned LLM trained on transactional commerce data to predict user intent and promotion response. It learns monotonic promotion-response curves from production logs by interpreting single-token outputs as conversion-threshold probabilities, while conditioning on session context such as day and delivery shift. In a productio",
-        "en": "We present LCM-Promo, an LLM-based uplift model for promotion allocation. LCM-Promo is a task-specific Large Commerce Model (LCM): a finetuned LLM trained on transactional commerce data to predict user intent and promotion response. It learns monotonic promotion-response curves from production logs by interpreting single-token outputs as conversion-threshold probabilities, while conditioning on session context such as day and delivery shift. In a productio"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

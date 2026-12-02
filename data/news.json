@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T10:54:11.039073Z",
+  "generatedAt": "2026-12-02T17:27:43.025425Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,292 @@
     }
   ],
   "articles": [
+    {
+      "id": "b63be8ae138dbd99",
+      "publishedAt": "2026-12-02T15:59:23Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+      },
+      "summary": {
+        "ko": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "en": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "aa216a681d8f0235",
+      "publishedAt": "2026-12-02T14:55:39Z",
+      "source": "Quanta Mathematics",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202",
+      "category": "math",
+      "kind": "article",
+      "score": 48,
+      "title": {
+        "ko": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+        "en": "With a Counterexample, Mathematicians Show That It’s an Unfair World"
+      },
+      "summary": {
+        "ko": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+        "en": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "02aec8b53abe4b23",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "Bringing dots to more people in ChatGPT",
+        "en": "Bringing dots to more people in ChatGPT"
+      },
+      "summary": {
+        "ko": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+        "en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4f82e3707f68ec88",
+      "publishedAt": "2026-12-01T18:45:43Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02402v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+        "en": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry"
+      },
+      "summary": {
+        "ko": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as a class centroid (the class mean) plus a within-class residual, then intervening on and recombining the two components: we move only the centroids while keeping every residual fixed (the centroid intervention), and we combine centroids fro",
+        "en": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as a class centroid (the class mean) plus a within-class residual, then intervening on and recombining the two components: we move only the centroids while keeping every residual fixed (the centroid intervention), and we combine centroids fro"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c1d7b4fd9bba69b4",
+      "publishedAt": "2026-12-01T18:07:13Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02345v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning",
+        "en": "Geodesic Tensor Diffusion for Estimation of the Local Riemannian Metric in Machine Learning"
+      },
+      "summary": {
+        "ko": "Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved, folded or non-uniformly sampled manifold. The object that tells us how to measure lengths and angles \\emph{locally}, at each sample, is the Riemannian metric tensor. We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm",
+        "en": "Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved, folded or non-uniformly sampled manifold. The object that tells us how to measure lengths and angles \\emph{locally}, at each sample, is the Riemannian metric tensor. We present Geodesic Tensor Diffusion (GTD), a simple and scalable algorithm"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "a65a484546ff728e",
+      "publishedAt": "2026-12-01T17:01:46Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "category": "ai",
+      "kind": "article",
+      "score": 52,
+      "title": {
+        "ko": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "en": "CellGemma: Predicting cell responses to help accelerate cancer research"
+      },
+      "summary": {
+        "ko": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "en": "CellGemma: Predicting cell responses to help accelerate cancer research"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0578a492dd719d53",
+      "publishedAt": "2026-12-01T16:30:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "OpenAI and AWS expand partnership at re:Invent",
+        "en": "OpenAI and AWS expand partnership at re:Invent"
+      },
+      "summary": {
+        "ko": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "en": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "838db1cb240dd57d",
+      "publishedAt": "2026-12-01T15:28:03Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.02027v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees",
+        "en": "Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees"
+      },
+      "summary": {
+        "ko": "Multi-stage LLM routing reduces serving cost by deciding after each model call whether to commit the current answer, continue to another model, or defer to a human. Existing cost-aware routers lack finite-sample deployment guarantees, whereas risk-control methods certify prespecified policy families and typically treat cost only post hoc. Consequently, they may spend expensive model calls on queries unlikely to benefit from escalation and cannot directly m",
+        "en": "Multi-stage LLM routing reduces serving cost by deciding after each model call whether to commit the current answer, continue to another model, or defer to a human. Existing cost-aware routers lack finite-sample deployment guarantees, whereas risk-control methods certify prespecified policy families and typically treat cost only post hoc. Consequently, they may spend expensive model calls on queries unlikely to benefit from escalation and cannot directly m"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "374635663444d42a",
+      "publishedAt": "2026-12-01T15:05:02Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01989v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Rectangulations in any Dimension: Geometry and Combinatorics",
+        "en": "Rectangulations in any Dimension: Geometry and Combinatorics"
+      },
+      "summary": {
+        "ko": "Rectangulations, defined as tilings of an axis-aligned rectangle by smaller rectangles, are well-studied geometric objects finding applications, among others, to integrated circuit design. Combinatorial equivalence classes of rectangulations exhibit rich structures involving algebraic, analytic, order-theoretic, and polyhedral combinatorics. We consider $d$-dimensional rectangulations, defined as a tiling of a $d$-dimensional axis-aligned box by smaller bo",
+        "en": "Rectangulations, defined as tilings of an axis-aligned rectangle by smaller rectangles, are well-studied geometric objects finding applications, among others, to integrated circuit design. Combinatorial equivalence classes of rectangulations exhibit rich structures involving algebraic, analytic, order-theoretic, and polyhedral combinatorics. We consider $d$-dimensional rectangulations, defined as a tiling of a $d$-dimensional axis-aligned box by smaller bo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "354ba8502afa9637",
+      "publishedAt": "2026-12-01T14:36:42Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01921v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "On the geometry of K-semistable manifolds",
+        "en": "On the geometry of K-semistable manifolds"
+      },
+      "summary": {
+        "ko": "The geometry of K-semistable objects plays a decisive role in constructing the moduli space of canonical metrics for algebraic manifolds. In the Fano setting, the picture is now almost complete: any K-semistable Fano manifold admits an optimal degeneration into a K-polystable $\\mathbb Q$-Fano variety that admits a Kähler--Einstein metric. However, much less is known for a general polarized K-semistable manifold. In this largely expository paper, we will in",
+        "en": "The geometry of K-semistable objects plays a decisive role in constructing the moduli space of canonical metrics for algebraic manifolds. In the Fano setting, the picture is now almost complete: any K-semistable Fano manifold admits an optimal degeneration into a K-polystable $\\mathbb Q$-Fano variety that admits a Kähler--Einstein metric. However, much less is known for a general polarized K-semistable manifold. In this largely expository paper, we will in"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "43269948eb692bf9",
+      "publishedAt": "2026-12-01T14:25:12Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01900v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Coefficientwise unimodality of partition polynomials via Gaussian binomial expansions",
+        "en": "Coefficientwise unimodality of partition polynomials via Gaussian binomial expansions"
+      },
+      "summary": {
+        "ko": "Guo and Zhu proved that the partition polynomial \\begin{align*} \\prod_{k=1}^{n}(1+(2+β)q^k+q^{2k}) \\end{align*} is symmetric and unimodal for every integer $n \\ge 1$ and every integer $β$ with $0\\leqβ\\leq5$. We extend their result to all real $β\\geq0$. More strongly, when $β$ is an indeterminate, we prove that the differences between consecutive $q$-coefficients up to the midpoint are polynomials in $β$ with nonnegative integer coefficients. Using the same",
+        "en": "Guo and Zhu proved that the partition polynomial \\begin{align*} \\prod_{k=1}^{n}(1+(2+β)q^k+q^{2k}) \\end{align*} is symmetric and unimodal for every integer $n \\ge 1$ and every integer $β$ with $0\\leqβ\\leq5$. We extend their result to all real $β\\geq0$. More strongly, when $β$ is an indeterminate, we prove that the differences between consecutive $q$-coefficients up to the midpoint are polynomials in $β$ with nonnegative integer coefficients. Using the same"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "92433beea3b8b636",
+      "publishedAt": "2026-12-01T14:14:23Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01871v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Statistics of Riemann Zeta Zeros on Special Anchor Gram Intervals",
+        "en": "Statistics of Riemann Zeta Zeros on Special Anchor Gram Intervals"
+      },
+      "summary": {
+        "ko": "We investigate the empirical and asymptotic statistics of the distribution of nontrivial zeros of the Riemann zeta function relative to the grid of anchor points $\\bar{t}_k$, defined by $θ(\\bar{t}_k) = (k - \\frac{3}{2})π$. Over a sample of the first $2.1 \\times 10^6$ nontrivial zeros (partitioned into $42$ segments of $50,000$ zeros each), we analyze the four-symbol symbolic dynamics of states $A_1, A_2, A_3, A_4$ for pairs of consecutive normalized deviat",
+        "en": "We investigate the empirical and asymptotic statistics of the distribution of nontrivial zeros of the Riemann zeta function relative to the grid of anchor points $\\bar{t}_k$, defined by $θ(\\bar{t}_k) = (k - \\frac{3}{2})π$. Over a sample of the first $2.1 \\times 10^6$ nontrivial zeros (partitioned into $42$ segments of $50,000$ zeros each), we analyze the four-symbol symbolic dynamics of states $A_1, A_2, A_3, A_4$ for pairs of consecutive normalized deviat"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2dcd1ce5eed9ad21",
+      "publishedAt": "2026-12-01T13:35:58Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.01800v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 50,
+      "title": {
+        "ko": "Hitting times for the Erdos--Ko--Rado theorem",
+        "en": "Hitting times for the Erdos--Ko--Rado theorem"
+      },
+      "summary": {
+        "ko": "Consider the process that adds the edges of the Kneser graph $K(n,k)$ in a uniformly random order, where $n\\geq 2k+1$ and $k\\ge2$. The vertices of $K(n,k)$ are the $k$-subsets of $[n]=\\{1,\\ldots,n\\}$, and two sets are adjacent exactly when they are disjoint. A star is the family of all $k$-sets containing a fixed element. A near-star is obtained from a star by replacing one member with a $k$-set that does not contain the centre of the star. Balogh, Krueger",
+        "en": "Consider the process that adds the edges of the Kneser graph $K(n,k)$ in a uniformly random order, where $n\\geq 2k+1$ and $k\\ge2$. The vertices of $K(n,k)$ are the $k$-subsets of $[n]=\\{1,\\ldots,n\\}$, and two sets are adjacent exactly when they are disjoint. A star is the family of all $k$-sets containing a fixed element. A near-star is obtained from a star by replacing one member with a $k$-set that does not contain the centre of the star. Balogh, Krueger"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "ab252292ce925c3f",
       "publishedAt": "2026-11-30T18:54:08Z",
@@ -7685,292 +7971,6 @@
       "summary": {
         "ko": "Reinforcement learning with verifiable rewards (RLVR) improves language-model reasoning by scoring sampled responses with a rule-based verifier and reinforcing those that pass. Where a classifier's training couples predicted probability to labels, nothing ties an RLVR policy's confidence in a response to its reward: aligned training would drive responses with the same advantage toward equal confidence, yet the advantage is blind to confidence. Under this s",
         "en": "Reinforcement learning with verifiable rewards (RLVR) improves language-model reasoning by scoring sampled responses with a rule-based verifier and reinforcing those that pass. Where a classifier's training couples predicted probability to labels, nothing ties an RLVR policy's confidence in a response to its reward: aligned training would drive responses with the same advantage toward equal confidence, yet the advantage is blind to confidence. Under this s"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7c3b45b058ff3eb1",
-      "publishedAt": "2026-10-29T16:32:59Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40394v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 56,
-      "title": {
-        "ko": "Scaling Mathematical Proof Supervision from Structured Textbooks",
-        "en": "Scaling Mathematical Proof Supervision from Structured Textbooks"
-      },
-      "summary": {
-        "ko": "Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapt",
-        "en": "Mathematical supervision for language models is typically flattened into isolated problem-solution pairs, discarding the curricular organization and evidential structure of the original sources. We introduce TOME-Math (Textbook-Oriented Mathematical Evidence), a large-scale corpus that converts 2,118 textbooks spanning the core areas of university-level mathematics subjects into approximately 380K structured proof-supervision records while preserving chapt"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "73e9ac0bbbc4f6d7",
-      "publishedAt": "2026-10-29T16:24:55Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40382v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 73,
-      "title": {
-        "ko": "Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures",
-        "en": "Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures"
-      },
-      "summary": {
-        "ko": "The last year has seen a shift in AI-assisted mathematics, with frontier language models producing proofs of and counterexamples to long-standing open conjectures. However, studying only the current set of major breakthroughs provides an incomplete picture of LLM capabilities and the computational resources needed to achieve reported results. To address this, we introduce a new dataset, OpenConjecture, which collects conjectures from mathematics papers pub",
-        "en": "The last year has seen a shift in AI-assisted mathematics, with frontier language models producing proofs of and counterexamples to long-standing open conjectures. However, studying only the current set of major breakthroughs provides an incomplete picture of LLM capabilities and the computational resources needed to achieve reported results. To address this, we introduce a new dataset, OpenConjecture, which collects conjectures from mathematics papers pub"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9eab66b98f90f9af",
-      "publishedAt": "2026-10-29T16:19:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40369v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 58,
-      "title": {
-        "ko": "Half-Optimal Induced Matchings in Random Graphs: Online and Low-Degree Algorithms",
-        "en": "Half-Optimal Induced Matchings in Random Graphs: Online and Low-Degree Algorithms"
-      },
-      "summary": {
-        "ko": "For many optimization problems on random graphs, most prominently the largest independent set problem, natural algorithms reach only half the optimum, and such factor-two gaps are known to be sharp within broad algorithmic classes. We prove such a gap for finding large induced matchings in Erdős-Rényi random graphs. In the worst case, requiring a matching to be induced turns a polynomial-time solvable problem into an NP-hard one; our results reveal an aver",
-        "en": "For many optimization problems on random graphs, most prominently the largest independent set problem, natural algorithms reach only half the optimum, and such factor-two gaps are known to be sharp within broad algorithmic classes. We prove such a gap for finding large induced matchings in Erdős-Rényi random graphs. In the worst case, requiring a matching to be induced turns a polynomial-time solvable problem into an NP-hard one; our results reveal an aver"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "aa1a4adf933c7fb7",
-      "publishedAt": "2026-10-29T14:58:32Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40214v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 33,
-      "title": {
-        "ko": "DYNAS: A Dynamic Network Penetration Testing Framework Using Deep Hierarchical Reinforcement Learning",
-        "en": "DYNAS: A Dynamic Network Penetration Testing Framework Using Deep Hierarchical Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "As network scale and uncertainty complicate automated penetration testing, reinforcement learning (RL) environments must support controlled evaluation under defensive and non-stationary conditions. We present DYNAS (Dynamic Network Attack Simulator), which combines parameterized large-scale scenario generation with stateful intrusion detection responses, explicit scan false-positive and false-negative noise, temporary service unavailability, and duration-b",
-        "en": "As network scale and uncertainty complicate automated penetration testing, reinforcement learning (RL) environments must support controlled evaluation under defensive and non-stationary conditions. We present DYNAS (Dynamic Network Attack Simulator), which combines parameterized large-scale scenario generation with stateful intrusion detection responses, explicit scan false-positive and false-negative noise, temporary service unavailability, and duration-b"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "416a150c890fa23e",
-      "publishedAt": "2026-10-29T14:32:46Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40145v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 39,
-      "title": {
-        "ko": "A lifted entropy splitting lemma and applications",
-        "en": "A lifted entropy splitting lemma and applications"
-      },
-      "summary": {
-        "ko": "We give a matrix lifting of the entropy-splitting theorem of Csiszár, Körner, Lovász, Marton, and Simonyi, and show several applications. We use it to prove the Cartesian-product inequality conjectured by Sinjorgo and Sotirov for the generalized Lovász theta number, and we also answer the saturation and convexification questions of Carli Silva, Coutinho, Oliveira, and Tunçel on the same theme. For the strong Hoffman bound, we answer a question of Wocjan, E",
-        "en": "We give a matrix lifting of the entropy-splitting theorem of Csiszár, Körner, Lovász, Marton, and Simonyi, and show several applications. We use it to prove the Cartesian-product inequality conjectured by Sinjorgo and Sotirov for the generalized Lovász theta number, and we also answer the saturation and convexification questions of Carli Silva, Coutinho, Oliveira, and Tunçel on the same theme. For the strong Hoffman bound, we answer a question of Wocjan, E"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8388f793f49476f1",
-      "publishedAt": "2026-10-29T14:00:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40095v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "On the Erdős--Ginzburg--Ziv Problem for $\\mathbb{Z}_n^r$",
-        "en": "On the Erdős--Ginzburg--Ziv Problem for $\\mathbb{Z}_n^r$"
-      },
-      "summary": {
-        "ko": "The Erdős--Ginzburg--Ziv problem is a classical extremal problem in discrete geometry. We prove that, for all positive integers $n$ and $r$, every sequence of $4^r n$ lattice points in $\\mathbb{Z}^r$ contains $n$ points whose centroid is again a lattice point.",
-        "en": "The Erdős--Ginzburg--Ziv problem is a classical extremal problem in discrete geometry. We prove that, for all positive integers $n$ and $r$, every sequence of $4^r n$ lattice points in $\\mathbb{Z}^r$ contains $n$ points whose centroid is again a lattice point."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6960a3a736175699",
-      "publishedAt": "2026-10-29T13:54:41Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40082v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "A total variation threshold for the first coordinates of uniform parking functions via Lorentzian polynomials",
-        "en": "A total variation threshold for the first coordinates of uniform parking functions via Lorentzian polynomials"
-      },
-      "summary": {
-        "ko": "Let $π_n$ be a uniform parking function of size $n$. We determine the scale at which its first $k$ coordinates cease to be close in total variation to $k$ independent uniform variables on $\\{1,\\ldots,n\\}$. The distance is comparable to $1\\wedge \\sqrt{k\\log(k+1)/n}$, uniformly for $n\\ge2$ and $1\\le k\\le n$, and tends to one above the scale $n/\\log n$. At the critical scale $k\\simλn/\\log n$, it converges to $2Φ(\\sqrt{λ/π})-1$, where $Φ$ is the standard norma",
-        "en": "Let $π_n$ be a uniform parking function of size $n$. We determine the scale at which its first $k$ coordinates cease to be close in total variation to $k$ independent uniform variables on $\\{1,\\ldots,n\\}$. The distance is comparable to $1\\wedge \\sqrt{k\\log(k+1)/n}$, uniformly for $n\\ge2$ and $1\\le k\\le n$, and tends to one above the scale $n/\\log n$. At the critical scale $k\\simλn/\\log n$, it converges to $2Φ(\\sqrt{λ/π})-1$, where $Φ$ is the standard norma"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e9fd3602e10e50f9",
-      "publishedAt": "2026-10-29T12:50:33Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39953v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 36,
-      "title": {
-        "ko": "On self-similar random quotients of the line",
-        "en": "On self-similar random quotients of the line"
-      },
-      "summary": {
-        "ko": "A surprisingly wide variety of important random fractal metric spaces in modern probability theory can be viewed as self-similar random quotients of the real line, including the continuum random tree, Liouville quantum gravity surfaces, the trace of Brownian motion in $\\mathbb{R}^d$, and self-similar ($s=2d$) long-range percolation on $\\mathbb{R}$. We prove that the metric and resistance growth dimensions are well-defined in a certain sense for every rando",
-        "en": "A surprisingly wide variety of important random fractal metric spaces in modern probability theory can be viewed as self-similar random quotients of the real line, including the continuum random tree, Liouville quantum gravity surfaces, the trace of Brownian motion in $\\mathbb{R}^d$, and self-similar ($s=2d$) long-range percolation on $\\mathbb{R}$. We prove that the metric and resistance growth dimensions are well-defined in a certain sense for every rando"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "97c18cc83738e99b",
-      "publishedAt": "2026-10-29T12:26:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39920v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Lie point symmetry analysis of a dependent jump-diffusion risk model with exponential claim sizes",
-        "en": "Lie point symmetry analysis of a dependent jump-diffusion risk model with exponential claim sizes"
-      },
-      "summary": {
-        "ko": "We carry out a Lie point symmetry analysis of the coupled integro-differential system satisfied by the conditional Gerber--Shiu functions of a dependent jump-diffusion risk model. In the model, claim sizes are exponential, the intensity of the next claim arrival depends on whether the current claim exceeds a random threshold, and both the volatility and the premium rate may depend on the surplus. We write the system as the restriction to the half-line of a",
-        "en": "We carry out a Lie point symmetry analysis of the coupled integro-differential system satisfied by the conditional Gerber--Shiu functions of a dependent jump-diffusion risk model. In the model, claim sizes are exponential, the intensity of the next claim arrival depends on whether the current claim exceeds a random threshold, and both the volatility and the premium rate may depend on the surplus. We write the system as the restriction to the half-line of a"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "3969bf169e8a929f",
-      "publishedAt": "2026-10-29T12:19:33Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39911v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Least common multiples of polynomial values: averaging, ray classes, and Galois statistics",
-        "en": "Least common multiples of polynomial values: averaging, ray classes, and Galois statistics"
-      },
-      "summary": {
-        "ko": "We study analogues over number fields and the probabilistic congruence input that enters averaged versions of this problem. We prove an asymptotic formula for the least common multiple of ideals in a fixed ray class, record local equidistribution estimates for random $S_n$-polynomials, and give a conditional reduction of the averaged higher degree problem to explicit dispersion and large prime collision estimates. We also formulate an individual quadratic ",
-        "en": "We study analogues over number fields and the probabilistic congruence input that enters averaged versions of this problem. We prove an asymptotic formula for the least common multiple of ideals in a fixed ray class, record local equidistribution estimates for random $S_n$-polynomials, and give a conditional reduction of the averaged higher degree problem to explicit dispersion and large prime collision estimates. We also formulate an individual quadratic "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8a3ed52357314f38",
-      "publishedAt": "2026-10-29T12:18:22Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39908v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 39,
-      "title": {
-        "ko": "Low-rank matrices with three prescribed off-diagonal values over $\\mathbb{F}_p$",
-        "en": "Low-rank matrices with three prescribed off-diagonal values over $\\mathbb{F}_p$"
-      },
-      "summary": {
-        "ko": "Let $p$ be a prime such that $2$ is a primitive root modulo $p$. We prove that, for every three-element set $L\\subseteq\\mathbb{F}_p$ and every integer $n\\geq1$, there exists a symmetric $n\\times n$ matrix over $\\mathbb{F}_p$ with zero diagonal, off-diagonal entries in $L$, and rank $O_{p,L}(n^{1/3})$. This answers a question of Bukh for all such primes and, in particular, settles the case $L=\\{1,4,6\\}\\subseteq\\mathbb{F}_{19}$ singled out on his problem lis",
-        "en": "Let $p$ be a prime such that $2$ is a primitive root modulo $p$. We prove that, for every three-element set $L\\subseteq\\mathbb{F}_p$ and every integer $n\\geq1$, there exists a symmetric $n\\times n$ matrix over $\\mathbb{F}_p$ with zero diagonal, off-diagonal entries in $L$, and rank $O_{p,L}(n^{1/3})$. This answers a question of Bukh for all such primes and, in particular, settles the case $L=\\{1,4,6\\}\\subseteq\\mathbb{F}_{19}$ singled out on his problem lis"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "078510db1176e174",
-      "publishedAt": "2026-10-29T11:51:52Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39874v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 36,
-      "title": {
-        "ko": "Isospectral congruence manifolds, spectral rigidity, and a converse to Vignéras",
-        "en": "Isospectral congruence manifolds, spectral rigidity, and a converse to Vignéras"
-      },
-      "summary": {
-        "ko": "Let $B$ be a quaternion division algebra over a number field $k$ that gives rise to arithmetic Fuchsian or Kleinian groups, and let $\\mathcal{O}$ be a maximal order of $B$. We show that every closed orientable Riemannian manifold isospectral to a principal congruence hyperbolic surface $X_\\mathcal{O}(\\mathfrak{a})$ is isometric to $X_{\\mathcal{O}'}(\\mathfrak{a})$ for some maximal order $\\mathcal{O}'$ of $B$, provided that no prime factor of $\\mathfrak{a}$ ",
-        "en": "Let $B$ be a quaternion division algebra over a number field $k$ that gives rise to arithmetic Fuchsian or Kleinian groups, and let $\\mathcal{O}$ be a maximal order of $B$. We show that every closed orientable Riemannian manifold isospectral to a principal congruence hyperbolic surface $X_\\mathcal{O}(\\mathfrak{a})$ is isometric to $X_{\\mathcal{O}'}(\\mathfrak{a})$ for some maximal order $\\mathcal{O}'$ of $B$, provided that no prime factor of $\\mathfrak{a}$ "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7c68b584c4f2cce9",
-      "publishedAt": "2026-10-29T11:40:09Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.39863v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 39,
-      "title": {
-        "ko": "From Trees to Binary Trees: Approximation Algorithms and a PTAS",
-        "en": "From Trees to Binary Trees: Approximation Algorithms and a PTAS"
-      },
-      "summary": {
-        "ko": "Kellerhals, Krebs, Nichterlein, and Schmid introduced the optimization problem Tree in Binary Tree (TBT), where, given a tree $T$, the task is to find a binary tree $S^*$ with $V(T)=V(S^*)$ that minimizes $\\sum_{uv\\in E(T)} \\operatorname{dist}_{S^*}(u,v)$. They also introduced the variant Tree in Binary Tree With Steiner Nodes (TBT-SN), where the condition $V(T)=V(S^*)$ is relaxed to $V(T)\\subseteq V(S^*)$. We give a simple linear-time $\\frac{8}{3}$-approx",
-        "en": "Kellerhals, Krebs, Nichterlein, and Schmid introduced the optimization problem Tree in Binary Tree (TBT), where, given a tree $T$, the task is to find a binary tree $S^*$ with $V(T)=V(S^*)$ that minimizes $\\sum_{uv\\in E(T)} \\operatorname{dist}_{S^*}(u,v)$. They also introduced the variant Tree in Binary Tree With Steiner Nodes (TBT-SN), where the condition $V(T)=V(S^*)$ is relaxed to $V(T)\\subseteq V(S^*)$. We give a simple linear-time $\\frac{8}{3}$-approx"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

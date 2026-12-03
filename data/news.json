@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:27:43.025425Z",
+  "generatedAt": "2026-12-03T21:32:48.162463Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 5,
+    "failed": 3
   },
   "sources": [
     {
@@ -59,6 +59,116 @@
   ],
   "articles": [
     {
+      "id": "852ae66f47e66952",
+      "publishedAt": "2026-12-03T17:11:00Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "category": "ai",
+      "kind": "article",
+      "score": 59,
+      "title": {
+        "ko": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+        "en": "Introducing MedGemma 2: Our most capable open model for health AI developers"
+      },
+      "summary": {
+        "ko": "Generative AI",
+        "en": "Generative AI"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c86dc9c84cf7f490",
+      "publishedAt": "2026-12-03T15:55:32Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+      },
+      "summary": {
+        "ko": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "en": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4cb875fa8c036c79",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "en": "Intuit and OpenAI build NightFalcon to secure complex workflows"
+      },
+      "summary": {
+        "ko": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "3e66faa090f5761e",
+      "publishedAt": "2026-12-03T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Pillsbury is rethinking access to its collective legal knowledge",
+        "en": "Pillsbury is rethinking access to its collective legal knowledge"
+      },
+      "summary": {
+        "ko": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b29cd02dde08de01",
+      "publishedAt": "2026-12-02T20:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "The demand for frontier intelligence",
+        "en": "The demand for frontier intelligence"
+      },
+      "summary": {
+        "ko": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "en": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "b63be8ae138dbd99",
       "publishedAt": "2026-12-02T15:59:23Z",
       "source": "Hugging Face",
@@ -103,6 +213,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "5bd1befd09e03063",
+      "publishedAt": "2026-12-02T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "Joint statement on transition to post-quantum cryptography",
+        "en": "Joint statement on transition to post-quantum cryptography"
+      },
+      "summary": {
+        "ko": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "1e64b36b869d8d72",
+      "publishedAt": "2026-12-02T01:05:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "category": "ai",
+      "kind": "article",
+      "score": 58,
+      "title": {
+        "ko": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "en": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+      },
+      "summary": {
+        "ko": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "en": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "02aec8b53abe4b23",
       "publishedAt": "2026-12-02T00:00:00Z",
       "source": "OpenAI",
@@ -117,6 +271,50 @@
       "summary": {
         "ko": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
         "en": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "29451cfad35c65c6",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "en": "How GoDaddy brings OpenAI Daybreak into everyday security work"
+      },
+      "summary": {
+        "ko": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+        "en": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b0b0d8a03e09294c",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Momentic builds software tests that adapt as products change",
+        "en": "Momentic builds software tests that adapt as products change"
+      },
+      "summary": {
+        "ko": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+        "en": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7773,204 +7971,6 @@
       "summary": {
         "ko": "The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation. In this paper we address the question whether an analogous formulation exists for discrete diffusion models and answer it affirmatively by introducing exponential residual flows (ERFs). Our framework augments the discrete",
         "en": "The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation. In this paper we address the question whether an analogous formulation exists for discrete diffusion models and answer it affirmatively by introducing exponential residual flows (ERFs). Our framework augments the discrete"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "09813ad3bba008a8",
-      "publishedAt": "2026-10-29T17:47:50Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40589v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins",
-        "en": "Collaborative AI agents for autonomous experimental research with solid-state quantum spins"
-      },
-      "summary": {
-        "ko": "An autonomous research laboratory could conduct an entire study, from formulating questions to preparing manuscripts. Artificial intelligence (AI) offers one route towards this goal. Recent AI systems take on several research roles, but may draw conclusions that the evidence does not support. Here, we present an autonomous research laboratory in which agents based on large language models assess one another's work and can stop or redirect investigations. T",
-        "en": "An autonomous research laboratory could conduct an entire study, from formulating questions to preparing manuscripts. Artificial intelligence (AI) offers one route towards this goal. Recent AI systems take on several research roles, but may draw conclusions that the evidence does not support. Here, we present an autonomous research laboratory in which agents based on large language models assess one another's work and can stop or redirect investigations. T"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8d57a35c344cc10d",
-      "publishedAt": "2026-10-29T17:40:57Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40560v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 49,
-      "title": {
-        "ko": "FARMS: A Verifiable Foundation for Automated Computational Science",
-        "en": "FARMS: A Verifiable Foundation for Automated Computational Science"
-      },
-      "summary": {
-        "ko": "Automated computational science could accelerate discovery by selecting, adapting and developing numerical methods. This prospect requires mathematical knowledge that AI systems can interpret and reuse with explicit guarantees. Here we present FARMS, a faithful and efficient foundation that transforms computational mathematics into AI-ready computing knowledge. FARMS connects formal statements to source context, algorithmic meaning and quantitative guarant",
-        "en": "Automated computational science could accelerate discovery by selecting, adapting and developing numerical methods. This prospect requires mathematical knowledge that AI systems can interpret and reuse with explicit guarantees. Here we present FARMS, a faithful and efficient foundation that transforms computational mathematics into AI-ready computing knowledge. FARMS connects formal statements to source context, algorithmic meaning and quantitative guarant"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7b4f6cb5d643aced",
-      "publishedAt": "2026-10-29T17:39:04Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40551v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 63,
-      "title": {
-        "ko": "Ramanujan Challenge Results: AI-Assisted Evaluation Pipeline for Multi-Format Proofs",
-        "en": "Ramanujan Challenge Results: AI-Assisted Evaluation Pipeline for Multi-Format Proofs"
-      },
-      "summary": {
-        "ko": "As AI's mathematical capabilities rapidly improve, meaningful benchmarks are shifting from university-level problems and math olympiads to research-level mathematics. The Ramanujan Challenge is a benchmark comprised of research-level problems in number theory, including unpublished results and open conjectures. It presented concrete formulas for mathematical constants whose correctness can be checked numerically, while their proofs may require non-obvious ",
-        "en": "As AI's mathematical capabilities rapidly improve, meaningful benchmarks are shifting from university-level problems and math olympiads to research-level mathematics. The Ramanujan Challenge is a benchmark comprised of research-level problems in number theory, including unpublished results and open conjectures. It presented concrete formulas for mathematical constants whose correctness can be checked numerically, while their proofs may require non-obvious "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7e842044afca8984",
-      "publishedAt": "2026-10-29T17:20:31Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40503v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 56,
-      "title": {
-        "ko": "Algebraic World Model: From Exploration to Proofs",
-        "en": "Algebraic World Model: From Exploration to Proofs"
-      },
-      "summary": {
-        "ko": "AI has made remarkable progress in mathematics, solving challenging problems with machine-checkable proofs in Lean, yet typically relying on predefined mathematical definitions and formal specifications. This raises a natural question: can it reason rigorously about an unknown world? We introduce the Algebraic World Model (AWM), a framework that turns interaction with unfamiliar environments into explicit mathematical models supporting formal reasoning. AW",
-        "en": "AI has made remarkable progress in mathematics, solving challenging problems with machine-checkable proofs in Lean, yet typically relying on predefined mathematical definitions and formal specifications. This raises a natural question: can it reason rigorously about an unknown world? We introduce the Algebraic World Model (AWM), a framework that turns interaction with unfamiliar environments into explicit mathematical models supporting formal reasoning. AW"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9349f418e7bc7ab4",
-      "publishedAt": "2026-10-29T17:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/updated-model-spec",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "An updated Model Spec for more capable and beneficial AI",
-        "en": "An updated Model Spec for more capable and beneficial AI"
-      },
-      "summary": {
-        "ko": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent.",
-        "en": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "535d412dc13a9320",
-      "publishedAt": "2026-10-29T16:59:18Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40449v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "Reinforcement learning for control of partial differential equations",
-        "en": "Reinforcement learning for control of partial differential equations"
-      },
-      "summary": {
-        "ko": "Controlling dynamical systems governed by partial differential equations (PDEs) remains a challenging task in scientific computing, owing to high-dimensional state spaces, distributed actuation, nonlinear dynamics, and stringent real-time constraints. Reinforcement learning (RL) has emerged as a promising paradigm for synthesizing feedback controllers that adapt to varying operating conditions and can be deployed efficiently in real-time. This review provi",
-        "en": "Controlling dynamical systems governed by partial differential equations (PDEs) remains a challenging task in scientific computing, owing to high-dimensional state spaces, distributed actuation, nonlinear dynamics, and stringent real-time constraints. Reinforcement learning (RL) has emerged as a promising paradigm for synthesizing feedback controllers that adapt to varying operating conditions and can be deployed efficiently in real-time. This review provi"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "45c751d922ec1dd2",
-      "publishedAt": "2026-10-29T16:44:20Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40418v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "IMPACT: Inverter-Informed Multimodal Learning for Photovoltaic Generation Forecasting",
-        "en": "IMPACT: Inverter-Informed Multimodal Learning for Photovoltaic Generation Forecasting"
-      },
-      "summary": {
-        "ko": "This work develops a physics-informed multimodal deep learning framework for 10- to 110-minute-ahead probabilistic photovoltaic power forecasting. The forecasting model is built on a four-branch architecture that separately encodes plant-level temporal history and inverter-level spatial cloud dynamics through a graph attention encoder with a learned adjacency, known-future solar geometry, and the current meteorological state, fused through gated cross-atte",
-        "en": "This work develops a physics-informed multimodal deep learning framework for 10- to 110-minute-ahead probabilistic photovoltaic power forecasting. The forecasting model is built on a four-branch architecture that separately encodes plant-level temporal history and inverter-level spatial cloud dynamics through a graph attention encoder with a learned adjacency, known-future solar geometry, and the current meteorological state, fused through gated cross-atte"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1b0b8b60589f5948",
-      "publishedAt": "2026-10-29T16:39:17Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40408v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Geometric Proofs of Riemann-Type Theta Relations",
-        "en": "Geometric Proofs of Riemann-Type Theta Relations"
-      },
-      "summary": {
-        "ko": "We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associated theta functions. As applications, we give a geometric pro",
-        "en": "We present a geometric method for deriving theta function identities from automorphisms of positive definite quadratic forms. Given an automorphism of a quadratic form with matrix $A$, we construct a rational isometry of $I_n\\otimes A$ that fixes the diagonal subspace pointwise. Elementary lattice decompositions and finite character sums then yield explicit transformation formulas for the associated theta functions. As applications, we give a geometric pro"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "72c72b0d81ab995a",
-      "publishedAt": "2026-10-29T16:38:11Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40407v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "SCARL: Sequence Confidence-Aligned Reinforcement Learning",
-        "en": "SCARL: Sequence Confidence-Aligned Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Reinforcement learning with verifiable rewards (RLVR) improves language-model reasoning by scoring sampled responses with a rule-based verifier and reinforcing those that pass. Where a classifier's training couples predicted probability to labels, nothing ties an RLVR policy's confidence in a response to its reward: aligned training would drive responses with the same advantage toward equal confidence, yet the advantage is blind to confidence. Under this s",
-        "en": "Reinforcement learning with verifiable rewards (RLVR) improves language-model reasoning by scoring sampled responses with a rule-based verifier and reinforcing those that pass. Where a classifier's training couples predicted probability to labels, nothing ties an RLVR policy's confidence in a response to its reward: aligned training would drive responses with the same advantage toward equal confidence, yet the advantage is blind to confidence. Under this s"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

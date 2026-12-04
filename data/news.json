@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:32:48.162463Z",
+  "generatedAt": "2026-12-04T11:02:51.651869Z",
   "demo": false,
   "health": {
-    "ok": 5,
-    "failed": 3
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -59,6 +59,72 @@
   ],
   "articles": [
     {
+      "id": "5eca8860eaebf67e",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      },
+      "summary": {
+        "ko": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "en": "Welcome Qwen 4: Cutting-edge intelligence on-device"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "094a6372772ddabc",
+      "publishedAt": "2026-12-03T18:59:57Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 64,
+      "title": {
+        "ko": "Agentic Geometric Perception",
+        "en": "Agentic Geometric Perception"
+      },
+      "summary": {
+        "ko": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward,",
+        "en": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward,"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "cb82602406833db5",
+      "publishedAt": "2026-12-03T18:03:14Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06174v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 71,
+      "title": {
+        "ko": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
+        "en": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities"
+      },
+      "summary": {
+        "ko": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, w",
+        "en": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, w"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "852ae66f47e66952",
       "publishedAt": "2026-12-03T17:11:00Z",
       "source": "Google Research",
@@ -73,6 +139,50 @@
       "summary": {
         "ko": "Generative AI",
         "en": "Generative AI"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2499bb02e0312cea",
+      "publishedAt": "2026-12-03T16:33:14Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06025v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 64,
+      "title": {
+        "ko": "A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS",
+        "en": "A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS"
+      },
+      "summary": {
+        "ko": "In Robotic Mobile Fulfillment Systems (RMFS), joint optimization of order assignment and rack selection (JOARS) is critical to picking efficiency. However, dynamic order volumes and workstation capacities give rise to distinct picking demand scenarios, while most existing methods are designed for a specific scenario and lack generalizability. To address this limitation, this paper proposes a two-stage LLM-driven generalized framework for JOARS. The first s",
+        "en": "In Robotic Mobile Fulfillment Systems (RMFS), joint optimization of order assignment and rack selection (JOARS) is critical to picking efficiency. However, dynamic order volumes and workstation capacities give rise to distinct picking demand scenarios, while most existing methods are designed for a specific scenario and lack generalizability. To address this limitation, this paper proposes a two-stage LLM-driven generalized framework for JOARS. The first s"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "a43f5bbf68d6178e",
+      "publishedAt": "2026-12-03T16:26:33Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06015v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 63,
+      "title": {
+        "ko": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+        "en": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows"
+      },
+      "summary": {
+        "ko": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconst",
+        "en": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconst"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -103,6 +213,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "888c226c1c84cf88",
+      "publishedAt": "2026-12-03T14:39:35Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05824v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 45,
+      "title": {
+        "ko": "The Settle proof assistant: we can formalise every lecture",
+        "en": "The Settle proof assistant: we can formalise every lecture"
+      },
+      "summary": {
+        "ko": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We pre",
+        "en": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We pre"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "548950cd69571744",
+      "publishedAt": "2026-12-03T14:04:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05747v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 49,
+      "title": {
+        "ko": "A Counterexample to the Unimodality of the Shifted Vertex-Nullity Interlace Polynomial",
+        "en": "A Counterexample to the Unimodality of the Shifted Vertex-Nullity Interlace Polynomial"
+      },
+      "summary": {
+        "ko": "Let $q_G(x)$ be the vertex-nullity interlace polynomial of a graph $G$. We disprove Arratia, Bollobás and Sorkin's conjecture that $xq_G(1+x)$ has a unimodal coefficient sequence. We give an explicit connected graph on $2976$ vertices and show, by a separate probabilistic argument, that a connected counterexample exists on $84$ vertices. In each case the coefficient of $x^4$ in $q_G(1+x)$ is smaller than both adjacent coefficients. The numerical inequaliti",
+        "en": "Let $q_G(x)$ be the vertex-nullity interlace polynomial of a graph $G$. We disprove Arratia, Bollobás and Sorkin's conjecture that $xq_G(1+x)$ has a unimodal coefficient sequence. We give an explicit connected graph on $2976$ vertices and show, by a separate probabilistic argument, that a connected counterexample exists on $84$ vertices. In each case the coefficient of $x^4$ in $q_G(1+x)$ is smaller than both adjacent coefficients. The numerical inequaliti"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "4cb875fa8c036c79",
       "publishedAt": "2026-12-03T14:00:00Z",
       "source": "OpenAI",
@@ -117,6 +271,50 @@
       "summary": {
         "ko": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
         "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b7ce4931602f3a0a",
+      "publishedAt": "2026-12-03T11:16:54Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05493v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks",
+        "en": "Contributions to solving optimization and optimal control problems subject to stochastic disturbances using neural networks"
+      },
+      "summary": {
+        "ko": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs). A neurodynamic duplex of recurrent neural networks solves distributionally",
+        "en": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs). A neurodynamic duplex of recurrent neural networks solves distributionally"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "76446d2b5b8d742a",
+      "publishedAt": "2026-12-03T08:49:16Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05264v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras",
+        "en": "Three-Point Conformal Blocks in Type $A$ via Theta Bases and Laurent Phenomenon Algebras"
+      },
+      "summary": {
+        "ko": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of ",
+        "en": "For each ordered triple of dominant integral weights of $\\mathrm{SL}_N$, we construct a theta basis of the tensor-invariant space adapted to the three-point conformal-block filtration at every level. We realize the conformal-block algebra as an upper Laurent phenomenon algebra and use its mutation charts in the construction. For $N\\ge3$, these charts identify the locus where all frozen sections are nonzero and the product of a torus with an open subset of "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7773,204 +7971,6 @@
       "summary": {
         "ko": "Few-step flow models generate samples through a handful of large denoising transitions. Applying GRPO to such models requires introducing stochasticity into the denoising transitions, and when a single transition spans a wide range of noise levels, the choice of the resulting stochastic policy becomes a major factor in optimization. Recent constructions constrain the policy to preserve the target flow coefficients, but this constraint admits a family of po",
         "en": "Few-step flow models generate samples through a handful of large denoising transitions. Applying GRPO to such models requires introducing stochasticity into the denoising transitions, and when a single transition spans a wide range of noise levels, the choice of the resulting stochastic policy becomes a major factor in optimization. Recent constructions constrain the policy to preserve the target flow coefficients, but this constraint admits a family of po"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6a2ab7e2181a09df",
-      "publishedAt": "2026-10-30T14:42:40Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.41822v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Trainable Vector Quantization for Large Language Models",
-        "en": "Trainable Vector Quantization for Large Language Models"
-      },
-      "summary": {
-        "ko": "Vector Quantization (VQ) is a rapidly evolving technique for compressing Large Language Model (LLM) weights, reducing memory usage, and speeding up inference. However, extreme compression deteriorates model performance, which is challenging to recover due to the discrete nature of VQ parameters. Existing methods employ training-free approaches that are limited to layer-wise reconstruction loss minimization. To address this limitation, we propose TVQ, a nov",
-        "en": "Vector Quantization (VQ) is a rapidly evolving technique for compressing Large Language Model (LLM) weights, reducing memory usage, and speeding up inference. However, extreme compression deteriorates model performance, which is challenging to recover due to the discrete nature of VQ parameters. Existing methods employ training-free approaches that are limited to layer-wise reconstruction loss minimization. To address this limitation, we propose TVQ, a nov"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7e0889f04add26a5",
-      "publishedAt": "2026-10-30T14:30:47Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.41803v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 47,
-      "title": {
-        "ko": "What Standard Evaluations Hide About Detectors of Hijacked LLM Agents: Rare Attacks, Unseen Tools and Benchmark Transfer",
-        "en": "What Standard Evaluations Hide About Detectors of Hijacked LLM Agents: Rare Attacks, Unseen Tools and Benchmark Transfer"
-      },
-      "summary": {
-        "ko": "Detectors can flag hijacked large language model (LLM) agents from the traces of the tools they call. In the eleven evaluations we audited, attacks or anomalies make up 16% to 86% of the test samples, no evaluation varies that share, and six report no test on data from a second benchmark or source. We ask what such evaluations hide. On the AgentDrift and AgentDojo benchmarks we test trained detectors that read tool identities, behavior, call sequences, ste",
-        "en": "Detectors can flag hijacked large language model (LLM) agents from the traces of the tools they call. In the eleven evaluations we audited, attacks or anomalies make up 16% to 86% of the test samples, no evaluation varies that share, and six report no test on data from a second benchmark or source. We ask what such evaluations hide. On the AgentDrift and AgentDojo benchmarks we test trained detectors that read tool identities, behavior, call sequences, ste"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "59623d61a7aaaf73",
-      "publishedAt": "2026-10-30T14:18:30Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
-      "category": "ai",
-      "kind": "article",
-      "score": 49,
-      "title": {
-        "ko": "Speeding up planning decisions with AI",
-        "en": "Speeding up planning decisions with AI"
-      },
-      "summary": {
-        "ko": "Google DeepMind and UK government work together to reduce planning assessment times",
-        "en": "Google DeepMind and UK government work together to reduce planning assessment times"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4e4d198f6a8881a2",
-      "publishedAt": "2026-10-30T10:59:49Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.41569v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 52,
-      "title": {
-        "ko": "On sign patterns of Fourier coefficients of theta quotients",
-        "en": "On sign patterns of Fourier coefficients of theta quotients"
-      },
-      "summary": {
-        "ko": "Motivated by conjectures of Schlosser and Zhou on sign patterns of Fourier coefficients of infinite products, we study two families of theta quotients and their positive integral powers. We determine asymptotic formulas for their Fourier coefficients and use them to obtain explicit eventual periodic sign patterns. Our results provide new instances of the sign phenomena observed by Schlosser and Zhou and illustrate how dominant cusps determine the resulting",
-        "en": "Motivated by conjectures of Schlosser and Zhou on sign patterns of Fourier coefficients of infinite products, we study two families of theta quotients and their positive integral powers. We determine asymptotic formulas for their Fourier coefficients and use them to obtain explicit eventual periodic sign patterns. Our results provide new instances of the sign phenomena observed by Schlosser and Zhou and illustrate how dominant cusps determine the resulting"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "84abd1857de5dfd9",
-      "publishedAt": "2026-10-30T09:30:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Making it easier for websites to express AI training preferences",
-        "en": "Making it easier for websites to express AI training preferences"
-      },
-      "summary": {
-        "ko": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers.",
-        "en": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a86d24c59c826150",
-      "publishedAt": "2026-10-30T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "category": "ai",
-      "kind": "article",
-      "score": 42,
-      "title": {
-        "ko": "Community safety report and new protections for teens",
-        "en": "Community safety report and new protections for teens"
-      },
-      "summary": {
-        "ko": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting.",
-        "en": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "fef79b9e5f21cacb",
-      "publishedAt": "2026-10-30T06:43:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.41325v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "A reciprocal Schoenberg inequality and its extensions",
-        "en": "A reciprocal Schoenberg inequality and its extensions"
-      },
-      "summary": {
-        "ko": "We study reciprocal moments of the critical points of a polynomial with a simple zero at the origin. A positive similarity transforms a reciprocal derivative companion into a complex symmetric matrix. This gives a short proof of the reciprocal Schoenberg inequality and a refinement for every elementary symmetric function. We determine the optimal constants in the corresponding inequalities for every positive exponent, including the sublinear range, and ext",
-        "en": "We study reciprocal moments of the critical points of a polynomial with a simple zero at the origin. A positive similarity transforms a reciprocal derivative companion into a complex symmetric matrix. This gives a short proof of the reciprocal Schoenberg inequality and a refinement for every elementary symmetric function. We determine the optimal constants in the corresponding inequalities for every positive exponent, including the sublinear range, and ext"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "574dbaf7fc8731e4",
-      "publishedAt": "2026-10-30T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/fair-use-benefits-everyone",
-      "category": "ai",
-      "kind": "article",
-      "score": 42,
-      "title": {
-        "ko": "Fair use benefits everyone",
-        "en": "Fair use benefits everyone"
-      },
-      "summary": {
-        "ko": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
-        "en": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9e95b3dbb8b3923d",
-      "publishedAt": "2026-10-29T17:55:25Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.40618v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "An ODE-based Sampler for Discrete Diffusion Models",
-        "en": "An ODE-based Sampler for Discrete Diffusion Models"
-      },
-      "summary": {
-        "ko": "The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation. In this paper we address the question whether an analogous formulation exists for discrete diffusion models and answer it affirmatively by introducing exponential residual flows (ERFs). Our framework augments the discrete",
-        "en": "The marginals of a continuous diffusion model can be reproduced by a deterministic ordinary differential equation (ODE), known as the probability flow ODE, which provides a foundation for accelerated sampling and consistency distillation. In this paper we address the question whether an analogous formulation exists for discrete diffusion models and answer it affirmatively by introducing exponential residual flows (ERFs). Our framework augments the discrete"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

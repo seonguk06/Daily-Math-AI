@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:02:51.651869Z",
+  "generatedAt": "2026-12-05T03:38:28.108774Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -59,6 +59,94 @@
   ],
   "articles": [
     {
+      "id": "056234a9e40888ec",
+      "publishedAt": "2026-12-04T16:05:12Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+      "category": "ai",
+      "kind": "article",
+      "score": 45,
+      "title": {
+        "ko": "Commitment tuning: Training reasoning models without annotated rationales",
+        "en": "Commitment tuning: Training reasoning models without annotated rationales"
+      },
+      "summary": {
+        "ko": "General Science",
+        "en": "General Science"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7dd96501f27b5a89",
+      "publishedAt": "2026-12-04T16:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "Expanding AI access for California’s public servants",
+        "en": "Expanding AI access for California’s public servants"
+      },
+      "summary": {
+        "ko": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "en": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4d233fcb8e8623e4",
+      "publishedAt": "2026-12-04T15:30:06Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "category": "ai",
+      "kind": "article",
+      "score": 45,
+      "title": {
+        "ko": "Ash: a leading Physical AI model built for the edge",
+        "en": "Ash: a leading Physical AI model built for the edge"
+      },
+      "summary": {
+        "ko": "Ash: a leading Physical AI model built for the edge",
+        "en": "Ash: a leading Physical AI model built for the edge"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Sierra completes 3 months of work in 2 days with Codex",
+        "en": "Sierra completes 3 months of work in 2 days with Codex"
+      },
+      "summary": {
+        "ko": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+        "en": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "5eca8860eaebf67e",
       "publishedAt": "2026-12-04T00:00:00Z",
       "source": "Hugging Face",
@@ -103,6 +191,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "ea0ebde267e62bb4",
+      "publishedAt": "2026-12-03T18:17:20Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06200v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 62,
+      "title": {
+        "ko": "Rescaling shapes the geometry and dynamics of learning in ReLU networks",
+        "en": "Rescaling shapes the geometry and dynamics of learning in ReLU networks"
+      },
+      "summary": {
+        "ko": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set wh",
+        "en": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set wh"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "cb82602406833db5",
       "publishedAt": "2026-12-03T18:03:14Z",
       "source": "arXiv",
@@ -117,6 +227,50 @@
       "summary": {
         "ko": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, w",
         "en": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, w"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e897949d58a8c6ef",
+      "publishedAt": "2026-12-03T17:44:48Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06157v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+        "en": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs"
+      },
+      "summary": {
+        "ko": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can ",
+        "en": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text processing but still release contraindicated therapies under missing tests and omit mandatory clinical duties. We investigate whether formal medical verification can "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e365e40c996f2cd5",
+      "publishedAt": "2026-12-03T17:36:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06134v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 57,
+      "title": {
+        "ko": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
+        "en": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery"
+      },
+      "summary": {
+        "ko": "Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii) a post-fix specificity collapse, where end-to-end agents achieve high pre-fix recall (74.84%-76.96%) but nea",
+        "en": "Autonomous vulnerability discovery agents powered by large language models (LLMs) hold promise for auditing production codebases, yet enabling them to recursively self-improve (RSI) from their own execution trajectories faces three obstacles: (i) historical benchmark contamination that leaks ground-truth labels or inverts pre/post-fix polarity; (ii) a post-fix specificity collapse, where end-to-end agents achieve high pre-fix recall (74.84%-76.96%) but nea"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -213,6 +367,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "e58b745b9bf032c7",
+      "publishedAt": "2026-12-03T15:15:31Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05890v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 57,
+      "title": {
+        "ko": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+        "en": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B"
+      },
+      "summary": {
+        "ko": "MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing reasoning loops. Their evaluation did not report the model with thinking off, which is its default mode. We preregistered and ran that comparison. Both of the authors' thinking-on scores reprodu",
+        "en": "MIT CSAIL researchers reported in November 2026 that GPT-6 Astra, editing 131,072 weights of the small reasoning model Qwen3.5-0.8B without training, raised its MATH-500 accuracy from 7.9 to 48.1 percent in thinking mode. The authors attribute the gain to repairing reasoning loops. Their evaluation did not report the model with thinking off, which is its default mode. We preregistered and ran that comparison. Both of the authors' thinking-on scores reprodu"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f51ef6dbf6327e9b",
+      "publishedAt": "2026-12-03T14:52:54Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05848v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 36,
+      "title": {
+        "ko": "Large Language Models for Computational Social Science",
+        "en": "Large Language Models for Computational Social Science"
+      },
+      "summary": {
+        "ko": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs acc",
+        "en": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that audit and improve research quality. We analyze recent advances across sociology, political science, psychology, anthropology, economics, and related fields, revealing how LLMs acc"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "888c226c1c84cf88",
       "publishedAt": "2026-12-03T14:39:35Z",
       "source": "arXiv",
@@ -279,6 +477,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "5f6874adc963d944",
+      "publishedAt": "2026-12-03T12:43:09Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05598v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 37,
+      "title": {
+        "ko": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+        "en": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks"
+      },
+      "summary": {
+        "ko": "We consider rare-event estimation for stochastic reaction networks, where standard Monte Carlo simulation becomes inefficient due to high relative variance of the underlying random variable. We formulate variance reduction as a stochastic optimal control problem and use its linear Kolmogorov backward equation representation to construct near-optimal importance sampling propensities. The high-dimensional value function is approximated offline in low-rank te",
+        "en": "We consider rare-event estimation for stochastic reaction networks, where standard Monte Carlo simulation becomes inefficient due to high relative variance of the underlying random variable. We formulate variance reduction as a stochastic optimal control problem and use its linear Kolmogorov backward equation representation to construct near-optimal importance sampling propensities. The high-dimensional value function is approximated offline in low-rank te"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "b7ce4931602f3a0a",
       "publishedAt": "2026-12-03T11:16:54Z",
       "source": "arXiv",
@@ -293,6 +513,28 @@
       "summary": {
         "ko": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs). A neurodynamic duplex of recurrent neural networks solves distributionally",
         "en": "This thesis develops methods for solving optimization and optimal control problems under uncertainty. It compares direct and indirect methods for chance-constrained optimal control, using copulas to capture dependence among uncertain parameters. It also uses the Karush-Kuhn-Tucker conditions to derive solvers for optimization problems based on ordinary differential equations (ODEs). A neurodynamic duplex of recurrent neural networks solves distributionally"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0ff88f135e954e4a",
+      "publishedAt": "2026-12-03T10:14:06Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05405v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 37,
+      "title": {
+        "ko": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus",
+        "en": "A proof-theoretic generalization of the Logic of Proofs to sequent calculus"
+      },
+      "summary": {
+        "ko": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of Hilbert-style proofs. Our proof system, $\\mathcal{G}\\mathsf{LGP(S4)}$, is a cut-free Gentzen-style sequent system, consisting of rules operating on sequents carrying terms that encode the structure of their proofs. We show that $\\mathcal{G}\\mathsf{L",
+        "en": "We introduce $\\mathsf{LGP(S4)}$, in which proof terms correspond to Gentzen-style sequent proofs, in contrast to Artemov's Logic of Proofs $\\mathsf{LP}$, whose proof terms we read as reflecting the structure of Hilbert-style proofs. Our proof system, $\\mathcal{G}\\mathsf{LGP(S4)}$, is a cut-free Gentzen-style sequent system, consisting of rules operating on sequents carrying terms that encode the structure of their proofs. We show that $\\mathcal{G}\\mathsf{L"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -337,6 +579,28 @@
       "summary": {
         "ko": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
         "en": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "19bbb9bf5bf1bd9d",
+      "publishedAt": "2026-12-03T06:54:51Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05104v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 37,
+      "title": {
+        "ko": "A Restricted Primorial Criterion Equivalent to the Riemann Hypothesis",
+        "en": "A Restricted Primorial Criterion Equivalent to the Riemann Hypothesis"
+      },
+      "summary": {
+        "ko": "Let $p_1=2 e^{γ_k}\\log\\log N_j^{(k)}\\qquad(j\\ge1). \\] The proof defines a restricted comparison function and obtains an exact identity expressing it as Nicolas's classical comparison function multiplied by a finite-factor correction. The logarithm of this correction is asymptotic to $-\\log N_k/(x\\log x)$. Under the failure of RH, Nicolas's result that the normalized primorial discrepancy is unbounded below yields positive excursions of the classical compar",
+        "en": "Let $p_1=2 e^{γ_k}\\log\\log N_j^{(k)}\\qquad(j\\ge1). \\] The proof defines a restricted comparison function and obtains an exact identity expressing it as Nicolas's classical comparison function multiplied by a finite-factor correction. The logarithm of this correction is asymptotic to $-\\log N_k/(x\\log x)$. Under the failure of RH, Nicolas's result that the normalized primorial discrepancy is unbounded below yields positive excursions of the classical compar"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7707,270 +7971,6 @@
       "summary": {
         "ko": "Zeroth-order (ZO) optimization has emerged as a promising approach for memory-efficient large language model (LLM) post-training, yet its reliable application to reinforcement learning with verifiable rewards (RLVR) remains largely unexplored. Motivated by the distinct data regimes of on-policy RL and fixed-data optimization, we develop a generic variance-theoretic framework to investigate what limits the reliability of ZO gradient estimation. Our analysis",
         "en": "Zeroth-order (ZO) optimization has emerged as a promising approach for memory-efficient large language model (LLM) post-training, yet its reliable application to reinforcement learning with verifiable rewards (RLVR) remains largely unexplored. Motivated by the distinct data regimes of on-policy RL and fixed-data optimization, we develop a generic variance-theoretic framework to investigate what limits the reliability of ZO gradient estimation. Our analysis"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5d33ed0c66ace544",
-      "publishedAt": "2026-11-02T15:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/grid-protectors-program",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Introducing the Grid Protectors Program",
-        "en": "Introducing the Grid Protectors Program"
-      },
-      "summary": {
-        "ko": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-        "en": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f8d43d45e84df800",
-      "publishedAt": "2026-11-02T14:48:57Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03233v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "Axion 1.0: Open Agent Foundation Models, Simplified",
-        "en": "Axion 1.0: Open Agent Foundation Models, Simplified"
-      },
-      "summary": {
-        "ko": "We introduce Axion 1.0, a fully open agent foundation model that combines strong and broad agentic capabilities with a remarkably simple training recipe. Axion 1.0 is trained in only three stages: two lightweight supervised fine-tuning stages followed by reinforcement learning, without dedicated mid-training, direct preference optimization (DPO), or on-policy distillation (OPD). The first SFT stage develops strong self-contained reasoning through model-awa",
-        "en": "We introduce Axion 1.0, a fully open agent foundation model that combines strong and broad agentic capabilities with a remarkably simple training recipe. Axion 1.0 is trained in only three stages: two lightweight supervised fine-tuning stages followed by reinforcement learning, without dedicated mid-training, direct preference optimization (DPO), or on-policy distillation (OPD). The first SFT stage develops strong self-contained reasoning through model-awa"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "88869bc2de49cdd1",
-      "publishedAt": "2026-11-02T14:46:11Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03225v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Human Variations on AI Mathematics",
-        "en": "Human Variations on AI Mathematics"
-      },
-      "summary": {
-        "ko": "This article is motivated by the OpenAI manuscripts \"Minimal metrics and interior injectivity for nef adjoints\" and \"Log abundance in characteristic zero\". We establish a jet comparison for metrics with minimal singularities and use it to prove a dlt-type extension theorem. Combined with geometric arguments from the latter manuscript, this yields an alternative analytic proof of its Theorem~3.1.",
-        "en": "This article is motivated by the OpenAI manuscripts \"Minimal metrics and interior injectivity for nef adjoints\" and \"Log abundance in characteristic zero\". We establish a jet comparison for metrics with minimal singularities and use it to prove a dlt-type extension theorem. Combined with geometric arguments from the latter manuscript, this yields an alternative analytic proof of its Theorem~3.1."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2a2dc59a7550a030",
-      "publishedAt": "2026-11-02T14:08:17Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03169v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "An Erdős-Pach-Pollack-Tuza theorem for oriented diameter",
-        "en": "An Erdős-Pach-Pollack-Tuza theorem for oriented diameter"
-      },
-      "summary": {
-        "ko": "The oriented diameter of a bridgeless graph is the minimum diameter of its strong orientations. Erdős, Pach, Pollack and Tuza proved that every connected graph of order $n$ and minimum degree $δ\\ge 2$ has diameter at most $3n/(δ+1)-1$, which is sharp up to an additive constant. Cochran and Wang conjectured that the oriented diameter obeys the same bound up to an absolute additive constant. We prove this conjecture: every bridgeless graph of order $n$ and m",
-        "en": "The oriented diameter of a bridgeless graph is the minimum diameter of its strong orientations. Erdős, Pach, Pollack and Tuza proved that every connected graph of order $n$ and minimum degree $δ\\ge 2$ has diameter at most $3n/(δ+1)-1$, which is sharp up to an additive constant. Cochran and Wang conjectured that the oriented diameter obeys the same bound up to an absolute additive constant. We prove this conjecture: every bridgeless graph of order $n$ and m"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "78b1e5d3ea0a57d7",
-      "publishedAt": "2026-11-02T13:38:56Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03124v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Hodge--Riemann relations for $m$-positive and generalized $m$-positive forms",
-        "en": "Hodge--Riemann relations for $m$-positive and generalized $m$-positive forms"
-      },
-      "summary": {
-        "ko": "We study Hodge--Riemann relations for ordinary, sequential, and weak $m$-positive real $(1,1)$-forms in complex dimension $d$. For ordinary $m$-positive forms, we prove the fully mixed relations in every permitted bidegree without assuming semipositivity, generalizing results by Xiao. As a generalization of ordinary $m$-positivity, sequential $m$-positivity is defined by the hyperbolicity cones of successive directional derivatives of the determinant. We f",
-        "en": "We study Hodge--Riemann relations for ordinary, sequential, and weak $m$-positive real $(1,1)$-forms in complex dimension $d$. For ordinary $m$-positive forms, we prove the fully mixed relations in every permitted bidegree without assuming semipositivity, generalizing results by Xiao. As a generalization of ordinary $m$-positivity, sequential $m$-positivity is defined by the hyperbolicity cones of successive directional derivatives of the determinant. We f"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5a014341bc3fc0f1",
-      "publishedAt": "2026-11-02T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/lifeval",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "LifeVal",
-        "en": "LifeVal"
-      },
-      "summary": {
-        "ko": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-        "en": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "945f879ef3a469b4",
-      "publishedAt": "2026-11-02T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/dan-driscoll-joins-openai",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
-        "en": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization"
-      },
-      "summary": {
-        "ko": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies.",
-        "en": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4094d4340f9e66f9",
-      "publishedAt": "2026-11-02T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/qodo-codex-plugin",
-      "category": "ai",
-      "kind": "article",
-      "score": 44,
-      "title": {
-        "ko": "Qodo builds context into AI code review with Codex",
-        "en": "Qodo builds context into AI code review with Codex"
-      },
-      "summary": {
-        "ko": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-        "en": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8a17364a41eb6950",
-      "publishedAt": "2026-10-30T17:47:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.42107v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Band Random Graphs: Connectivity, Geometry, and Transport",
-        "en": "Band Random Graphs: Connectivity, Geometry, and Transport"
-      },
-      "summary": {
-        "ko": "Let $G(n,p,m)$ be the random subgraph of the cycle power $C_n^m$ obtained by retaining each edge independently with probability $p$. We study connectivity, component geometry, and random walks throughout the regime $\\log n\\ll m 1$, uniformly over $p\\geq c\\log n/(2m)$, the lazy-walk spectral gap is asymptotic in probability to that of $C_n^m$. In the same range, the mean hitting time of simple random walk satisfies, uniformly over distinct $x,y$, $$ H_G(x,y",
-        "en": "Let $G(n,p,m)$ be the random subgraph of the cycle power $C_n^m$ obtained by retaining each edge independently with probability $p$. We study connectivity, component geometry, and random walks throughout the regime $\\log n\\ll m 1$, uniformly over $p\\geq c\\log n/(2m)$, the lazy-walk spectral gap is asymptotic in probability to that of $C_n^m$. In the same range, the mean hitting time of simple random walk satisfies, uniformly over distinct $x,y$, $$ H_G(x,y"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "293d9ee4740f0abc",
-      "publishedAt": "2026-10-30T17:46:04Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.42104v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "Hyperbolic Inverse Reinforcement Learning",
-        "en": "Hyperbolic Inverse Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Inverse reinforcement learning (IRL) seeks to infer the reward function underlying observed behavior, but its predictive accuracy and interpretability depend on how that reward is computed from the underlying features. While prior IRL reward functions have been implemented through a variety of techniques including linear weights, neural networks, or other function approximators, none make assumptions about the geometry of the underlying feature space. Insp",
-        "en": "Inverse reinforcement learning (IRL) seeks to infer the reward function underlying observed behavior, but its predictive accuracy and interpretability depend on how that reward is computed from the underlying features. While prior IRL reward functions have been implemented through a variety of techniques including linear weights, neural networks, or other function approximators, none make assumptions about the geometry of the underlying feature space. Insp"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a28043250cae5d18",
-      "publishedAt": "2026-10-30T16:54:16Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.42024v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Know When the Equation Is Wrong: Structural Uncertainty for LLM-Guided Symbolic Regression under Extrapolation",
-        "en": "Know When the Equation Is Wrong: Structural Uncertainty for LLM-Guided Symbolic Regression under Extrapolation"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) can help discover mathematical equations from data, but most LLM-guided symbolic regression methods focus on a single best equation without quantifying uncertainty over alternative functional forms. This is challenging because distinct equations can fit the observed data similarly while producing substantially different extrapolations. Our experiments on the LLM-SRBench dataset show that standard conformal intervals achieve nom",
-        "en": "Large language models (LLMs) can help discover mathematical equations from data, but most LLM-guided symbolic regression methods focus on a single best equation without quantifying uncertainty over alternative functional forms. This is challenging because distinct equations can fit the observed data similarly while producing substantially different extrapolations. Our experiments on the LLM-SRBench dataset show that standard conformal intervals achieve nom"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "363a956b20caa319",
-      "publishedAt": "2026-10-30T16:05:17Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2610.41949v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning",
-        "en": "Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Few-step flow models generate samples through a handful of large denoising transitions. Applying GRPO to such models requires introducing stochasticity into the denoising transitions, and when a single transition spans a wide range of noise levels, the choice of the resulting stochastic policy becomes a major factor in optimization. Recent constructions constrain the policy to preserve the target flow coefficients, but this constraint admits a family of po",
-        "en": "Few-step flow models generate samples through a handful of large denoising transitions. Applying GRPO to such models requires introducing stochasticity into the denoising transitions, and when a single transition spans a wide range of noise levels, the choice of the resulting stochastic policy becomes a major factor in optimization. Recent constructions constrain the policy to preserve the target flow coefficients, but this constraint admits a family of po"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

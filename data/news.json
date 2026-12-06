@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:38:28.108774Z",
+  "generatedAt": "2026-12-06T03:13:50.094141Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "4f74d0be62886077",
+      "publishedAt": "2026-12-05T09:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "category": "ai",
+      "kind": "article",
+      "score": 58,
+      "title": {
+        "ko": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+      },
+      "summary": {
+        "ko": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "056234a9e40888ec",
       "publishedAt": "2026-12-04T16:05:12Z",
@@ -191,6 +213,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "016da3002ccb3da1",
+      "publishedAt": "2026-12-03T18:34:32Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06233v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+        "en": "CADRoom3D: One Image, Shared Geometry, Structured Rooms"
+      },
+      "summary": {
+        "ko": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape informat",
+        "en": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape informat"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "ea0ebde267e62bb4",
       "publishedAt": "2026-12-03T18:17:20Z",
       "source": "arXiv",
@@ -205,6 +249,28 @@
       "summary": {
         "ko": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set wh",
         "en": "The rescaling symmetry of neural networks with homogeneous activations partitions the parameter space into orbits of observationally equivalent configurations. Gradient flow then confines every trajectory to an invariant set $\\mathcal{H}(c)$, a quadratic algebraic affine set fixed at initialization and indexed by the balance vector $c$. Prior work has revealed how gradient flow dynamics can be influenced by the geometry and topology of the invariant set wh"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ec2e98cde6f6b003",
+      "publishedAt": "2026-12-03T18:03:52Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06175v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
+        "en": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems"
+      },
+      "summary": {
+        "ko": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial approximate solutions with grid-restricted translations. A final Fine-Tuning Optimization (FTO) stage then refines these discrete translations into continuous co",
+        "en": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial approximate solutions with grid-restricted translations. A final Fine-Tuning Optimization (FTO) stage then refines these discrete translations into continuous co"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -257,6 +323,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "f403a4f9a8b80ae5",
+      "publishedAt": "2026-12-03T17:38:49Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06139v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+        "en": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents"
+      },
+      "summary": {
+        "ko": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these systems, it argues that AI training reproduces the imbalance between goals and means Merton described. Optimization rewards goals, such as task com",
+        "en": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the training and deployment of these systems, it argues that AI training reproduces the imbalance between goals and means Merton described. Optimization rewards goals, such as task com"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "e365e40c996f2cd5",
       "publishedAt": "2026-12-03T17:36:07Z",
       "source": "arXiv",
@@ -293,6 +381,28 @@
       "summary": {
         "ko": "Generative AI",
         "en": "Generative AI"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7ecfc5d1e6f7161a",
+      "publishedAt": "2026-12-03T16:51:35Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.06059v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+        "en": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization"
+      },
+      "summary": {
+        "ko": "Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment. Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts. We study shifts in group proportions, such as changes in the relative frequencies of text-prompt categories or protein-backbone classes. To address these shifts, we propose Group Distribut",
+        "en": "Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment. Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts. We study shifts in group proportions, such as changes in the relative frequencies of text-prompt categories or protein-backbone classes. To address these shifts, we propose Group Distribut"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -411,6 +521,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "76401872db3061fd",
+      "publishedAt": "2026-12-03T14:48:23Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05838v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees",
+        "en": "Sharp Leaf Bounds and Intrinsic Distances for Merge Trees"
+      },
+      "summary": {
+        "ko": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from $T$ to $S$ through trees with at most $k$ leaves. Every rectifiable path through trees with at most $k$ leaves can be replaced, without inc",
+        "en": "The interleaving distance $d_I$ on merge trees is intrinsic, but the paths that realize it may pass through trees with many more leaves than their endpoints. For finite merge trees $T,S$ and an integer $k$ at least the number of leaves of either endpoint, let $d_k(T,S)$ be the infimum of the $d_I$-lengths of paths from $T$ to $S$ through trees with at most $k$ leaves. Every rectifiable path through trees with at most $k$ leaves can be replaced, without inc"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "3f93b0f1131b0842",
+      "publishedAt": "2026-12-03T14:45:56Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05834v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 36,
+      "title": {
+        "ko": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
+        "en": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems"
+      },
+      "summary": {
+        "ko": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user's own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user's own interaction history before any synthetic edge enters the trainin",
+        "en": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user's own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user's own interaction history before any synthetic edge enters the trainin"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "888c226c1c84cf88",
       "publishedAt": "2026-12-03T14:39:35Z",
       "source": "arXiv",
@@ -425,6 +579,28 @@
       "summary": {
         "ko": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We pre",
         "en": "Settle is a new proof assistant designed to be suitable for writing mathematics lectures. Its input uses Python, one of the most popular coding languages. Its output is a usual mathematical text (rendered using LaTeX). The text in the output is generated in parallel with the proof being checked; that is, what the students see is exactly what was checked. Apart from being user-friendly, Settle is also powerful, and this is what we test in this paper. We pre"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "13352df0e8775674",
+      "publishedAt": "2026-12-03T14:35:48Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05817v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 36,
+      "title": {
+        "ko": "The polyhedra with given automorphism group and minimal number of vertices",
+        "en": "The polyhedra with given automorphism group and minimal number of vertices"
+      },
+      "summary": {
+        "ko": "Let $G$ be a polyhedron (planar, $3$-connected graph) with $p$ vertices, and automorphism group $\\text{Aut}(G)$. For every attainable $\\text{Aut}(G)$, we find the minimal $p$, and construct all corresponding solutions $G$. The nature of this problem creates an interesting interplay between spherical geometry, abstract algebra, and graph theory.",
+        "en": "Let $G$ be a polyhedron (planar, $3$-connected graph) with $p$ vertices, and automorphism group $\\text{Aut}(G)$. For every attainable $\\text{Aut}(G)$, we find the minimal $p$, and construct all corresponding solutions $G$. The nature of this problem creates an interesting interplay between spherical geometry, abstract algebra, and graph theory."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -469,6 +645,28 @@
       "summary": {
         "ko": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
         "en": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "3adcdda5fdc7c568",
+      "publishedAt": "2026-12-03T13:17:30Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05663v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "Additive LePage representation and consequences",
+        "en": "Additive LePage representation and consequences"
+      },
+      "summary": {
+        "ko": "This paper uses the LePage representation to transfer tools from Poisson space to stable laws. We derive Poincar{é}, logarithmic Sobolev and concentration inequalities for $α$-stable distributions by transferring their Poisson-space counterparts. The Poincar{é} inequality is obtained in a nonlocal form, sharp in the symmetric Cauchy case, and the concentration inequality gives exponential bounds for bounded functionals despite the heavy tails. We also quan",
+        "en": "This paper uses the LePage representation to transfer tools from Poisson space to stable laws. We derive Poincar{é}, logarithmic Sobolev and concentration inequalities for $α$-stable distributions by transferring their Poisson-space counterparts. The Poincar{é} inequality is obtained in a nonlocal form, sharp in the symmetric Cauchy case, and the concentration inequality gives exponential bounds for bounded functionals despite the heavy tails. We also quan"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7773,204 +7971,6 @@
       "summary": {
         "ko": "We prove the algebraicity of period images in arithmetic quotients without using o-minimality. The proof uses infinitesimal neighborhoods and formal algebraization to recover the images and the maps from their algebraic sources. Hodge positivity and an algebraic ampleness criterion yield the Griffiths polarization and quasi-projectivity. For lifted images, we construct Stein neighborhoods and holomorphic matrix realizations of the Hodge filtration. On clos",
         "en": "We prove the algebraicity of period images in arithmetic quotients without using o-minimality. The proof uses infinitesimal neighborhoods and formal algebraization to recover the images and the maps from their algebraic sources. Hodge positivity and an algebraic ampleness criterion yield the Griffiths polarization and quasi-projectivity. For lifted images, we construct Stein neighborhoods and holomorphic matrix realizations of the Hodge filtration. On clos"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "019edb616369c332",
-      "publishedAt": "2026-11-03T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
-        "en": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer"
-      },
-      "summary": {
-        "ko": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning.",
-        "en": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a6f54d325d31634f",
-      "publishedAt": "2026-11-03T00:00:00Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/transformers-mic",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "Transformers Model Integration Contracts",
-        "en": "Transformers Model Integration Contracts"
-      },
-      "summary": {
-        "ko": "Transformers Model Integration Contracts",
-        "en": "Transformers Model Integration Contracts"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f2751631c0ee308c",
-      "publishedAt": "2026-11-02T18:17:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03555v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study",
-        "en": "MCP Tool Poisoning in Agentic AI Frameworks: A Cross-Framework Measurement Study"
-      },
-      "summary": {
-        "ko": "The Model Context Protocol (MCP) lets agentic AI frameworks connect language models to external tool providers, but it carries attacker-controlled content (tool descriptions, schema fields, and response data) into model context without validation. Prior benchmarks measure model compliance with poisoned instructions without confirming real execution. We present the first cross-framework measurement of MCP tool poisoning with real tool execution. A 25-class ",
-        "en": "The Model Context Protocol (MCP) lets agentic AI frameworks connect language models to external tool providers, but it carries attacker-controlled content (tool descriptions, schema fields, and response data) into model context without validation. Prior benchmarks measure model compliance with poisoned instructions without confirming real execution. We present the first cross-framework measurement of MCP tool poisoning with real tool execution. A 25-class "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0d297090385ad5a7",
-      "publishedAt": "2026-11-02T18:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Preparing our next security sprint to harden OpenAI",
-        "en": "Preparing our next security sprint to harden OpenAI"
-      },
-      "summary": {
-        "ko": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-        "en": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "bca108e4c77bd86b",
-      "publishedAt": "2026-11-02T18:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Rewarding defenders with bigger bug bounties",
-        "en": "Rewarding defenders with bigger bug bounties"
-      },
-      "summary": {
-        "ko": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-        "en": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e15d0ffba712acef",
-      "publishedAt": "2026-11-02T16:20:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03377v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 55,
-      "title": {
-        "ko": "Same Outputs, Different Scores: Auditing the Unchecked Graders of Multimodal LLM Benchmarks",
-        "en": "Same Outputs, Different Scores: Auditing the Unchecked Graders of Multimodal LLM Benchmarks"
-      },
-      "summary": {
-        "ko": "Every multimodal-LLM multiple-choice benchmark ends with a scoring rule that converts a model's response, often free-form text rather than a clean option letter, into a right/wrong verdict, buried in its code. Unlike the dataset, this rule is chosen without justification and left unexamined, yet it sets the published number. We reproduce the official scorers of eight peer-reviewed benchmarks on five open vision-language models (VLMs) that fit a single 16 G",
-        "en": "Every multimodal-LLM multiple-choice benchmark ends with a scoring rule that converts a model's response, often free-form text rather than a clean option letter, into a right/wrong verdict, buried in its code. Unlike the dataset, this rule is chosen without justification and left unexamined, yet it sets the published number. We reproduce the official scorers of eight peer-reviewed benchmarks on five open vision-language models (VLMs) that fit a single 16 G"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9f8b76bc7f95aca5",
-      "publishedAt": "2026-11-02T15:31:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03293v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "ENGINE: Endogenous Variational MultiScale Optimization for Zeroth-Order LLM Fine-Tuning",
-        "en": "ENGINE: Endogenous Variational MultiScale Optimization for Zeroth-Order LLM Fine-Tuning"
-      },
-      "summary": {
-        "ko": "Zeroth-order (ZO) optimization enables memory-efficient large language model (LLM) fine-tuning, and recent methods incorporate curvature-aware strategies. However, in the high-dimensional parameter space of LLMs, these methods inherently suffer from exploding gradient variance and prohibitive costs. Conversely, confining updates to a low-dimensional subspace reduces variance but discards critical high-dimensional information, degrading performance. This cr",
-        "en": "Zeroth-order (ZO) optimization enables memory-efficient large language model (LLM) fine-tuning, and recent methods incorporate curvature-aware strategies. However, in the high-dimensional parameter space of LLMs, these methods inherently suffer from exploding gradient variance and prohibitive costs. Conversely, confining updates to a low-dimensional subspace reduces variance but discards critical high-dimensional information, degrading performance. This cr"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "277870ffc8d71544",
-      "publishedAt": "2026-11-02T15:30:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/scaling-git-at-openai",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Scaling Git at OpenAI",
-        "en": "Scaling Git at OpenAI"
-      },
-      "summary": {
-        "ko": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-        "en": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5f796bfd2bcb305a",
-      "publishedAt": "2026-11-02T15:07:18Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.03260v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "The Cost of Mismatch: Noise Amplification in Zeroth-Order Reinforcement Learning",
-        "en": "The Cost of Mismatch: Noise Amplification in Zeroth-Order Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Zeroth-order (ZO) optimization has emerged as a promising approach for memory-efficient large language model (LLM) post-training, yet its reliable application to reinforcement learning with verifiable rewards (RLVR) remains largely unexplored. Motivated by the distinct data regimes of on-policy RL and fixed-data optimization, we develop a generic variance-theoretic framework to investigate what limits the reliability of ZO gradient estimation. Our analysis",
-        "en": "Zeroth-order (ZO) optimization has emerged as a promising approach for memory-efficient large language model (LLM) post-training, yet its reliable application to reinforcement learning with verifiable rewards (RLVR) remains largely unexplored. Motivated by the distinct data regimes of on-policy RL and fixed-data optimization, we develop a generic variance-theoretic framework to investigate what limits the reliability of ZO gradient estimation. Our analysis"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

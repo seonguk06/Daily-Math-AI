@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T03:28:39.496628Z",
+  "generatedAt": "2026-12-08T07:40:27.361427Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "560fbf9ec5c6f781",
+      "publishedAt": "2026-12-07T17:33:45Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11547v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 64,
+      "title": {
+        "ko": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+        "en": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance"
+      },
+      "summary": {
+        "ko": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions. This often involves composing empirical observations and analysis into valid claims. It begins with model behavior as the unit of analysis, then progressively expands that bo",
+        "en": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions. This often involves composing empirical observations and analysis into valid claims. It begins with model behavior as the unit of analysis, then progressively expands that bo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "416a501285ffb737",
+      "publishedAt": "2026-12-07T17:16:51Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11518v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "A Unified Merge Calculus for Learning-Rate Scaling on Neural Computation Graphs",
+        "en": "A Unified Merge Calculus for Learning-Rate Scaling on Neural Computation Graphs"
+      },
+      "summary": {
+        "ko": "Learning-rate selection is one of the most consequential and repeatedly tuned decisions in modern deep learning, and the ability to transfer it quickly across widths, depths, and architectures can substantially reduce the cost of scaling new models. Existing transfer laws explain width through maximal-update parameterization and depth through depth-based scaling laws, but many modern architectures are better described as neural computation graphs with hete",
+        "en": "Learning-rate selection is one of the most consequential and repeatedly tuned decisions in modern deep learning, and the ability to transfer it quickly across widths, depths, and architectures can substantially reduce the cost of scaling new models. Existing transfer laws explain width through maximal-update parameterization and depth through depth-based scaling laws, but many modern architectures are better described as neural computation graphs with hete"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "18e570fedd996fff",
+      "publishedAt": "2026-12-07T16:19:24Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11400v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "Dual-distance optimization for geographically and temporally neural network weighted regression in surface-ocean pCO2 prediction",
+        "en": "Dual-distance optimization for geographically and temporally neural network weighted regression in surface-ocean pCO2 prediction"
+      },
+      "summary": {
+        "ko": "Accurate reconstruction of surface-ocean partial pressure of carbon dioxide ($p\\mathrm{CO}_2$) is important for estimating air-sea $\\mathrm{CO}_2$ exchange. With limited and unevenly distributed observations, local prediction requires appropriate weights for the available observations. Geographically and temporally neural network weighted regression (GTNNWR) learns weights from spatial and temporal information, then uses them to adjust regression coefficie",
+        "en": "Accurate reconstruction of surface-ocean partial pressure of carbon dioxide ($p\\mathrm{CO}_2$) is important for estimating air-sea $\\mathrm{CO}_2$ exchange. With limited and unevenly distributed observations, local prediction requires appropriate weights for the available observations. Geographically and temporally neural network weighted regression (GTNNWR) learns weights from spatial and temporal information, then uses them to adjust regression coefficie"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "61491fc6fae7ad43",
+      "publishedAt": "2026-12-07T15:53:46Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11346v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding",
+        "en": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding"
+      },
+      "summary": {
+        "ko": "Causal diffusion language models (DLMs) combine the parallel decoding of diffusion with the tractability of autoregressive models. However, existing practice largely inherits its decoding order and reinforcement learning (RL) objective from bidirectional DLMs, leaving principles specific to the causal setting underexplored. We show that the confidence-based arbitrary order adopted from bidirectional DLMs is harmful, as it lets the model commit leap tokens ",
+        "en": "Causal diffusion language models (DLMs) combine the parallel decoding of diffusion with the tractability of autoregressive models. However, existing practice largely inherits its decoding order and reinforcement learning (RL) objective from bidirectional DLMs, leaving principles specific to the causal setting underexplored. We show that the confidence-based arbitrary order adopted from bidirectional DLMs is harmful, as it lets the model commit leap tokens "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "dfe971b722ea50f3",
+      "publishedAt": "2026-12-07T14:36:42Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11198v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+        "en": "Sheaf-Based Geometric Transport for Structure-Based Drug Design"
+      },
+      "summary": {
+        "ko": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily throug",
+        "en": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily throug"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "813c0408c1f0ecad",
+      "publishedAt": "2026-12-07T14:21:55Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11172v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+        "en": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths"
+      },
+      "summary": {
+        "ko": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate requires changing the responses that would fail. Changing a response that would succeed is, in contrast, an unnecessary intervention: it cannot raise the success ",
+        "en": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate requires changing the responses that would fail. Changing a response that would succeed is, in contrast, an unnecessary intervention: it cannot raise the success "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ddf91dd1c3b1ac30",
+      "publishedAt": "2026-12-07T14:19:33Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.11167v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Strong transcendental holomorphic Morse inequality on compact Kähler manifolds",
+        "en": "Strong transcendental holomorphic Morse inequality on compact Kähler manifolds"
+      },
+      "summary": {
+        "ko": "We study the strong version of Demailly's conjecture on the transcendental Morse inequality for compact Kähler manifolds, that is, the volume of a real $(1,1)$-Bott--Chern class is bounded from below by the index-at-most-one Morse integral of each of its smooth representatives. We first establish this conjecture for all projective manifolds, for all compact Kähler manifolds of dimension at most three and, more generally, under conditions on the base of the",
+        "en": "We study the strong version of Demailly's conjecture on the transcendental Morse inequality for compact Kähler manifolds, that is, the volume of a real $(1,1)$-Bott--Chern class is bounded from below by the index-at-most-one Morse integral of each of its smooth representatives. We first establish this conjecture for all projective manifolds, for all compact Kähler manifolds of dimension at most three and, more generally, under conditions on the base of the"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7f5dead9efb661b2",
+      "publishedAt": "2026-12-07T09:01:09Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.10644v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "An Average-Case Talagrand Inequality with Applications to Quantum Speedups",
+        "en": "An Average-Case Talagrand Inequality with Applications to Quantum Speedups"
+      },
+      "summary": {
+        "ko": "Talagrand's convex distance inequality gives sharp concentration on the Boolean hypercube in terms of local Euclidean certificates. We prove a generalization in terms of averaged certificates, which applies when a function is sensitive to a coordinate at a few points but not on average. Our proof extends Marton's optimal transport approach to Talagrand's inequality, which works with couplings of probability distributions. We construct a new coupling that s",
+        "en": "Talagrand's convex distance inequality gives sharp concentration on the Boolean hypercube in terms of local Euclidean certificates. We prove a generalization in terms of averaged certificates, which applies when a function is sensitive to a coordinate at a few points but not on average. Our proof extends Marton's optimal transport approach to Talagrand's inequality, which works with couplings of probability distributions. We construct a new coupling that s"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "4f74d0be62886077",
       "publishedAt": "2026-12-05T09:00:00Z",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Direct Nash Optimization (DNO) aligns a language model to a general preference function by approximating the Nash equilibrium of a two-player preference game. Its practical variant, DNO-Prct, iterates on-policy sampling, LLM-based rating of the samples together with a teacher's gold response, large-margin preference-pair selection and a DPO-style contrastive update. We re-implement DNO-Prct independently and study it on two open-weight instruct models, Lla",
         "en": "Direct Nash Optimization (DNO) aligns a language model to a general preference function by approximating the Nash equilibrium of a two-player preference game. Its practical variant, DNO-Prct, iterates on-policy sampling, LLM-based rating of the samples together with a teacher's gold response, large-margin preference-pair selection and a DPO-style contrastive update. We re-implement DNO-Prct independently and study it on two open-weight instruct models, Lla"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8dd25abc5b113f71",
-      "publishedAt": "2026-11-03T17:55:25Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.05270v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 61,
-      "title": {
-        "ko": "iGC: Antibody Optimization via Reinforcement Learning over a Learned Somatic Hypermutation Prior",
-        "en": "iGC: Antibody Optimization via Reinforcement Learning over a Learned Somatic Hypermutation Prior"
-      },
-      "summary": {
-        "ko": "Antibody affinity maturation is a natural optimization process in which B cells acquire mutations through somatic hypermutation (SHM), undergo selection for improved antigen binding, and iteratively evolve toward higher affinity. Computationally modeling this process requires capturing both biologically plausible mutations and antigen-specific selection. However, existing mutation models do not directly optimize binding, while affinity optimization often n",
-        "en": "Antibody affinity maturation is a natural optimization process in which B cells acquire mutations through somatic hypermutation (SHM), undergo selection for improved antigen binding, and iteratively evolve toward higher affinity. Computationally modeling this process requires capturing both biologically plausible mutations and antigen-specific selection. However, existing mutation models do not directly optimize binding, while affinity optimization often n"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8d86676710497099",
-      "publishedAt": "2026-11-03T17:15:21Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/statebench",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "StateBench: Testing how language models track state changes over long documents",
-        "en": "StateBench: Testing how language models track state changes over long documents"
-      },
-      "summary": {
-        "ko": "StateBench: Testing how language models track state changes over long documents",
-        "en": "StateBench: Testing how language models track state changes over long documents"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "23c4f130369cb972",
-      "publishedAt": "2026-11-03T17:01:49Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Agentic cheminformatics with Google Antigravity",
-        "en": "Agentic cheminformatics with Google Antigravity"
-      },
-      "summary": {
-        "ko": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-        "en": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1194a9673c44db09",
-      "publishedAt": "2026-11-03T16:38:46Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.05171v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 70,
-      "title": {
-        "ko": "AgentAM: An AI Agent for Spatter- and Defect-Aware Process Optimization in Laser Powder Bed Fusion",
-        "en": "AgentAM: An AI Agent for Spatter- and Defect-Aware Process Optimization in Laser Powder Bed Fusion"
-      },
-      "summary": {
-        "ko": "Predictive models for laser powder bed fusion (LPBF) are rarely used on the shop floor because querying them requires programming and model-specific knowledge. We present AgentAM, a large language model (LLM) agent that gives process engineers natural-language access to CFD-trained surrogates of spatter and melt pool geometry for SS316L through the Model Context Protocol (MCP). Polynomial surrogates trained on 279 single-track simulations predict melt pool",
-        "en": "Predictive models for laser powder bed fusion (LPBF) are rarely used on the shop floor because querying them requires programming and model-specific knowledge. We present AgentAM, a large language model (LLM) agent that gives process engineers natural-language access to CFD-trained surrogates of spatter and melt pool geometry for SS316L through the Model Context Protocol (MCP). Polynomial surrogates trained on 279 single-track simulations predict melt pool"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d3e13c321ee6e55e",
-      "publishedAt": "2026-11-03T15:22:46Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.05058v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 67,
-      "title": {
-        "ko": "Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action",
-        "en": "Do Agentic Policies Need to Look at Every Step? Geometric Abstraction for Reasoning and Action"
-      },
-      "summary": {
-        "ko": "Recent multimodal language models can reason directly about robot scenes, but it is unclear whether they need to repeatedly reinterpret raw visual observations at every step of an interaction. We propose shifting routine spatial reasoning from images to text and symbols through a 3D geometric abstraction that is refreshed locally from observations and read directly by the language models. Specifically, our interface represents scene geometry via typed, evi",
-        "en": "Recent multimodal language models can reason directly about robot scenes, but it is unclear whether they need to repeatedly reinterpret raw visual observations at every step of an interaction. We propose shifting routine spatial reasoning from images to text and symbols through a 3D geometric abstraction that is refreshed locally from observations and read directly by the language models. Specifically, our interface represents scene geometry via typed, evi"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "14462f7d818e934f",
-      "publishedAt": "2026-11-03T14:57:52Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.05015v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "The integer spectrum of a superintegrable quantum field theory",
-        "en": "The integer spectrum of a superintegrable quantum field theory"
-      },
-      "summary": {
-        "ko": "In our previous article CMP 407 (2026) 131, we explored the rich algebraic structures arising from a specific quantum many-body Hamiltonian quartic in the bosonic creation-annihilation operators. This Hamiltonian originated from the works of Gérard and Grellier on classical turbulent energy transfer in a Lax-integrable setting, and its quantum version respects hierarchies of polynomial conservation laws all of which possess purely integer spectra, as does ",
-        "en": "In our previous article CMP 407 (2026) 131, we explored the rich algebraic structures arising from a specific quantum many-body Hamiltonian quartic in the bosonic creation-annihilation operators. This Hamiltonian originated from the works of Gérard and Grellier on classical turbulent energy transfer in a Lax-integrable setting, and its quantum version respects hierarchies of polynomial conservation laws all of which possess purely integer spectra, as does "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1e12c81e1fd359b9",
-      "publishedAt": "2026-11-03T14:52:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.05003v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Unifying and Beyond the Theory of Pervasive Capability Degradation in LLM Post-training SFT from Feature Interference",
-        "en": "Unifying and Beyond the Theory of Pervasive Capability Degradation in LLM Post-training SFT from Feature Interference"
-      },
-      "summary": {
-        "ko": "Pervasive Capability Degradation (PCD) refers to the phenomenon in which supervised fine-tuning (SFT), while adapting a large language model (LLM) to a target task, often erodes the general capabilities acquired during pre-training. Prevailing explanations attribute PCD to macroscopic distribution shift and therefore lack microscopic manipulability, leaving existing mitigation methods without a complete theoretical foundation. In this paper, we first devel",
-        "en": "Pervasive Capability Degradation (PCD) refers to the phenomenon in which supervised fine-tuning (SFT), while adapting a large language model (LLM) to a target task, often erodes the general capabilities acquired during pre-training. Prevailing explanations attribute PCD to macroscopic distribution shift and therefore lack microscopic manipulability, leaving existing mitigation methods without a complete theoretical foundation. In this paper, we first devel"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "25493a43cba550c7",
-      "publishedAt": "2026-11-03T12:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Accelerating engineering for the physical world",
-        "en": "Accelerating engineering for the physical world"
-      },
-      "summary": {
-        "ko": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world.",
-        "en": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

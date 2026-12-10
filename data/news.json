@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T06:43:55.272455Z",
+  "generatedAt": "2026-12-10T10:22:37.306466Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,292 @@
     }
   ],
   "articles": [
+    {
+      "id": "28093f77227eb7cb",
+      "publishedAt": "2026-12-09T19:14:53Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+      },
+      "summary": {
+        "ko": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "en": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f44e47f42574d797",
+      "publishedAt": "2026-12-09T18:40:59Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15445v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 60,
+      "title": {
+        "ko": "Training LLMs to Guide Research by Studying AI Research Papers",
+        "en": "Training LLMs to Guide Research by Studying AI Research Papers"
+      },
+      "summary": {
+        "ko": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient rel",
+        "en": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to make progress. In AI research, even obtaining sufficient rel"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9aaa3714ce73d712",
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "en": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+      },
+      "summary": {
+        "ko": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "en": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9fdd8a1b4df47eba",
+      "publishedAt": "2026-12-09T17:46:31Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15368v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+        "en": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs"
+      },
+      "summary": {
+        "ko": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repos",
+        "en": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index, and hypergraph-guided training framework spanning 72 repos"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5dcba78e20116379",
+      "publishedAt": "2026-12-09T17:05:25Z",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "category": "mathai",
+      "kind": "article",
+      "score": 59,
+      "title": {
+        "ko": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+        "en": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem"
+      },
+      "summary": {
+        "ko": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+        "en": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "bde3e0ab7175eb94",
+      "publishedAt": "2026-12-09T16:31:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15254v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+        "en": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models"
+      },
+      "summary": {
+        "ko": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric ",
+        "en": "Annotating untrimmed video for embodied learning demands both accurate temporal localization and faithful semantic description of fine-grained interactions. Although general-purpose multimodal large language models (MLLMs) can readily summarize video content, their ability to produce precise, event-level annotations directly remains underexplored. We benchmark six general-purpose MLLMs across six datasets spanning conventional action detection, egocentric "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "a667bcc47d7d1abe",
+      "publishedAt": "2026-12-09T16:01:04Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15210v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs",
+        "en": "GeoAuto: Output-Level Geometry Supervision for Driving VLAs"
+      },
+      "summary": {
+        "ko": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry inst",
+        "en": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry inst"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "en": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      "summary": {
+        "ko": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "df073797c3ec53b3",
+      "publishedAt": "2026-12-09T14:52:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.15094v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning",
+        "en": "A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning"
+      },
+      "summary": {
+        "ko": "Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL). However, PS couples different agent-wise optimization processes by forcing heterogeneous gradients to update the same parameters, which can induce conflicting optimization interference and suboptimal learning. In this paper, we analyze gradient conflicts in MARL and reveal key structural patterns: conflicts are localized across layers and tensors, conflict-prone regions dyn",
+        "en": "Parameter sharing (PS) is widely used in multi-agent reinforcement learning (MARL). However, PS couples different agent-wise optimization processes by forcing heterogeneous gradients to update the same parameters, which can induce conflicting optimization interference and suboptimal learning. In this paper, we analyze gradient conflicts in MARL and reveal key structural patterns: conflicts are localized across layers and tensors, conflict-prone regions dyn"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d07834eb3d561c92",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "How much water and electricity does AI use?",
+        "en": "How much water and electricity does AI use?"
+      },
+      "summary": {
+        "ko": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "en": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "a0e16be6da940d11",
+      "publishedAt": "2026-12-09T08:51:56Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.14593v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs",
+        "en": "Applying Reinforcement Learning to Fast Matrix Multiplication via Flip Graphs"
+      },
+      "summary": {
+        "ko": "Beginning with Volker Strassen's discovery, which reduced the rank for $2 \\times 2 \\times 2$ matrix multiplication from $8$ to $7$, a variety of schemes have been developed and used to discover rank reductions -- some direct and some dependent on earlier reductions. The problem poses challenges related to the large exploration space and the plethora of symmetries involved. In the present work, we first review and advance a scheme for finding reductions by ",
+        "en": "Beginning with Volker Strassen's discovery, which reduced the rank for $2 \\times 2 \\times 2$ matrix multiplication from $8$ to $7$, a variety of schemes have been developed and used to discover rank reductions -- some direct and some dependent on earlier reductions. The problem poses challenges related to the large exploration space and the plethora of symmetries involved. In the present work, we first review and advance a scheme for finding reductions by "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "debff81a2221c30d",
+      "publishedAt": "2026-12-09T06:30:16Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.14427v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 50,
+      "title": {
+        "ko": "Maximal Matrix Rosenthal Inequalities and Block Contraction for Markov Chains",
+        "en": "Maximal Matrix Rosenthal Inequalities and Block Contraction for Markov Chains"
+      },
+      "summary": {
+        "ko": "Successive observations of a Markov chain can cancel, leaving a small terminal variance even when earlier partial sums are large. We consider bounded Hermitian observations, each centered under its own marginal law, and allow the transition kernel to change with time. Let $V$ be the second moment matrix of the terminal sum. When $V$ is nonzero with effective rank $r$, put $q=\\max\\{p,\\log(e r)\\}$. Suppose the centered one-step $L^2$ norms have product at mo",
+        "en": "Successive observations of a Markov chain can cancel, leaving a small terminal variance even when earlier partial sums are large. We consider bounded Hermitian observations, each centered under its own marginal law, and allow the transition kernel to change with time. Let $V$ be the second moment matrix of the terminal sum. When $V$ is nonzero with effective rank $r$, put $q=\\max\\{p,\\log(e r)\\}$. Suppose the centered one-step $L^2$ norms have product at mo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ac46c38b1a592aa3",
+      "publishedAt": "2026-12-09T05:26:10Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.14364v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Finite-type geometric iterated monodromy for polynomials with wandering critical points",
+        "en": "Finite-type geometric iterated monodromy for polynomials with wandering critical points"
+      },
+      "summary": {
+        "ko": "Let $k$ be an algebraically closed field and let $f\\in k[x]$ be a tamely ramified polynomial of degree $d\\ge2$. We prove that when every finite critical point of $f$ is wandering, the geometric iterated Galois group $G(f)$ is of finite type. Let $L_\\infty$ be the union of the splitting fields of $f^{\\circ n}(Z)-t$ over $k(t)$ for $n\\ge1$. We show that if a finite set $S\\subset k$ has critical depth $h=h_f(S) < \\infty$, then the maximal Galois subextension ",
+        "en": "Let $k$ be an algebraically closed field and let $f\\in k[x]$ be a tamely ramified polynomial of degree $d\\ge2$. We prove that when every finite critical point of $f$ is wandering, the geometric iterated Galois group $G(f)$ is of finite type. Let $L_\\infty$ be the union of the splitting fields of $f^{\\circ n}(Z)-t$ over $k(t)$ for $n\\ge1$. We show that if a finite set $S\\subset k$ has critical depth $h=h_f(S) < \\infty$, then the maximal Galois subextension "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "ed1489c8631c87b3",
       "publishedAt": "2026-12-08T18:00:00Z",
@@ -7685,292 +7971,6 @@
       "summary": {
         "ko": "We obtain an explicit evaluation of the determinants that appear in the denominators of the integrands for the iterated integrals expressing special values of the spectral zeta function of the noncommutative harmonic oscillator at integers greater than 1. The determinants in question are those of cyclic tridiagonal matrices; their explicit evaluation is carried out, in addition to the inclusion-exclusion principle, conceptionally using combinatorial argume",
         "en": "We obtain an explicit evaluation of the determinants that appear in the denominators of the integrands for the iterated integrals expressing special values of the spectral zeta function of the noncommutative harmonic oscillator at integers greater than 1. The determinants in question are those of cyclic tridiagonal matrices; their explicit evaluation is carried out, in addition to the inclusion-exclusion principle, conceptionally using combinatorial argume"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "afaceb812be346f7",
-      "publishedAt": "2026-11-05T08:01:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07617v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "On a problem due to Erdős concerning $w_1(n)$",
-        "en": "On a problem due to Erdős concerning $w_1(n)$"
-      },
-      "summary": {
-        "ko": "Adopting notation from Erdős [Congress. Numer., 1980], we define $w_1(n) = w(n)$ for positive integers $n$ so that $w(1) = 0$ and so that: If $n > 1$ and $n = \\prod p^{α_p}$, then $w(n) = \\sum_{p^{α_p} \\parallel n} \\frac{n}{p^{α_p}}$. By then defining $V(x)=\\bigl|\\{w(n):1\\le n\\le x\\}\\bigr|$ for $x \\geq 1$, Erdős considered whether or not $V(x) = o(x)$ and left this as an open problem. This same problem was also given as an open problem in Guy's famous text",
-        "en": "Adopting notation from Erdős [Congress. Numer., 1980], we define $w_1(n) = w(n)$ for positive integers $n$ so that $w(1) = 0$ and so that: If $n > 1$ and $n = \\prod p^{α_p}$, then $w(n) = \\sum_{p^{α_p} \\parallel n} \\frac{n}{p^{α_p}}$. By then defining $V(x)=\\bigl|\\{w(n):1\\le n\\le x\\}\\bigr|$ for $x \\geq 1$, Erdős considered whether or not $V(x) = o(x)$ and left this as an open problem. This same problem was also given as an open problem in Guy's famous text"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "db9792e954d44701",
-      "publishedAt": "2026-11-05T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "Merge builds product and business tools with OpenAI technology",
-        "en": "Merge builds product and business tools with OpenAI technology"
-      },
-      "summary": {
-        "ko": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates.",
-        "en": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5f80f2d21b9a68bb",
-      "publishedAt": "2026-11-05T07:32:53Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07581v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Probability model of connectedness for graphs with logarithmical degree",
-        "en": "Probability model of connectedness for graphs with logarithmical degree"
-      },
-      "summary": {
-        "ko": "For a graph $G$ of order $N$, an integer $k$ with $0\\leq k < N$ and a real number $p$ with $0\\leq p\\leq 1$, let $p(G,k)$ and $t(G,p)$ be the probabilities that $G$ is disconnected when $k$ vertices are removed randomly and when each vertex is removed independently with probability $p$, respectively. We deduce a formula of $p(G,k)$ for Harary graphs and show that the phase transition on $p(G,k)$ and $t(G,p)$ occurs in the class that has logarithmical degree",
-        "en": "For a graph $G$ of order $N$, an integer $k$ with $0\\leq k < N$ and a real number $p$ with $0\\leq p\\leq 1$, let $p(G,k)$ and $t(G,p)$ be the probabilities that $G$ is disconnected when $k$ vertices are removed randomly and when each vertex is removed independently with probability $p$, respectively. We deduce a formula of $p(G,k)$ for Harary graphs and show that the phase transition on $p(G,k)$ and $t(G,p)$ occurs in the class that has logarithmical degree"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d3dbe2e9c2bc82a0",
-      "publishedAt": "2026-11-05T07:18:39Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07568v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Generalized Chromatic Polynomials of Cycles and uni-cyclic Graphs",
-        "en": "Generalized Chromatic Polynomials of Cycles and uni-cyclic Graphs"
-      },
-      "summary": {
-        "ko": "In \\cite{R81}, Read obtained an explicit formula for the generalized chromatic polynomials of cycle graphs using the classical deletion-contraction principle. In this paper, we take a linear-algebraic approach and present a new proof of Read's formula by realizing the generalized chromatic polynomials of cycle graphs as traces of certain linear operators. As an application of this approach, we also derive explicit formulas for the generalized chromatic pol",
-        "en": "In \\cite{R81}, Read obtained an explicit formula for the generalized chromatic polynomials of cycle graphs using the classical deletion-contraction principle. In this paper, we take a linear-algebraic approach and present a new proof of Read's formula by realizing the generalized chromatic polynomials of cycle graphs as traces of certain linear operators. As an application of this approach, we also derive explicit formulas for the generalized chromatic pol"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "887ec47c0d3ebf62",
-      "publishedAt": "2026-11-05T05:15:25Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07460v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 49,
-      "title": {
-        "ko": "Approximate independence of typical marginals of high-dimensional probability measures",
-        "en": "Approximate independence of typical marginals of high-dimensional probability measures"
-      },
-      "summary": {
-        "ko": "For many probability measures on $\\mathbb{R}^n$, and for $k$ sufficiently smaller than $n$, most $k$-dimensional coordinate marginals are close to product measures. We prove this in two regimes, which notably involve no exchangeability assumptions as in prior theorems of de Finetti type. First, for log-concave measures, the quantitative bound depends on the measure only through the operator norm of its correlation matrix, and $k$ may grow polynomially with",
-        "en": "For many probability measures on $\\mathbb{R}^n$, and for $k$ sufficiently smaller than $n$, most $k$-dimensional coordinate marginals are close to product measures. We prove this in two regimes, which notably involve no exchangeability assumptions as in prior theorems of de Finetti type. First, for log-concave measures, the quantitative bound depends on the measure only through the operator norm of its correlation matrix, and $k$ may grow polynomially with"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "25fa4dd18ec78a48",
-      "publishedAt": "2026-11-05T02:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Setting a new standard for responsible AI infrastructure",
-        "en": "Setting a new standard for responsible AI infrastructure"
-      },
-      "summary": {
-        "ko": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development.",
-        "en": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2d1d326185a62641",
-      "publishedAt": "2026-11-05T00:45:15Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "category": "mathai",
-      "kind": "article",
-      "score": 59,
-      "title": {
-        "ko": "Flipsnack grows product signups with conversion optimization",
-        "en": "Flipsnack grows product signups with conversion optimization"
-      },
-      "summary": {
-        "ko": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-        "en": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a8e215d1c3fca63a",
-      "publishedAt": "2026-11-05T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/franklin-templeton",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "Franklin Templeton uses OpenAI to support investment research",
-        "en": "Franklin Templeton uses OpenAI to support investment research"
-      },
-      "summary": {
-        "ko": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-        "en": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "938bbbd179a129d2",
-      "publishedAt": "2026-11-04T18:59:48Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.06917v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Using topology to reveal all mutually unbiased bases in dimension six",
-        "en": "Using topology to reveal all mutually unbiased bases in dimension six"
-      },
-      "summary": {
-        "ko": "Mutually unbiased bases (MUBs) describe complementary quantum measurements: certainty in one basis gives no information about the others. In dimension six, triples of MUBs are known, but whether a fourth basis could exist remained unresolved for over three decades. OpenAI recently reported a proof that none exists. Here we use the topology of the space of complex Hadamard matrices, which describe transitions between MUBs, to characterize all sets in dimens",
-        "en": "Mutually unbiased bases (MUBs) describe complementary quantum measurements: certainty in one basis gives no information about the others. In dimension six, triples of MUBs are known, but whether a fourth basis could exist remained unresolved for over three decades. OpenAI recently reported a proof that none exists. Here we use the topology of the space of complex Hadamard matrices, which describe transitions between MUBs, to characterize all sets in dimens"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "612ba637df07c6b4",
-      "publishedAt": "2026-11-04T18:40:56Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.06886v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Off-Diagonal Induced Ramsey Numbers",
-        "en": "Off-Diagonal Induced Ramsey Numbers"
-      },
-      "summary": {
-        "ko": "Given graphs $F$ and $H$, the induced Ramsey number $r_{\\mathrm{ind}}(F,H)$ is the smallest integer $n$ for which there exists a graph $G$ on $n$ vertices such that every red-blue colouring of $E(G)$ contains either a blue induced copy of $F$ or a red induced copy of $H$. A conjecture of Kohayakawa, Prömel and Rödl asserts that, for every fixed graph $F$, this number is polynomial in $v(H)$. We prove this conjecture, showing that there is an absolute const",
-        "en": "Given graphs $F$ and $H$, the induced Ramsey number $r_{\\mathrm{ind}}(F,H)$ is the smallest integer $n$ for which there exists a graph $G$ on $n$ vertices such that every red-blue colouring of $E(G)$ contains either a blue induced copy of $F$ or a red induced copy of $H$. A conjecture of Kohayakawa, Prömel and Rödl asserts that, for every fixed graph $F$, this number is polynomial in $v(H)$. We prove this conjecture, showing that there is an absolute const"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "18868753b53dd265",
-      "publishedAt": "2026-11-04T18:07:05Z",
-      "source": "Google Research",
-      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas",
-      "category": "ai",
-      "kind": "article",
-      "score": 45,
-      "title": {
-        "ko": "Agile Deliberation: How AI helps humans define the gray areas",
-        "en": "Agile Deliberation: How AI helps humans define the gray areas"
-      },
-      "summary": {
-        "ko": "Data Mining & Modeling",
-        "en": "Data Mining & Modeling"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b646e4c4c85a09ef",
-      "publishedAt": "2026-11-04T17:41:09Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.06827v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Rules, Traces and Routing Statistics: Training and Calibration Data for Open Models on ARC-AGI-2",
-        "en": "Rules, Traces and Routing Statistics: Training and Calibration Data for Open Models on ARC-AGI-2"
-      },
-      "summary": {
-        "ko": "We study which training and calibration data help three open models solve ARC-AGI-2 tasks when the solver runs offline on four L4 GPUs for at most 12 hours. We compare data offline on public tasks and report 189 runs on the 120 hidden semi-private tasks. For the NVARC Qwen3-4B grid model, we built a corpus of 12,000 executable rules in a typed language and 95,993 tasks; a rule is admitted only if its behaviour on a fixed probe set differs from that of ever",
-        "en": "We study which training and calibration data help three open models solve ARC-AGI-2 tasks when the solver runs offline on four L4 GPUs for at most 12 hours. We compare data offline on public tasks and report 189 runs on the 120 hidden semi-private tasks. For the NVARC Qwen3-4B grid model, we built a corpus of 12,000 executable rules in a typed language and 95,993 tasks; a rule is admitted only if its behaviour on a fixed probe set differs from that of ever"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "bc2bd81adb21417c",
-      "publishedAt": "2026-11-04T16:11:59Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.06718v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Symmetry Breaking at the Edge of Stability via Central Flow Analysis",
-        "en": "Symmetry Breaking at the Edge of Stability via Central Flow Analysis"
-      },
-      "summary": {
-        "ko": "Continuous symmetries in neural networks lead to conserved quantities that are invariant under gradient flow, such as layer balancedness in linear and ReLU networks. Finite-step gradient descent need not preserve these laws, particularly at the edge of stability (EOS), where the iterates oscillate around a smoother trajectory, which can be described by the central flow dynamics (Cohen et al., 2025). We study how gradient flow conservation laws evolve under",
-        "en": "Continuous symmetries in neural networks lead to conserved quantities that are invariant under gradient flow, such as layer balancedness in linear and ReLU networks. Finite-step gradient descent need not preserve these laws, particularly at the edge of stability (EOS), where the iterates oscillate around a smoother trajectory, which can be described by the central flow dynamics (Cohen et al., 2025). We study how gradient flow conservation laws evolve under"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

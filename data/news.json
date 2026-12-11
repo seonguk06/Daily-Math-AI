@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T10:22:37.306466Z",
+  "generatedAt": "2026-12-11T11:33:52.938276Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -58,6 +58,292 @@
     }
   ],
   "articles": [
+    {
+      "id": "65b5c945ef50aef8",
+      "publishedAt": "2026-12-10T18:59:59Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "en": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
+      },
+      "summary": {
+        "ko": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather tha",
+        "en": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather tha"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "6665c010f00a3747",
+      "publishedAt": "2026-12-10T18:59:30Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "en": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?"
+      },
+      "summary": {
+        "ko": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on la",
+        "en": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on la"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "baacd54f7a6e3087",
+      "publishedAt": "2026-12-10T18:21:41Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17241v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+        "en": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning"
+      },
+      "summary": {
+        "ko": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence ",
+        "en": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e12c0582f7cf53fd",
+      "publishedAt": "2026-12-10T18:12:47Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17228v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+        "en": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems"
+      },
+      "summary": {
+        "ko": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments. Building on the single-objective search in v",
+        "en": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments. Building on the single-objective search in v"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "41662e5aecd5b067",
+      "publishedAt": "2026-12-10T15:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Investing in San Francisco",
+        "en": "Investing in San Francisco"
+      },
+      "summary": {
+        "ko": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "en": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "cf030aa2cfc26279",
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "Honoring human rights defenders",
+        "en": "Honoring human rights defenders"
+      },
+      "summary": {
+        "ko": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "en": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "34926c967cf86e0d",
+      "publishedAt": "2026-12-10T13:12:36Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16727v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Sharp Asymptotics for the Arithmetic Complexity of Erdős Matrices",
+        "en": "Sharp Asymptotics for the Arithmetic Complexity of Erdős Matrices"
+      },
+      "summary": {
+        "ko": "A doubly stochastic matrix $E$ is called an Erdős matrix if its squared Frobenius norm equals its maximal diagonal sum $\\max\\limits_σ\\sum\\limits_i E_{i,σ(i)}$. In each dimension there are finitely many such matrices, all with rational entries. Let $\\lcd(E)$ denote the least common denominator of its entries, and let $D_n$ and $D_n^{\\mathrm{ind}}$ denote its maximum among Erdős matrices of order $n$ and their indecomposable subclass, respectively. For every",
+        "en": "A doubly stochastic matrix $E$ is called an Erdős matrix if its squared Frobenius norm equals its maximal diagonal sum $\\max\\limits_σ\\sum\\limits_i E_{i,σ(i)}$. In each dimension there are finitely many such matrices, all with rational entries. Let $\\lcd(E)$ denote the least common denominator of its entries, and let $D_n$ and $D_n^{\\mathrm{ind}}$ denote its maximum among Erdős matrices of order $n$ and their indecomposable subclass, respectively. For every"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "305d7fe39a8a5b99",
+      "publishedAt": "2026-12-10T12:59:46Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16697v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Improved Constructions for Ramsey Multiplicities",
+        "en": "Improved Constructions for Ramsey Multiplicities"
+      },
+      "summary": {
+        "ko": "The Ramsey multiplicity c_t is the limit as n tends to infinity of the smallest possible number of monochromatic t-cliques in a red/blue edge-coloring of the complete graph K_n, normalized by (n choose t). Disproving a conjecture by Erdos (1962), Thomason (1989) showed that c_4 is smaller than 1/32, the value obtained from a random graph G(n,1/2), but the exact value remains unknown. A recent work by Parczyk et al. (2024) has used local search heuristics o",
+        "en": "The Ramsey multiplicity c_t is the limit as n tends to infinity of the smallest possible number of monochromatic t-cliques in a red/blue edge-coloring of the complete graph K_n, normalized by (n choose t). Disproving a conjecture by Erdos (1962), Thomason (1989) showed that c_4 is smaller than 1/32, the value obtained from a random graph G(n,1/2), but the exact value remains unknown. A recent work by Parczyk et al. (2024) has used local search heuristics o"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "74cecd515a2867e3",
+      "publishedAt": "2026-12-10T12:22:53Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16640v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Algebraic and Dynamical Characterization of Bohr Kernel and its Applications",
+        "en": "Algebraic and Dynamical Characterization of Bohr Kernel and its Applications"
+      },
+      "summary": {
+        "ko": "We look into the Bohr compactification $b \\mathbb{Z} $ of the integers $\\mathbb{Z}$ and study its properties by considering it as a canonical factor of the Stone-Čech Compactification $β\\mathbb{Z}$. For the canonical homomorphism $π: β\\mathbb{Z} \\to b\\mathbb{Z}$, we study algebraic and combinatorial properties of the Bohr kernel $\\kerπ= π^{-1}(\\{0_{b\\mathbb{Z}}\\})$. We characterize $\\text{Bohr}_0$ sets via the Bohr kernel and establish that the Bohr closur",
+        "en": "We look into the Bohr compactification $b \\mathbb{Z} $ of the integers $\\mathbb{Z}$ and study its properties by considering it as a canonical factor of the Stone-Čech Compactification $β\\mathbb{Z}$. For the canonical homomorphism $π: β\\mathbb{Z} \\to b\\mathbb{Z}$, we study algebraic and combinatorial properties of the Bohr kernel $\\kerπ= π^{-1}(\\{0_{b\\mathbb{Z}}\\})$. We characterize $\\text{Bohr}_0$ sets via the Bohr kernel and establish that the Bohr closur"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "262bf506e3e1dae9",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Additional privacy information for Australian users",
+        "en": "Additional privacy information for Australian users"
+      },
+      "summary": {
+        "ko": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+        "en": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "65565b80e402cd26",
+      "publishedAt": "2026-12-10T11:58:35Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16606v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "A universe operator and a successor for polynomial universes",
+        "en": "A universe operator and a successor for polynomial universes"
+      },
+      "summary": {
+        "ko": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$",
+        "en": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4009cd96dd729370",
+      "publishedAt": "2026-12-10T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "ai",
+      "kind": "article",
+      "score": 53,
+      "title": {
+        "ko": "Reconstructing molecular structures with AI",
+        "en": "Reconstructing molecular structures with AI"
+      },
+      "summary": {
+        "ko": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+        "en": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "361e2de483d07cc4",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+      },
+      "summary": {
+        "ko": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "en": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "28093f77227eb7cb",
       "publishedAt": "2026-12-09T19:14:53Z",
@@ -7685,292 +7971,6 @@
       "summary": {
         "ko": "Neural theorem proving increasingly uses retrieved premises and project context to support proof generation. Evaluating these resources requires measuring the advantage of target-selected declarations over comparable alternatives and how this advantage depends on training. We introduce LeanContext, a benchmark of 129,826 Lean whole-proof generation problems, to investigate these questions. We group selected complete preceding mathematical declarations as M",
         "en": "Neural theorem proving increasingly uses retrieved premises and project context to support proof generation. Evaluating these resources requires measuring the advantage of target-selected declarations over comparable alternatives and how this advantage depends on training. We introduce LeanContext, a benchmark of 129,826 Lean whole-proof generation problems, to investigate these questions. We group selected complete preceding mathematical declarations as M"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "43a63f6d452c9b93",
-      "publishedAt": "2026-11-05T16:36:49Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08262v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 72,
-      "title": {
-        "ko": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model",
-        "en": "The Geometry of Simulated Perspectives: Dissociating Representation and Behaviour in a Multimodal Language Model"
-      },
-      "summary": {
-        "ko": "Multimodal language models can simulate different observers, yet it remains unclear how assigned perspectives reshape their internal representations and whether these changes govern their judgements. Here, we investigate the representational geometry of persona-conditioned visual interestingness in Qwen3-VL-8B-Instruct. Across 100 images and 53 prompting conditions, we systematically vary persona content and the linguistic framing used to introduce it, whi",
-        "en": "Multimodal language models can simulate different observers, yet it remains unclear how assigned perspectives reshape their internal representations and whether these changes govern their judgements. Here, we investigate the representational geometry of persona-conditioned visual interestingness in Qwen3-VL-8B-Instruct. Across 100 images and 53 prompting conditions, we systematically vary persona content and the linguistic framing used to introduce it, whi"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "248ce427ab6d18c8",
-      "publishedAt": "2026-11-05T16:17:48Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08236v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Beyond Quadratic Attention: Separable Gaussian Operators for ODE Vision Transformers",
-        "en": "Beyond Quadratic Attention: Separable Gaussian Operators for ODE Vision Transformers"
-      },
-      "summary": {
-        "ko": "Self-attention carries a quadratic cost in token count, which limits how far Vision Transformers can scale with input resolution. We introduce SSoG, a separable sum-of-Gaussians spatial operator that replaces dense self-attention with a learned mixture of axis-factorized Gaussian kernels, reducing the per-layer cost from $\\mathcal{O}(N^2)$ to subquadratic in $N$. Unlike dot-product self-attention, whose Lipschitz constant is unbounded outside a compact inp",
-        "en": "Self-attention carries a quadratic cost in token count, which limits how far Vision Transformers can scale with input resolution. We introduce SSoG, a separable sum-of-Gaussians spatial operator that replaces dense self-attention with a learned mixture of axis-factorized Gaussian kernels, reducing the per-layer cost from $\\mathcal{O}(N^2)$ to subquadratic in $N$. Unlike dot-product self-attention, whose Lipschitz constant is unbounded outside a compact inp"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4bfabc27be4e32c4",
-      "publishedAt": "2026-11-05T15:31:15Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08175v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?",
-        "en": "PCBRouteAgent: How Close Are LLM Agents to Becoming PCB Routing Engineers?"
-      },
-      "summary": {
-        "ko": "Automating printed circuit board (PCB) routing requires coordinating board-level connectivity decisions with geometric execution under strict design rules. Although recent agents can interact with native routing tools, reliable routing on complex boards remains challenging. We present PCBRouteAgent, a multimodal PCB routing agent inspired by how human engineers coordinate global strategy with local execution. A Global Routing Planner combines board images ",
-        "en": "Automating printed circuit board (PCB) routing requires coordinating board-level connectivity decisions with geometric execution under strict design rules. Although recent agents can interact with native routing tools, reliable routing on complex boards remains challenging. We present PCBRouteAgent, a multimodal PCB routing agent inspired by how human engineers coordinate global strategy with local execution. A Global Routing Planner combines board images "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "416f530db0f727ca",
-      "publishedAt": "2026-11-05T15:01:17Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08136v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "How Far Can Untrained Neural Networks Go in Anomaly Detection? From Tables to Pixels",
-        "en": "How Far Can Untrained Neural Networks Go in Anomaly Detection? From Tables to Pixels"
-      },
-      "summary": {
-        "ko": "Anomaly detection (AD) is often framed as a representation-learning problem, where strong performance is expected to require learned features or AD-specific optimization. However, this view can overlook the intrinsic separability of anomalies from normal references, even in the absence of learned representations. We therefore investigate how far untrained neural networks can go in anomaly detection. To this end, we propose PRISM, a framework combining fixe",
-        "en": "Anomaly detection (AD) is often framed as a representation-learning problem, where strong performance is expected to require learned features or AD-specific optimization. However, this view can overlook the intrinsic separability of anomalies from normal references, even in the absence of learned representations. We therefore investigate how far untrained neural networks can go in anomaly detection. To this end, we propose PRISM, a framework combining fixe"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "58daab572eafab32",
-      "publishedAt": "2026-11-05T14:23:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08070v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring \"Weight-Space Programming\"",
-        "en": "Can an LLM Actually Reason and Program about Neural Network's Weights or is it just memorization on steroids? Exploring \"Weight-Space Programming\""
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) have recently been reported to read and write the raw weights of neural networks directly, a capability termed weight-space programming. We ask whether the reading side of this capability reflects reasoning about weight flows or a combination of local arithmetic at the network's edges and memorized priors over public datasets. We test Claude Opus 5.5 on small convolutional networks of about 125,000 parameters trained on five im",
-        "en": "Large language models (LLMs) have recently been reported to read and write the raw weights of neural networks directly, a capability termed weight-space programming. We ask whether the reading side of this capability reflects reasoning about weight flows or a combination of local arithmetic at the network's edges and memorized priors over public datasets. We test Claude Opus 5.5 on small convolutional networks of about 125,000 parameters trained on five im"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6f9570271aab4306",
-      "publishedAt": "2026-11-05T14:10:35Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08054v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 44,
-      "title": {
-        "ko": "NutriVisRAG: Multimodal Exemplar Grounding for Nutrient Estimation with Vision-Language Models",
-        "en": "NutriVisRAG: Multimodal Exemplar Grounding for Nutrient Estimation with Vision-Language Models"
-      },
-      "summary": {
-        "ko": "Diet is a major determinant of health, yet accurate dietary assessment from free-living meal images remains challenging. Existing retrieval-based Vision-Language Model (VLM) approaches to nutrient estimation typically rely on textual food representations, while, to our knowledge, direct grounding on visually similar annotated meals has not been investigated. We present NutriVisRAG, a retrieval-augmented generation framework that uses a vision encoder to re",
-        "en": "Diet is a major determinant of health, yet accurate dietary assessment from free-living meal images remains challenging. Existing retrieval-based Vision-Language Model (VLM) approaches to nutrient estimation typically rely on textual food representations, while, to our knowledge, direct grounding on visually similar annotated meals has not been investigated. We present NutriVisRAG, a retrieval-augmented generation framework that uses a vision encoder to re"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "62a08f4d6d40a73b",
-      "publishedAt": "2026-11-05T14:02:57Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08048v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 61,
-      "title": {
-        "ko": "Performance metrics in machine learning: a scenario-based guide from the confusion matrix to calibration, regression and uncertainty",
-        "en": "Performance metrics in machine learning: a scenario-based guide from the confusion matrix to calibration, regression and uncertainty"
-      },
-      "summary": {
-        "ko": "Performance metrics can yield different conclusions from the same predictions. This methodological tutorial explains the effects of class prevalence, decision thresholds, aggregation rules and software conventions through controlled scenarios. Twenty-two confusion-matrix metrics are organized in a prevalence-coded map. Fifteen scenarios cover binary and multi-class classification, score discrimination, probability calibration, regression, uncertainty and c",
-        "en": "Performance metrics can yield different conclusions from the same predictions. This methodological tutorial explains the effects of class prevalence, decision thresholds, aggregation rules and software conventions through controlled scenarios. Twenty-two confusion-matrix metrics are organized in a prevalence-coded map. Fifteen scenarios cover binary and multi-class classification, score discrimination, probability calibration, regression, uncertainty and c"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "74a485b399e599ac",
-      "publishedAt": "2026-11-05T12:42:36Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07944v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 71,
-      "title": {
-        "ko": "Constructive Probability, Foundations and Numerical Analysis for mathematical finance and machine learning",
-        "en": "Constructive Probability, Foundations and Numerical Analysis for mathematical finance and machine learning"
-      },
-      "summary": {
-        "ko": "This monograph sets out a constructive theory of stochastic processes in the continuum, in the sense of constructive field theory: the continuum is not postulated but reached as the limit of a sequence of lattice approximations, with the renormalisation the limit requires exhibited rather than assumed, and the limit controlled by estimates that can be checked. The primitive object is not a sigma-algebra but de Finetti's prevision, the price of finitely man",
-        "en": "This monograph sets out a constructive theory of stochastic processes in the continuum, in the sense of constructive field theory: the continuum is not postulated but reached as the limit of a sequence of lattice approximations, with the renormalisation the limit requires exhibited rather than assumed, and the limit controlled by estimates that can be checked. The primitive object is not a sigma-algebra but de Finetti's prevision, the price of finitely man"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0382690711e74332",
-      "publishedAt": "2026-11-05T12:30:09Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07921v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Towards a twistless converse theorem",
-        "en": "Towards a twistless converse theorem"
-      },
-      "summary": {
-        "ko": "We prove a finiteness theorem for Dirichlet series satisfying the Euler product, analytic continuation, and functional equation expected of a holomorphic newform. For any fixed level $N$, even weight $k$, and exponent $σ$, only finitely many such series have Dirichlet coefficients $\\ll n^σ$. No hypotheses on twists by Dirichlet characters are assumed. The proof combines a combinatorial spanning theorem for Ramanujan sums with an operator-theoretic argument",
-        "en": "We prove a finiteness theorem for Dirichlet series satisfying the Euler product, analytic continuation, and functional equation expected of a holomorphic newform. For any fixed level $N$, even weight $k$, and exponent $σ$, only finitely many such series have Dirichlet coefficients $\\ll n^σ$. No hypotheses on twists by Dirichlet characters are assumed. The proof combines a combinatorial spanning theorem for Ramanujan sums with an operator-theoretic argument"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "234be25f7a2233a5",
-      "publishedAt": "2026-11-05T12:10:58Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07890v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "The second reconstruction transition for random graphs from 2-neighborhoods",
-        "en": "The second reconstruction transition for random graphs from 2-neighborhoods"
-      },
-      "summary": {
-        "ko": "We prove that, with high probability, the Erdős--Rényi random graph $G(n,p)$ is reconstructible up to isomorphism from the multiset of its rooted induced 2-neighborhoods whenever $p\\geq n^{-3/4}(\\log n)^3$. Together with the non-reconstructibility result of Johnston, Kronenberg, Roberts and Scott, our result locates the second reconstruction transition at the scale $p=n^{-3/4}$ up to polylogarithmic factors, resolving a question they posed. Our proof relie",
-        "en": "We prove that, with high probability, the Erdős--Rényi random graph $G(n,p)$ is reconstructible up to isomorphism from the multiset of its rooted induced 2-neighborhoods whenever $p\\geq n^{-3/4}(\\log n)^3$. Together with the non-reconstructibility result of Johnston, Kronenberg, Roberts and Scott, our result locates the second reconstruction transition at the scale $p=n^{-3/4}$ up to polylogarithmic factors, resolving a question they posed. Our proof relie"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "86727174349b8318",
-      "publishedAt": "2026-11-05T10:26:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07785v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Geometric Functional Inequalities for Markov Processes: An Invitation via the Langevin Diffusion",
-        "en": "Geometric Functional Inequalities for Markov Processes: An Invitation via the Langevin Diffusion"
-      },
-      "summary": {
-        "ko": "Functional inequalities provide a language for reasoning about the long-time properties of ergodic Markov processes in terms of their macroscopic geometry. This article offers an informal introduction to functional inequalities for readers who are more familiar with probabilistic tools based around couplings, Lyapunov techniques, and similar. The main ideas are developed through the overdamped Langevin diffusion, where various functionals related to this c",
-        "en": "Functional inequalities provide a language for reasoning about the long-time properties of ergodic Markov processes in terms of their macroscopic geometry. This article offers an informal introduction to functional inequalities for readers who are more familiar with probabilistic tools based around couplings, Lyapunov techniques, and similar. The main ideas are developed through the overdamped Langevin diffusion, where various functionals related to this c"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "14e90e72d3401ddf",
-      "publishedAt": "2026-11-05T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-        "en": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents"
-      },
-      "summary": {
-        "ko": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.",
-        "en": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a0af1e6eab989003",
-      "publishedAt": "2026-11-05T08:08:42Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.07626v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Combinatorics of noncommutative harmonic oscillator determinant",
-        "en": "Combinatorics of noncommutative harmonic oscillator determinant"
-      },
-      "summary": {
-        "ko": "We obtain an explicit evaluation of the determinants that appear in the denominators of the integrands for the iterated integrals expressing special values of the spectral zeta function of the noncommutative harmonic oscillator at integers greater than 1. The determinants in question are those of cyclic tridiagonal matrices; their explicit evaluation is carried out, in addition to the inclusion-exclusion principle, conceptionally using combinatorial argume",
-        "en": "We obtain an explicit evaluation of the determinants that appear in the denominators of the integrands for the iterated integrals expressing special values of the spectral zeta function of the noncommutative harmonic oscillator at integers greater than 1. The determinants in question are those of cyclic tridiagonal matrices; their explicit evaluation is carried out, in addition to the inclusion-exclusion principle, conceptionally using combinatorial argume"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

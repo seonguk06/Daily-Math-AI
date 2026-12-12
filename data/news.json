@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T11:33:52.938276Z",
+  "generatedAt": "2026-12-12T11:50:51.665682Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,72 @@
     }
   ],
   "articles": [
+    {
+      "id": "5333c8c95fdbd25e",
+      "publishedAt": "2026-12-11T17:00:02Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "category": "ai",
+      "kind": "article",
+      "score": 45,
+      "title": {
+        "ko": "10 years: From a landmark paper to one million AI eye screenings",
+        "en": "10 years: From a landmark paper to one million AI eye screenings"
+      },
+      "summary": {
+        "ko": "Health & Bioscience",
+        "en": "Health & Bioscience"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2eed11c94eb5fbfb",
+      "publishedAt": "2026-12-11T16:15:03Z",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
+      "category": "mathai",
+      "kind": "article",
+      "score": 84,
+      "title": {
+        "ko": "The AI Avalanche Continues to Sweep Over Math",
+        "en": "The AI Avalanche Continues to Sweep Over Math"
+      },
+      "summary": {
+        "ko": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
+        "en": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e81222d1930030d5",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "en": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+      },
+      "summary": {
+        "ko": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "en": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "65b5c945ef50aef8",
       "publishedAt": "2026-12-10T18:59:59Z",
@@ -147,6 +213,94 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "e5ba9ce6ceaa79a0",
+      "publishedAt": "2026-12-10T16:58:57Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.17100v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Predictive Dual Ascent for Safe Reinforcement Learning",
+        "en": "Predictive Dual Ascent for Safe Reinforcement Learning"
+      },
+      "summary": {
+        "ko": "Primal-dual methods are widely used for safe reinforcement learning (RL), but their reactive multiplier updates respond to constraint violations only after they occur, producing oscillatory dynamics and poor safety-reward trade-offs. In this paper, we revisit primal-dual safe RL through the lens of Variational Inequalities (VI) and trace this behavior to a structural degeneracy, where the symmetric part of the primal-dual operator's Jacobian has a vanishin",
+        "en": "Primal-dual methods are widely used for safe reinforcement learning (RL), but their reactive multiplier updates respond to constraint violations only after they occur, producing oscillatory dynamics and poor safety-reward trade-offs. In this paper, we revisit primal-dual safe RL through the lens of Variational Inequalities (VI) and trace this behavior to a structural degeneracy, where the symmetric part of the primal-dual operator's Jacobian has a vanishin"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4086ca819be21ddf",
+      "publishedAt": "2026-12-10T16:03:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16993v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+        "en": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM"
+      },
+      "summary": {
+        "ko": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workfl",
+        "en": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's properties, an AI agent drafts the proofs, a human expert audits them against a composition theorem, and an agent assembles the verified components end-to-end. We instantiate this workfl"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2caa02d220276156",
+      "publishedAt": "2026-12-10T15:53:01Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16973v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 48,
+      "title": {
+        "ko": "Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits",
+        "en": "Reinforcement Learning for Memory-Aware Equivalence Checking of Quantum Circuits"
+      },
+      "summary": {
+        "ko": "Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such transformations may substantially modify the circuit structure, the implemented unitary operation must remain unchanged. A state-of-the-art approach to equivalence checking propagates gates from two circuits toward a central identity representation using decisi",
+        "en": "Equivalence checking is a critical component of quantum computing toolchains, ensuring that compilation and optimization transformations preserve the functionality of quantum circuits. Although such transformations may substantially modify the circuit structure, the implemented unitary operation must remain unchanged. A state-of-the-art approach to equivalence checking propagates gates from two circuits toward a central identity representation using decisi"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "82beab6d6ea6649b",
+      "publishedAt": "2026-12-10T15:05:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16887v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "A Short Combinatorial Proof of the Eventown Theorem",
+        "en": "A Short Combinatorial Proof of the Eventown Theorem"
+      },
+      "summary": {
+        "ko": "The Eventown theorem states that if every member of a family of subsets of an $n$-element set has even cardinality and any two distinct members intersect in an even number of elements, then the family has at most $2^{\\lfloor n/2\\rfloor}$ members. The original proof of the theorem, published by Berlekamp in 1969, used linear algebraic methods. In this note, we give a short and direct combinatorial proof of the Eventown theorem without using any tools from l",
+        "en": "The Eventown theorem states that if every member of a family of subsets of an $n$-element set has even cardinality and any two distinct members intersect in an even number of elements, then the family has at most $2^{\\lfloor n/2\\rfloor}$ members. The original proof of the theorem, published by Berlekamp in 1969, used linear algebraic methods. In this note, we give a short and direct combinatorial proof of the Eventown theorem without using any tools from l"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "41662e5aecd5b067",
       "publishedAt": "2026-12-10T15:00:00Z",
       "source": "OpenAI",
@@ -191,6 +345,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "7192d47c25f4a466",
+      "publishedAt": "2026-12-10T13:55:34Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16791v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Cocompact semi-arithmetic surfaces of arithmetic dimension two and exponential growth of mean multiplicities",
+        "en": "Cocompact semi-arithmetic surfaces of arithmetic dimension two and exponential growth of mean multiplicities"
+      },
+      "summary": {
+        "ko": "In \\cite{BCDTP} it was proven that semi-arithmetic Fuchsian groups of arithmetic dimension two which admit a modular embedding have exponential growth of mean multiplicities (EGMM) in their length spectrum. The examples listed in their paper are triangle groups and McMullen Veech groups. The only cocompact ones are triangle groups. We consider, following Stover, two Fuchsian groups $Γ_8$, $Γ_{12}$ obtained from the Deraux-Parker-Paupert lattices $S(8,\\barσ",
+        "en": "In \\cite{BCDTP} it was proven that semi-arithmetic Fuchsian groups of arithmetic dimension two which admit a modular embedding have exponential growth of mean multiplicities (EGMM) in their length spectrum. The examples listed in their paper are triangle groups and McMullen Veech groups. The only cocompact ones are triangle groups. We consider, following Stover, two Fuchsian groups $Γ_8$, $Γ_{12}$ obtained from the Deraux-Parker-Paupert lattices $S(8,\\barσ"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "34926c967cf86e0d",
       "publishedAt": "2026-12-10T13:12:36Z",
       "source": "arXiv",
@@ -227,6 +403,28 @@
       "summary": {
         "ko": "The Ramsey multiplicity c_t is the limit as n tends to infinity of the smallest possible number of monochromatic t-cliques in a red/blue edge-coloring of the complete graph K_n, normalized by (n choose t). Disproving a conjecture by Erdos (1962), Thomason (1989) showed that c_4 is smaller than 1/32, the value obtained from a random graph G(n,1/2), but the exact value remains unknown. A recent work by Parczyk et al. (2024) has used local search heuristics o",
         "en": "The Ramsey multiplicity c_t is the limit as n tends to infinity of the smallest possible number of monochromatic t-cliques in a red/blue edge-coloring of the complete graph K_n, normalized by (n choose t). Disproving a conjecture by Erdos (1962), Thomason (1989) showed that c_4 is smaller than 1/32, the value obtained from a random graph G(n,1/2), but the exact value remains unknown. A recent work by Parczyk et al. (2024) has used local search heuristics o"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "82835c6267ef74e4",
+      "publishedAt": "2026-12-10T12:31:43Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16653v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "On the degree of the class-counting polynomial of a graph",
+        "en": "On the degree of the class-counting polynomial of a graph"
+      },
+      "summary": {
+        "ko": "A graphical group $G(R)$ is determined by two pieces of data: a graph $G$ and a commutative ring $R$. The class-counting polynomial of $G$ is the univariate polynomial which, when evaluated at a prime power $q$, enumerates the conjugacy classes of the graphical group $G(\\mathbf{F}_q)$ over the finite field $\\mathbf{F}_q$. Up to a simple shift, the degree of this polynomial is given by an invariant $η(G)$. It was previously unknown whether the latter is rel",
+        "en": "A graphical group $G(R)$ is determined by two pieces of data: a graph $G$ and a commutative ring $R$. The class-counting polynomial of $G$ is the univariate polynomial which, when evaluated at a prime power $q$, enumerates the conjugacy classes of the graphical group $G(\\mathbf{F}_q)$ over the finite field $\\mathbf{F}_q$. Up to a simple shift, the degree of this polynomial is given by an invariant $η(G)$. It was previously unknown whether the latter is rel"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -293,6 +491,50 @@
       "summary": {
         "ko": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$",
         "en": "Awodey's Martin-Löf algebras are a type-theoretic counterpart of the Zermelo-Fraenkel algebras of algebraic set theory, with one acknowledged gap: they have no successor operation. Working with the polynomial universes of Aberlé and Spivak in homotopy type theory, we study what a successor can be. For a polynomial $p$ we consider Palmgren's universe operator, the inductive-recursive universe $\\mathcal{U}(p)$ generated by $p$ under $\\mathbf{1}$, $Σ$ and $Π$"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d7fb358a830b7eb1",
+      "publishedAt": "2026-12-10T11:57:45Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16604v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "When is the Rezk completion of a polynomial closed under $Σ$ and $Π$?",
+        "en": "When is the Rezk completion of a polynomial closed under $Σ$ and $Π$?"
+      },
+      "summary": {
+        "ko": "Aberlé and Spivak axiomatise models of dependent type theory as polynomial universes: univalent polynomials in homotopy type theory equipped with cartesian lenses expressing closure under type formers. Every polynomial has a universal univalent quotient, its Rezk completion, and they leave open which conditions on a non-univalent polynomial guarantee that its completion is again closed under $Σ$ or $Π$. We answer this as follows. (1) The completion of $u$ ",
+        "en": "Aberlé and Spivak axiomatise models of dependent type theory as polynomial universes: univalent polynomials in homotopy type theory equipped with cartesian lenses expressing closure under type formers. Every polynomial has a universal univalent quotient, its Rezk completion, and they leave open which conditions on a non-univalent polynomial guarantee that its completion is again closed under $Σ$ or $Π$. We answer this as follows. (1) The completion of $u$ "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e3663f9d61e7245a",
+      "publishedAt": "2026-12-10T09:30:03Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.16420v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Arithmetic Spectra of Connected Graphs with Local Incidence Constraints",
+        "en": "Arithmetic Spectra of Connected Graphs with Local Incidence Constraints"
+      },
+      "summary": {
+        "ko": "We characterize the realization spectra of connected simple graphs subject to finite local incidence constraints. For arbitrary finite systems of vertex types, edge colours and admissible incidence profiles, we prove that the set of realizable profile histograms is effectively semilinear. The proof combines marked spanning-tree certificates with a protected switching lemma that eliminates loops and repeated edges while preserving local incidence counts. Co",
+        "en": "We characterize the realization spectra of connected simple graphs subject to finite local incidence constraints. For arbitrary finite systems of vertex types, edge colours and admissible incidence profiles, we prove that the set of realizable profile histograms is effectively semilinear. The proof combines marked spanning-tree certificates with a protected switching lemma that eliminates loops and repeated edges while preserving local incidence counts. Co"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7729,248 +7971,6 @@
       "summary": {
         "ko": "We construct infinite words $w$ whose complexity functions are quadratically bounded, but whose discrete derivatives are not linearly bounded, resolving a question of Cassaigne. Moreover, we construct infinite words of polynomially bounded complexity, and subshifts of quasi-linear complexity, whose discrete derivatives do not decay compared to their complexity functions, thus exhibiting a typical exponentially-growing behavior. As an application, we give t",
         "en": "We construct infinite words $w$ whose complexity functions are quadratically bounded, but whose discrete derivatives are not linearly bounded, resolving a question of Cassaigne. Moreover, we construct infinite words of polynomially bounded complexity, and subshifts of quasi-linear complexity, whose discrete derivatives do not decay compared to their complexity functions, thus exhibiting a typical exponentially-growing behavior. As an application, we give t"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5f721228af3682c2",
-      "publishedAt": "2026-11-06T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Measuring how AI agents handle everyday wet-lab science",
-        "en": "Measuring how AI agents handle everyday wet-lab science"
-      },
-      "summary": {
-        "ko": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-        "en": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e68c75837c28ac1b",
-      "publishedAt": "2026-11-05T18:59:29Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08483v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization",
-        "en": "SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization"
-      },
-      "summary": {
-        "ko": "LLM-guided evolutionary search uses AI agents to improve programs for mathematical and computational problems by iteratively refining solutions and combining high-scoring methods. However, the process is often slow because the LLM generates a long textual chain of thought for each round and must repeat this generation many times to maintain population diversity. We present SwarmEvolve, a framework in which hundreds of low-cost agents per round work in swar",
-        "en": "LLM-guided evolutionary search uses AI agents to improve programs for mathematical and computational problems by iteratively refining solutions and combining high-scoring methods. However, the process is often slow because the LLM generates a long textual chain of thought for each round and must repeat this generation many times to maintain population diversity. We present SwarmEvolve, a framework in which hundreds of low-cost agents per round work in swar"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7ff8d40ec8215628",
-      "publishedAt": "2026-11-05T18:19:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08421v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "Data-driven discovery of intrinsic Lie point symmetries of differential equation systems",
-        "en": "Data-driven discovery of intrinsic Lie point symmetries of differential equation systems"
-      },
-      "summary": {
-        "ko": "Discovering continuous symmetries directly from differential-equation data can reveal geometric structure for model reduction and scientific machine learning without symbolic determining equations or a closed-form representation of the governing system. We formulate intrinsic Lie point-symmetry discovery as an operator-theoretic problem on sampled jet-space data. Admissible generators are identified from a sampled determining operator and separated from re",
-        "en": "Discovering continuous symmetries directly from differential-equation data can reveal geometric structure for model reduction and scientific machine learning without symbolic determining equations or a closed-form representation of the governing system. We formulate intrinsic Lie point-symmetry discovery as an operator-theoretic problem on sampled jet-space data. Admissible generators are identified from a sampled determining operator and separated from re"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b2e36ad857c9ad74",
-      "publishedAt": "2026-11-05T18:17:39Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08414v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Spectral and Subspace Dynamics of LoRA in Supervised Fine-Tuning and Reinforcement Learning",
-        "en": "Spectral and Subspace Dynamics of LoRA in Supervised Fine-Tuning and Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Low-rank adaptation (LoRA) is commonly used in both supervised fine-tuning (SFT) and reinforcement learning (RL), often under similar optimizer settings. Yet, how the different dynamics of the two stages manifest in the low-rank increment that LoRA optimizes remains unclear. Tracking the singular spectrum and subspaces of LoRA updates on mathematical reasoning tasks, we find that RL concentrates the spectrum at every learning rate, while SFT expands it at ",
-        "en": "Low-rank adaptation (LoRA) is commonly used in both supervised fine-tuning (SFT) and reinforcement learning (RL), often under similar optimizer settings. Yet, how the different dynamics of the two stages manifest in the low-rank increment that LoRA optimizes remains unclear. Tracking the singular spectrum and subspaces of LoRA updates on mathematical reasoning tasks, we find that RL concentrates the spectrum at every learning rate, while SFT expands it at "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c746a650290fe268",
-      "publishedAt": "2026-11-05T17:56:33Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08379v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "Module-Aware Optimization for Graph Neural Networks",
-        "en": "Module-Aware Optimization for Graph Neural Networks"
-      },
-      "summary": {
-        "ko": "Different optimizers impose different geometries on parameter updates. Adaptive methods such as Adam and AdamW use coordinate-wise updates, while matrix-aware optimizers such as Muon utilize weight-matrix structure through orthogonalized updates. For Graph Neural Networks (GNNs), however, the effective geometry of its weight matrices is shaped not only by its learned channel-mixing weights, but also by the graph-propagated representations it acts on. Thus,",
-        "en": "Different optimizers impose different geometries on parameter updates. Adaptive methods such as Adam and AdamW use coordinate-wise updates, while matrix-aware optimizers such as Muon utilize weight-matrix structure through orthogonalized updates. For Graph Neural Networks (GNNs), however, the effective geometry of its weight matrices is shaped not only by its learned channel-mixing weights, but also by the graph-propagated representations it acts on. Thus,"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "38ce734255979353",
-      "publishedAt": "2026-11-05T17:42:31Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08364v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "SHORE: Stability-Hybrid On-Policy Reinforcement Learning for Online Bin Packing",
-        "en": "SHORE: Stability-Hybrid On-Policy Reinforcement Learning for Online Bin Packing"
-      },
-      "summary": {
-        "ko": "Online 3D bin packing with a processing buffer requires choosing which box to pack, its orientation, and its placement while keeping the stack stable under unknown future arrivals. A collapse ends the episode and forfeits the remaining volume. Existing methods use geometric rules or hard stability masks, limiting how risk can influence the joint choice of box, orientation, and placement. We propose Stability-Hybrid On-Policy Reinforcement Learning (SHORE),",
-        "en": "Online 3D bin packing with a processing buffer requires choosing which box to pack, its orientation, and its placement while keeping the stack stable under unknown future arrivals. A collapse ends the episode and forfeits the remaining volume. Existing methods use geometric rules or hard stability masks, limiting how risk can influence the joint choice of box, orientation, and placement. We propose Stability-Hybrid On-Policy Reinforcement Learning (SHORE),"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "67908d79725aea02",
-      "publishedAt": "2026-11-05T17:12:58Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08315v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 55,
-      "title": {
-        "ko": "Benchmarking Large Language Models on Heterogeneous Cognitive and Biomedical Knowledge Graphs: The Role of Graph Grounding in Multi-Hop Reasoning and Hallucination Mitigation",
-        "en": "Benchmarking Large Language Models on Heterogeneous Cognitive and Biomedical Knowledge Graphs: The Role of Graph Grounding in Multi-Hop Reasoning and Hallucination Mitigation"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) are increasingly used in biomedical and cognitive neuroscience, but their ability to reason reliably over heterogeneous knowledge graphs (KGs) remains unclear. We benchmark five LLMs (GPT-5.1, Gemini 2.0 Pro, Llama 3, Qwen, and BioGPT) across five KGs: DrugBank, NeuroSynth, Cognitive Atlas, Brain Map, and GDPKG. We introduce a multitier query dataset to evaluate reasoning depth and factual accuracy under KG-aware (graph-grounde",
-        "en": "Large language models (LLMs) are increasingly used in biomedical and cognitive neuroscience, but their ability to reason reliably over heterogeneous knowledge graphs (KGs) remains unclear. We benchmark five LLMs (GPT-5.1, Gemini 2.0 Pro, Llama 3, Qwen, and BioGPT) across five KGs: DrugBank, NeuroSynth, Cognitive Atlas, Brain Map, and GDPKG. We introduce a multitier query dataset to evaluate reasoning depth and factual accuracy under KG-aware (graph-grounde"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1750855042e8ceec",
-      "publishedAt": "2026-11-05T17:05:16Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-        "en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips"
-      },
-      "summary": {
-        "ko": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-        "en": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "616c68177b707eae",
-      "publishedAt": "2026-11-05T17:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Australian universities are creating AI-native graduates",
-        "en": "Australian universities are creating AI-native graduates"
-      },
-      "summary": {
-        "ko": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-        "en": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f80c0d455d242b1c",
-      "publishedAt": "2026-11-05T16:53:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08289v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Fourier level inequalities on the discrete cube via complex hypercontractivity and Riesz transforms",
-        "en": "Fourier level inequalities on the discrete cube via complex hypercontractivity and Riesz transforms"
-      },
-      "summary": {
-        "ko": "Eldan's level-$1{:}3$ inequality is a central tool in his second-order correlation inequalities for increasing Boolean functions. His proof is going to Gaussian space and uses an entropy estimate for second Hermite tensors. We give a direct proof on the discrete hypercube. For increasing real-valued functions $f,g:\\{0,1\\}^n\\to\\mathbb R$, we prove $$ W_3[f,g]\\ge -2W_1[f,g]\\log\\!\\left(\\frac{\\sqrt{\\mathrm{Var}(f)\\mathrm{Var}(g)}}{W_1[f,g]}\\right). $$ The proo",
-        "en": "Eldan's level-$1{:}3$ inequality is a central tool in his second-order correlation inequalities for increasing Boolean functions. His proof is going to Gaussian space and uses an entropy estimate for second Hermite tensors. We give a direct proof on the discrete hypercube. For increasing real-valued functions $f,g:\\{0,1\\}^n\\to\\mathbb R$, we prove $$ W_3[f,g]\\ge -2W_1[f,g]\\log\\!\\left(\\frac{\\sqrt{\\mathrm{Var}(f)\\mathrm{Var}(g)}}{W_1[f,g]}\\right). $$ The proo"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "3c947c5d2a1b4c5b",
-      "publishedAt": "2026-11-05T16:44:59Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08277v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 55,
-      "title": {
-        "ko": "LeanContext: Disentangling Mathematical Resources from Local Formal Context in Lean Whole-Proof Generation",
-        "en": "LeanContext: Disentangling Mathematical Resources from Local Formal Context in Lean Whole-Proof Generation"
-      },
-      "summary": {
-        "ko": "Neural theorem proving increasingly uses retrieved premises and project context to support proof generation. Evaluating these resources requires measuring the advantage of target-selected declarations over comparable alternatives and how this advantage depends on training. We introduce LeanContext, a benchmark of 129,826 Lean whole-proof generation problems, to investigate these questions. We group selected complete preceding mathematical declarations as M",
-        "en": "Neural theorem proving increasingly uses retrieved premises and project context to support proof generation. Evaluating these resources requires measuring the advantage of target-selected declarations over comparable alternatives and how this advantage depends on training. We introduce LeanContext, a benchmark of 129,826 Lean whole-proof generation problems, to investigate these questions. We group selected complete preceding mathematical declarations as M"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:50:51.665682Z",
+  "generatedAt": "2026-12-13T09:39:23.127217Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 5,
+    "failed": 3
   },
   "sources": [
     {

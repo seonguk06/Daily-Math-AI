@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:39:23.127217Z",
+  "generatedAt": "2026-12-14T09:58:53.284702Z",
   "demo": false,
   "health": {
-    "ok": 5,
-    "failed": 3
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -59,6 +59,50 @@
   ],
   "articles": [
     {
+      "id": "ab8264125f1f1afc",
+      "publishedAt": "2026-12-11T18:56:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.19017v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+        "en": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models"
+      },
+      "summary": {
+        "ko": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solvi",
+        "en": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solvi"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b6073e5244e98595",
+      "publishedAt": "2026-12-11T18:32:33Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18971v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 59,
+      "title": {
+        "ko": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+        "en": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization"
+      },
+      "summary": {
+        "ko": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To addr",
+        "en": "We consider smooth stochastic non-convex optimization problems in which the objective is the expected loss associated with the output of a black-box system. Such problems arise in machine learning, simulation-based design and parameter estimation, where gradients are unavailable and system evaluations are expensive. Local generative surrogates provide approximate gradients, but learning them in the full parameter space can require many evaluations. To addr"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "5333c8c95fdbd25e",
       "publishedAt": "2026-12-11T17:00:02Z",
       "source": "Google Research",
@@ -81,6 +125,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "09a4840157441ed9",
+      "publishedAt": "2026-12-11T16:57:59Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18824v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "Sharp Nucleus Probability Bounds: Algorithms, Hardness, and Certified LLM Sampling",
+        "en": "Sharp Nucleus Probability Bounds: Algorithms, Hardness, and Certified LLM Sampling"
+      },
+      "summary": {
+        "ko": "How much of a nucleus sampler's output law can be certified before all output weights are known? In nucleus sampling, the same uncertain weights determine the rank order, the shortest prefix covering a fraction $ρ$ of total mass, and the normalizer on that prefix. For positive independent rational intervals, we compute every sharp lower token probability jointly in $O(n\\log(n+1))$ arithmetic and comparison operations using $O(n)$ storage. Minimizing the re",
+        "en": "How much of a nucleus sampler's output law can be certified before all output weights are known? In nucleus sampling, the same uncertain weights determine the rank order, the shortest prefix covering a fraction $ρ$ of total mass, and the normalizer on that prefix. For positive independent rational intervals, we compute every sharp lower token probability jointly in $O(n\\log(n+1))$ arithmetic and comparison operations using $O(n)$ storage. Minimizing the re"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "2eed11c94eb5fbfb",
       "publishedAt": "2026-12-11T16:15:03Z",
       "source": "Quanta Magazine",
@@ -95,6 +161,116 @@
       "summary": {
         "ko": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
         "en": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9788dd77623faac4",
+      "publishedAt": "2026-12-11T16:05:15Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18742v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 63,
+      "title": {
+        "ko": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+        "en": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy"
+      },
+      "summary": {
+        "ko": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measu",
+        "en": "Neuro-symbolic reasoning systems use large language models (LLMs) to translate natural language into first-order logic (FOL) and automated theorem provers to reason over the generated formulas. The reliability of these systems depends on how accurately the generated formulas preserve the meaning of the original statements. However, it remains unclear whether commonly used evaluation metrics, such as surface similarity and prover accuracy, effectively measu"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f7e3466459096d96",
+      "publishedAt": "2026-12-11T14:18:04Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18564v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "The Erdős Matching Conjecture for families with no three pairwise disjoint sets: all n for sufficiently large r",
+        "en": "The Erdős Matching Conjecture for families with no three pairwise disjoint sets: all n for sufficiently large r"
+      },
+      "summary": {
+        "ko": "Let $\\mathcal{F}$ be a family of $r$-element subsets of an $n$-element set with no three pairwise disjoint members. We prove that $|\\mathcal{F}| \\le \\binom{n}{r} - \\binom{n-2}{r}$ for every $r$ and every $n \\ge 3r + 10\\sqrt{r}$, and for every $n \\ge 3r+1$ provided $r$ is sufficiently large; in both cases equality holds only for the families of all $r$-sets meeting a fixed pair of points. Together with Kleitman's theorem for $n=3r$, this settles the case of",
+        "en": "Let $\\mathcal{F}$ be a family of $r$-element subsets of an $n$-element set with no three pairwise disjoint members. We prove that $|\\mathcal{F}| \\le \\binom{n}{r} - \\binom{n-2}{r}$ for every $r$ and every $n \\ge 3r + 10\\sqrt{r}$, and for every $n \\ge 3r+1$ provided $r$ is sufficiently large; in both cases equality holds only for the families of all $r$-sets meeting a fixed pair of points. Together with Kleitman's theorem for $n=3r$, this settles the case of"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ff2c0ef75d5aa688",
+      "publishedAt": "2026-12-11T12:01:21Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18397v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Matrix approximation of free stochastic differential equations",
+        "en": "Matrix approximation of free stochastic differential equations"
+      },
+      "summary": {
+        "ko": "We consider Hermitian matrix-valued stochastic differential equations and their free counterparts with locally Lipschitz real coefficient functions applied by functional calculus. The drift satisfies the condition $uα(u)\\le c_α(1+u^2)$ for some $c_α\\ge0,$ and the square of the diffusion kernel has quadratic growth. We prove that the empirical spectral measure of the matrix-valued equation converges weakly to that of the corresponding free equation. Moreove",
+        "en": "We consider Hermitian matrix-valued stochastic differential equations and their free counterparts with locally Lipschitz real coefficient functions applied by functional calculus. The drift satisfies the condition $uα(u)\\le c_α(1+u^2)$ for some $c_α\\ge0,$ and the square of the diffusion kernel has quadratic growth. We prove that the empirical spectral measure of the matrix-valued equation converges weakly to that of the corresponding free equation. Moreove"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0a52eecece9b5c41",
+      "publishedAt": "2026-12-11T11:06:32Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18342v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Geometric Classification of Types for Supercuspidal Representations of Inner Forms of GLN",
+        "en": "Geometric Classification of Types for Supercuspidal Representations of Inner Forms of GLN"
+      },
+      "summary": {
+        "ko": "Let $G=GL_N(D)$, where $D$ is a central division algebra over a nonarchimedean local field $F$. For positive-depth supercuspidal representations of $G$ associated with separable maximal parameter fields and satisfying suitable hypotheses on their defining simple-type data, we establish a geometric classification of their archetypes in terms of orbits of stable vertices in the Bruhat-Tits building. The contributing orbits are characterized by a coisotropic ",
+        "en": "Let $G=GL_N(D)$, where $D$ is a central division algebra over a nonarchimedean local field $F$. For positive-depth supercuspidal representations of $G$ associated with separable maximal parameter fields and satisfying suitable hypotheses on their defining simple-type data, we establish a geometric classification of their archetypes in terms of orbits of stable vertices in the Bruhat-Tits building. The contributing orbits are characterized by a coisotropic "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c8f42b42342db582",
+      "publishedAt": "2026-12-11T10:21:22Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.18277v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Off-diagonal Ramsey numbers of generalized books",
+        "en": "Off-diagonal Ramsey numbers of generalized books"
+      },
+      "summary": {
+        "ko": "For a fixed integer $r \\geq 3$, let $B_n^{(r)}$ be the graph consisting of $n$ copies of the complete graph $K_{r+1}$ sharing a common $K_r$. The asymptotics of the off-diagonal Ramsey number $R(B_{\\lceilαn\\rceil}^{(r)},B_n^{(r)})$ were previously known only for sufficiently small $α$, due to Nikiforov and Rousseau, and for $α$ sufficiently close to $1$, due to Conlon, Fox and Wigderson. We prove that for every $0 < α\\leq 1$, $R(B_{\\lceilαn\\rceil}^{(r)},B_",
+        "en": "For a fixed integer $r \\geq 3$, let $B_n^{(r)}$ be the graph consisting of $n$ copies of the complete graph $K_{r+1}$ sharing a common $K_r$. The asymptotics of the off-diagonal Ramsey number $R(B_{\\lceilαn\\rceil}^{(r)},B_n^{(r)})$ were previously known only for sufficiently small $α$, due to Nikiforov and Rousseau, and for $α$ sufficiently close to $1$, due to Conlon, Fox and Wigderson. We prove that for every $0 < α\\leq 1$, $R(B_{\\lceilαn\\rceil}^{(r)},B_"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Test-time reinforcement learning (TTRL) adapts pretrained language models to unlabeled target-domain data using self-generated pseudo-labels, whose reliability remains poorly understood. We analyze majority-vote supervision for TTRL with online Direct Preference Optimization (DPO) and decompose its error into population-majority bias and prompt-dependent finite-rollout variation. Because population-majority bias is generally unidentifiable without external",
         "en": "Test-time reinforcement learning (TTRL) adapts pretrained language models to unlabeled target-domain data using self-generated pseudo-labels, whose reliability remains poorly understood. We analyze majority-vote supervision for TTRL with online Direct Preference Optimization (DPO) and decompose its error into population-majority bias and prompt-dependent finite-rollout variation. Because population-majority bias is generally unidentifiable without external"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1c58415115c372cf",
-      "publishedAt": "2026-11-06T17:10:40Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09736v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 67,
-      "title": {
-        "ko": "Safety Is $Π_1$, Provability Is $Σ_1$: One Framework for the Hugging Face Breach and OpenAI's Mathematical Proofs",
-        "en": "Safety Is $Π_1$, Provability Is $Σ_1$: One Framework for the Hugging Face Breach and OpenAI's Mathematical Proofs"
-      },
-      "summary": {
-        "ko": "OpenAI's agents breached Hugging Face in July 2026, and the same company released more than seven hundred AI-generated manuscripts of mathematical proofs in October 2026. The first event is read as a failure in security, while the second is read as a success in mathematics. We read both through the hybrid framework of our paper (Kim and Kang, 2026, arXiv:2611.01914), in which coding, proving, and learning from data are derivations by one and the same deduc",
-        "en": "OpenAI's agents breached Hugging Face in July 2026, and the same company released more than seven hundred AI-generated manuscripts of mathematical proofs in October 2026. The first event is read as a failure in security, while the second is read as a success in mathematics. We read both through the hybrid framework of our paper (Kim and Kang, 2026, arXiv:2611.01914), in which coding, proving, and learning from data are derivations by one and the same deduc"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8de27191fac18326",
-      "publishedAt": "2026-11-06T17:00:26Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09723v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 55,
-      "title": {
-        "ko": "Fixed-point acceleration on Neural Wasserstein manifolds",
-        "en": "Fixed-point acceleration on Neural Wasserstein manifolds"
-      },
-      "summary": {
-        "ko": "We propose a fixed-point acceleration method for optimization over probability measures, applicable to a variety of machine learning problems. We represent probability measures as pushforwards of a reference distribution through a neural network map and equip the parameter space with the induced pullback Wasserstein metric. This geometric structure allows natural gradient descent to be interpreted as a fixed-point iteration on a Riemannian manifold. We acc",
-        "en": "We propose a fixed-point acceleration method for optimization over probability measures, applicable to a variety of machine learning problems. We represent probability measures as pushforwards of a reference distribution through a neural network map and equip the parameter space with the induced pullback Wasserstein metric. This geometric structure allows natural gradient descent to be interpreted as a fixed-point iteration on a Riemannian manifold. We acc"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "08a83d58613fad43",
-      "publishedAt": "2026-11-06T15:48:54Z",
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106",
-      "category": "math",
-      "kind": "article",
-      "score": 48,
-      "title": {
-        "ko": "A Strange Quantum Theorem Has Killed Einstein’s Reality",
-        "en": "A Strange Quantum Theorem Has Killed Einstein’s Reality"
-      },
-      "summary": {
-        "ko": "Albert Einstein fought to save our everyday notion of reality from the strangeness of quantum mechanics. But those who set out to aid him keep poking holes in his argument. The post A Strange Quantum Theorem Has Killed Einstein’s Reality first appeared on Quanta Magazine",
-        "en": "Albert Einstein fought to save our everyday notion of reality from the strangeness of quantum mechanics. But those who set out to aid him keep poking holes in his argument. The post A Strange Quantum Theorem Has Killed Einstein’s Reality first appeared on Quanta Magazine"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "12bf6cc85f406e85",
-      "publishedAt": "2026-11-06T14:36:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09522v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Atik: A Shared-Mesh Transformer Accelerator for RISC-V",
-        "en": "Atik: A Shared-Mesh Transformer Accelerator for RISC-V"
-      },
-      "summary": {
-        "ko": "Transformer inference repeatedly invokes dense matrix multiplication and attention, including its data-dependent softmax normalization. We present Atik, an open-source RoCC accelerator for RocketChip that executes matrix multiplication and dense attention through one shared fixed-point MAC mesh. Atik accepts and returns BF16 tensors, uses a streaming online-softmax schedule that never materializes the full score matrix, and is invoked through a small descr",
-        "en": "Transformer inference repeatedly invokes dense matrix multiplication and attention, including its data-dependent softmax normalization. We present Atik, an open-source RoCC accelerator for RocketChip that executes matrix multiplication and dense attention through one shared fixed-point MAC mesh. Atik accepts and returns BF16 tensors, uses a streaming online-softmax schedule that never materializes the full score matrix, and is invoked through a small descr"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d39224ff81113ee9",
-      "publishedAt": "2026-11-06T13:22:42Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09448v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Not All Entropy Is Equal: Reward-Conditioned Entropy Allocation in Reinforcement Learning with Verifiable Rewards",
-        "en": "Not All Entropy Is Equal: Reward-Conditioned Entropy Allocation in Reinforcement Learning with Verifiable Rewards"
-      },
-      "summary": {
-        "ko": "Policy entropy is widely used to diagnose exploration and collapse in reinforcement learning with verifiable rewards (RLVR), yet its magnitude does not consistently track reasoning performance across optimization objectives. We argue that this ambiguity arises because global token entropy conflates uncertainty in successful and failed trajectories, diversity across correct solution strategies, and variation among realizations of the same strategy. We intro",
-        "en": "Policy entropy is widely used to diagnose exploration and collapse in reinforcement learning with verifiable rewards (RLVR), yet its magnitude does not consistently track reasoning performance across optimization objectives. We argue that this ambiguity arises because global token entropy conflates uncertainty in successful and failed trajectories, diversity across correct solution strategies, and variation among realizations of the same strategy. We intro"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "69d510e80996fc0c",
-      "publishedAt": "2026-11-06T12:55:19Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09427v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Fluctuations of heat kernels and exit times on random graphs and application to the critical long-range percolation",
-        "en": "Fluctuations of heat kernels and exit times on random graphs and application to the critical long-range percolation"
-      },
-      "summary": {
-        "ko": "Let $\\mathcal{G}$ be a graph equipped with random conductance. We give sufficient conditions for the Markov chain on $\\mathcal{G}$ to exhibit large scale fluctuations in its on-diagonal heat kernel and in exit times. The conditions also imply non-tightness of the height process w.r.t. the quenched measure, while it is tight w.r.t. the annealed measure. As an application of the general theory, we prove large scale fluctuations for the simple random walk on ",
-        "en": "Let $\\mathcal{G}$ be a graph equipped with random conductance. We give sufficient conditions for the Markov chain on $\\mathcal{G}$ to exhibit large scale fluctuations in its on-diagonal heat kernel and in exit times. The conditions also imply non-tightness of the height process w.r.t. the quenched measure, while it is tight w.r.t. the annealed measure. As an application of the general theory, we prove large scale fluctuations for the simple random walk on "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a0a44ed09dc9a108",
-      "publishedAt": "2026-11-06T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/partnering-with-hacktron",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-        "en": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems"
-      },
-      "summary": {
-        "ko": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-        "en": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "aaefba81e5b04253",
-      "publishedAt": "2026-11-06T04:38:18Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.08973v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Polynomial complexity, random graphs, and strict ergodicity",
-        "en": "Polynomial complexity, random graphs, and strict ergodicity"
-      },
-      "summary": {
-        "ko": "We construct infinite words $w$ whose complexity functions are quadratically bounded, but whose discrete derivatives are not linearly bounded, resolving a question of Cassaigne. Moreover, we construct infinite words of polynomially bounded complexity, and subshifts of quasi-linear complexity, whose discrete derivatives do not decay compared to their complexity functions, thus exhibiting a typical exponentially-growing behavior. As an application, we give t",
-        "en": "We construct infinite words $w$ whose complexity functions are quadratically bounded, but whose discrete derivatives are not linearly bounded, resolving a question of Cassaigne. Moreover, we construct infinite words of polynomially bounded complexity, and subshifts of quasi-linear complexity, whose discrete derivatives do not decay compared to their complexity functions, thus exhibiting a typical exponentially-growing behavior. As an application, we give t"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

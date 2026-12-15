@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:58:53.284702Z",
+  "generatedAt": "2026-12-15T16:01:15.746220Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 5,
+    "failed": 3
   },
   "sources": [
     {
@@ -58,6 +58,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "a83e276b86e03943",
+      "publishedAt": "2026-12-15T15:13:08Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      },
+      "summary": {
+        "ko": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "297804c941d40c1c",
+      "publishedAt": "2026-12-15T06:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "AI use is accelerating. So is the gap between companies.",
+        "en": "AI use is accelerating. So is the gap between companies."
+      },
+      "summary": {
+        "ko": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+        "en": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "974ad9b2839a5e5f",
+      "publishedAt": "2026-12-14T20:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+        "en": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+      },
+      "summary": {
+        "ko": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+        "en": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "db0dc8bb8f489155",
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Meet Skydive",
+        "en": "Meet Skydive"
+      },
+      "summary": {
+        "ko": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+        "en": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "07658956d3a44794",
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Is insurance the answer?",
+        "en": "Is insurance the answer?"
+      },
+      "summary": {
+        "ko": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "en": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0d86b402e6669d60",
+      "publishedAt": "2026-12-14T14:50:19Z",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+      "category": "ai",
+      "kind": "article",
+      "score": 38,
+      "title": {
+        "ko": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+        "en": "A Protein-Folding Expert Would Like a Word With Mathematicians"
+      },
+      "summary": {
+        "ko": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+        "en": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "062ab09e0119b326",
+      "publishedAt": "2026-12-14T12:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "Preserving human understanding in the age of superintelligence",
+        "en": "Preserving human understanding in the age of superintelligence"
+      },
+      "summary": {
+        "ko": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "cf43bdf1328935a6",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "en": "Ollive AI keeps agents in check with the Decisions API and Codex"
+      },
+      "summary": {
+        "ko": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "ab8264125f1f1afc",
       "publishedAt": "2026-12-11T18:56:07Z",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabP",
         "en": "Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabP"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "df73866978af8b20",
-      "publishedAt": "2026-11-09T14:39:50Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12490v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 49,
-      "title": {
-        "ko": "Semisimple Deformations of Contraction Algebras for Smooth Threefold Flops",
-        "en": "Semisimple Deformations of Contraction Algebras for Smooth Threefold Flops"
-      },
-      "summary": {
-        "ko": "Building on Bryan--Katz--Leung, Hua--Toda and Kawamata, we study deformations of contraction algebras and the local geometry of the scheme of associative algebra laws. Let $A$ be the basic contraction algebra of a completed projective flopping contraction of a smooth complex threefold. We construct a finite free polynomial family that is constant and semisimple away from the origin, with the original curve projectors fixed. For each restricted positive roo",
-        "en": "Building on Bryan--Katz--Leung, Hua--Toda and Kawamata, we study deformations of contraction algebras and the local geometry of the scheme of associative algebra laws. Let $A$ be the basic contraction algebra of a completed projective flopping contraction of a smooth complex threefold. We construct a finite free polynomial family that is constant and semisimple away from the origin, with the original curve projectors fixed. For each restricted positive roo"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "eeba1d1610a2e5d9",
-      "publishedAt": "2026-11-09T13:58:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12435v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "To SIMD or Not to SIMD: Comparing RVV vs. CGRA SoCs for Non-Linear Functions in AI",
-        "en": "To SIMD or Not to SIMD: Comparing RVV vs. CGRA SoCs for Non-Linear Functions in AI"
-      },
-      "summary": {
-        "ko": "Non-linear functions are an important class of operations in modern large language models. However, chip vendors building for AI have so far relied on traditional vector or scalar processing units for non-linear functions. The performance of these units has not kept pace with matrix multiplication units (MMUs), which can be found in both high-performance and edge-computing devices from almost every vendor. Reconfigurable units such as FPGAs and CGRAs have ",
-        "en": "Non-linear functions are an important class of operations in modern large language models. However, chip vendors building for AI have so far relied on traditional vector or scalar processing units for non-linear functions. The performance of these units has not kept pace with matrix multiplication units (MMUs), which can be found in both high-performance and edge-computing devices from almost every vendor. Reconfigurable units such as FPGAs and CGRAs have "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "952d2516af2e9054",
-      "publishedAt": "2026-11-09T13:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/control-room",
-      "category": "ai",
-      "kind": "article",
-      "score": 45,
-      "title": {
-        "ko": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-        "en": "Control Room: A central system to track and stop model workloads across our research infrastructure"
-      },
-      "summary": {
-        "ko": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-        "en": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2322dee0a1345cac",
-      "publishedAt": "2026-11-09T09:22:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12107v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 58,
-      "title": {
-        "ko": "Geometry and Stochastic Analysis of Flow and Diffusion Models: A Survey",
-        "en": "Geometry and Stochastic Analysis of Flow and Diffusion Models: A Survey"
-      },
-      "summary": {
-        "ko": "Flow-based and diffusion-based models have become the principal means of learning and sampling high-dimensional probability distributions, from images and video to proteins, molecules and physical fields, and increasingly language. Each carries a simple law to the law of the data along a curve of probability measures, and behind the variety of their names lie three geometries, those of the state space on which the data live, of the space of probability mea",
-        "en": "Flow-based and diffusion-based models have become the principal means of learning and sampling high-dimensional probability distributions, from images and video to proteins, molecules and physical fields, and increasingly language. Each carries a simple law to the law of the data along a curve of probability measures, and behind the variety of their names lie three geometries, those of the state space on which the data live, of the space of probability mea"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "02e9abf47eaf3fa0",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "CodeRabbit scales agentic software development and ships 20x more",
-        "en": "CodeRabbit scales agentic software development and ships 20x more"
-      },
-      "summary": {
-        "ko": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-        "en": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2e34e84f0999c607",
-      "publishedAt": "2026-11-09T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/kuken",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Kuken Industries searches 70 years of drawings in minutes",
-        "en": "Kuken Industries searches 70 years of drawings in minutes"
-      },
-      "summary": {
-        "ko": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-        "en": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2b95767c13ca5c97",
-      "publishedAt": "2026-11-06T18:58:50Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09891v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse",
-        "en": "CPU-ARC: Agentic Reasoning Caching for on-CPU Reasoning Reuse"
-      },
-      "summary": {
-        "ko": "Large language models reinvent the wheel all the time. They conflate task-solving with the execution of the solutions, which forces them to solve every problem from scratch. We show that once a task has been reasoned through, the application of its solution to a new problem instance can be done very efficiently and with little involvement from language models. We introduce agentic reasoning caching, a method for constructing robust CPU-executable agentic r",
-        "en": "Large language models reinvent the wheel all the time. They conflate task-solving with the execution of the solutions, which forces them to solve every problem from scratch. We show that once a task has been reasoned through, the application of its solution to a new problem instance can be done very efficiently and with little involvement from language models. We introduce agentic reasoning caching, a method for constructing robust CPU-executable agentic r"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c2fb5aeea36779d6",
-      "publishedAt": "2026-11-06T18:49:02Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.09872v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "On the Reliability of Majority-Vote Pseudo-Labels in Test-Time Reinforcement Learning",
-        "en": "On the Reliability of Majority-Vote Pseudo-Labels in Test-Time Reinforcement Learning"
-      },
-      "summary": {
-        "ko": "Test-time reinforcement learning (TTRL) adapts pretrained language models to unlabeled target-domain data using self-generated pseudo-labels, whose reliability remains poorly understood. We analyze majority-vote supervision for TTRL with online Direct Preference Optimization (DPO) and decompose its error into population-majority bias and prompt-dependent finite-rollout variation. Because population-majority bias is generally unidentifiable without external",
-        "en": "Test-time reinforcement learning (TTRL) adapts pretrained language models to unlabeled target-domain data using self-generated pseudo-labels, whose reliability remains poorly understood. We analyze majority-vote supervision for TTRL with online Direct Preference Optimization (DPO) and decompose its error into population-majority bias and prompt-dependent finite-rollout variation. Because population-majority bias is generally unidentifiable without external"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

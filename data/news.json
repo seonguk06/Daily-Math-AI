@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T16:01:15.746220Z",
+  "generatedAt": "2026-12-16T09:50:12.748409Z",
   "demo": false,
   "health": {
-    "ok": 5,
-    "failed": 3
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -59,6 +59,160 @@
   ],
   "articles": [
     {
+      "id": "054ba0101c395208",
+      "publishedAt": "2026-12-15T18:56:58Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25133v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+        "en": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions"
+      },
+      "summary": {
+        "ko": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalm",
+        "en": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalm"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e86aae62215a24bc",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "Dynamic Weird Machine Programming",
+        "en": "Dynamic Weird Machine Programming"
+      },
+      "summary": {
+        "ko": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4e15380ee7ce05b5",
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "The judgement bubble",
+        "en": "The judgement bubble"
+      },
+      "summary": {
+        "ko": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "en": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c6f69cb6981c8bfd",
+      "publishedAt": "2026-12-15T17:53:30Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "category": "ai",
+      "kind": "article",
+      "score": 52,
+      "title": {
+        "ko": "How Gemini 4 is helping scientists accelerate their research",
+        "en": "How Gemini 4 is helping scientists accelerate their research"
+      },
+      "summary": {
+        "ko": "How Gemini 4 is helping scientists accelerate their research",
+        "en": "How Gemini 4 is helping scientists accelerate their research"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4d78c8aff1a4b5b6",
+      "publishedAt": "2026-12-15T16:56:11Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24879v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "The geometry of tropical monoid algebras via Bézout domains",
+        "en": "The geometry of tropical monoid algebras via Bézout domains"
+      },
+      "summary": {
+        "ko": "We study the geometry of tropical monoid algebras via the commutative algebra of Bézout domains. Using the unit ball construction associated to a universal Bézout monomial valuation, we realize the prime congruence spectrum of a tropical Laurent polynomial semiring, endowed with the inverse topology, as the prime spectrum of a Bézout domain. We establish a correspondence between proper radical congruences and overrings of this domain, showing that passing ",
+        "en": "We study the geometry of tropical monoid algebras via the commutative algebra of Bézout domains. Using the unit ball construction associated to a universal Bézout monomial valuation, we realize the prime congruence spectrum of a tropical Laurent polynomial semiring, endowed with the inverse topology, as the prime spectrum of a Bézout domain. We establish a correspondence between proper radical congruences and overrings of this domain, showing that passing "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7e16ca1e6d6e9096",
+      "publishedAt": "2026-12-15T16:55:21Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24876v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
+        "en": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage"
+      },
+      "summary": {
+        "ko": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnostic, multimodal, multitask model that scores sleep at high tem",
+        "en": "Sleep disruption is an early marker of neurological disease. Automated polysomnography scoring could make sleep assessment scalable, but most existing models have three limitations: they need a fixed sensor montage, score sleep stages and events in separate or sequential pipelines, and stage sleep only in coarse 30-second epochs. We present the Tri-level Neural Transformer (TNT), a channel-agnostic, multimodal, multitask model that scores sleep at high tem"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "864fc769526d34ec",
+      "publishedAt": "2026-12-15T15:30:11Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24676v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Ramsey's Theorem in algebraic semigroups",
+        "en": "Ramsey's Theorem in algebraic semigroups"
+      },
+      "summary": {
+        "ko": "This is a survey based on a series of seminars by the author with the theme of applications of combinatorics, particularly Ramsey's theorem, to algebraic semigroups. Topics include Simon's theorem on finitely generated semigroups, the Finite basis property for semigroup identities, Pseudovarieties and Reiterman's theorem, Epimorphisms, Dominions and the Zigzag theorem, and Biordered sets.",
+        "en": "This is a survey based on a series of seminars by the author with the theme of applications of combinatorics, particularly Ramsey's theorem, to algebraic semigroups. Topics include Simon's theorem on finitely generated semigroups, the Finite basis property for semigroup identities, Pseudovarieties and Reiterman's theorem, Epimorphisms, Dominions and the Zigzag theorem, and Biordered sets."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "a83e276b86e03943",
       "publishedAt": "2026-12-15T15:13:08Z",
       "source": "Hugging Face",
@@ -73,6 +227,138 @@
       "summary": {
         "ko": "Building Robust and Domain-Adapted Tabular Foundation Models",
         "en": "Building Robust and Domain-Adapted Tabular Foundation Models"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "911964048b0d9f67",
+      "publishedAt": "2026-12-15T14:58:15Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24614v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Multicolour oriented and directed Ramsey numbers of oriented trees",
+        "en": "Multicolour oriented and directed Ramsey numbers of oriented trees"
+      },
+      "summary": {
+        "ko": "The $k$-colour oriented Ramsey number $\\rbjt{r}(H,k)$ of an oriented graph $H$ is the smallest integer $N$ such that every $k$-arc-coloured tournament on $N$ vertices contains a monochromatic copy of $H$. The $k$-colour directed Ramsey number $\\dbjt{r}(H,k)$ of an oriented graph $H$ is the smallest integer $N$ such that every $k$-arc-coloured complete directed graph on $N$ vertices contains a monochromatic copy of $H$. Let $\\ell(T)$ be the length of the lo",
+        "en": "The $k$-colour oriented Ramsey number $\\rbjt{r}(H,k)$ of an oriented graph $H$ is the smallest integer $N$ such that every $k$-arc-coloured tournament on $N$ vertices contains a monochromatic copy of $H$. The $k$-colour directed Ramsey number $\\dbjt{r}(H,k)$ of an oriented graph $H$ is the smallest integer $N$ such that every $k$-arc-coloured complete directed graph on $N$ vertices contains a monochromatic copy of $H$. Let $\\ell(T)$ be the length of the lo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "51e466b5ee20aac9",
+      "publishedAt": "2026-12-15T14:16:03Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24534v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Algebra and Geometry of Resectioning Problems for Lines",
+        "en": "Algebra and Geometry of Resectioning Problems for Lines"
+      },
+      "summary": {
+        "ko": "In this paper, we study camera resectioning from line correspondences using tools from algebraic geometry. For a fixed configuration of lines in \\(\\mathbb{P}^3\\), we consider the Zariski closure of all tuples of image lines arising from full-rank pinhole cameras with centers off every world line. Under explicit general-position hypotheses, we describe this resectioning variety by a saturated determinantal ideal. The saturation removes components coming fro",
+        "en": "In this paper, we study camera resectioning from line correspondences using tools from algebraic geometry. For a fixed configuration of lines in \\(\\mathbb{P}^3\\), we consider the Zariski closure of all tuples of image lines arising from full-rank pinhole cameras with centers off every world line. Under explicit general-position hypotheses, we describe this resectioning variety by a saturated determinantal ideal. The saturation removes components coming fro"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5939618dd4465f65",
+      "publishedAt": "2026-12-15T12:41:51Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24393v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "The elliptic Hall algebra and quarter turns on compactified Jacobians",
+        "en": "The elliptic Hall algebra and quarter turns on compactified Jacobians"
+      },
+      "summary": {
+        "ko": "This paper proposes a precise relation between two different symmetries. On the one hand we have a Fourier--Mukai autoequivalence of the derived category of relative compactified Jacobians whose kernel object is Arinkin's sheaf arXiv:1001.3868. On the other hand we have an automorphism of the elliptic Hall algebra $\\mathbb{E}$ induced by a $90$ degree rotation of a particular set of generators. We define operators on the derived category of relative compac",
+        "en": "This paper proposes a precise relation between two different symmetries. On the one hand we have a Fourier--Mukai autoequivalence of the derived category of relative compactified Jacobians whose kernel object is Arinkin's sheaf arXiv:1001.3868. On the other hand we have an automorphism of the elliptic Hall algebra $\\mathbb{E}$ induced by a $90$ degree rotation of a particular set of generators. We define operators on the derived category of relative compac"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9068bd30ae0ec3ad",
+      "publishedAt": "2026-12-15T12:41:27Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.24391v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Arithmetical completeness of an equational calculus for multiplication and shifted exponentiation",
+        "en": "Arithmetical completeness of an equational calculus for multiplication and shifted exponentiation"
+      },
+      "summary": {
+        "ko": "We prove that the equational calculus consisting of the commutative monoid axioms together with two standard exponentiation axioms is complete with respect to the positive integers with multiplication and shifted exponentiation $(1+x)^y-1$. This answers a question of Došen and Petrić, extending their completeness theorem for formulae in which each letter occurs at most once. After reducing formulae to normal form, we use Ax's functional transcendence theor",
+        "en": "We prove that the equational calculus consisting of the commutative monoid axioms together with two standard exponentiation axioms is complete with respect to the positive integers with multiplication and shifted exponentiation $(1+x)^y-1$. This answers a question of Došen and Petrić, extending their completeness theorem for formulae in which each letter occurs at most once. After reducing formulae to normal form, we use Ax's functional transcendence theor"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "33f75fa8623c51b0",
+      "publishedAt": "2026-12-15T09:55:26Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "category": "ai",
+      "kind": "article",
+      "score": 46,
+      "title": {
+        "ko": "Gemini Decision 2: A frontier decision model",
+        "en": "Gemini Decision 2: A frontier decision model"
+      },
+      "summary": {
+        "ko": "Gemini Decision 2: A frontier decision model",
+        "en": "Gemini Decision 2: A frontier decision model"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4e8d7ac29fe69b03",
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "category": "ai",
+      "kind": "article",
+      "score": 44,
+      "title": {
+        "ko": "How Meesho lets AI clear low-risk pull requests",
+        "en": "How Meesho lets AI clear low-risk pull requests"
+      },
+      "summary": {
+        "ko": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+        "en": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7685,292 +7971,6 @@
       "summary": {
         "ko": "Let $F=\\F_{2^n}$ and let \\[ \\mathcal T_1=\\{t\\in F:\\Tr_{F/\\F_2}(t)=1\\}. \\] For an integer $u=\\sum_{i=0}^{n-1}u_i2^i$ of even binary weight, put \\[ L_u(X)=\\sum_{i=0}^{n-1}u_iX^{2^i}, \\qquad L_{1,u}(t)=t+L_u(t^{-1}). \\] Hollmann and Xiang conjectured that $L_{1,u}$ permutes $\\mathcal T_1$ if and only if $u\\in\\{0,3,6,10\\}$. We prove the necessity by a moment method; the sufficiency is their Theorem~4.1. The quadratic moment yields a cyclic autocorrelation iden",
         "en": "Let $F=\\F_{2^n}$ and let \\[ \\mathcal T_1=\\{t\\in F:\\Tr_{F/\\F_2}(t)=1\\}. \\] For an integer $u=\\sum_{i=0}^{n-1}u_i2^i$ of even binary weight, put \\[ L_u(X)=\\sum_{i=0}^{n-1}u_iX^{2^i}, \\qquad L_{1,u}(t)=t+L_u(t^{-1}). \\] Hollmann and Xiang conjectured that $L_{1,u}$ permutes $\\mathcal T_1$ if and only if $u\\in\\{0,3,6,10\\}$. We prove the necessity by a moment method; the sufficiency is their Theorem~4.1. The quadratic moment yields a cyclic autocorrelation iden"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "991ad48e8559b2fe",
-      "publishedAt": "2026-11-10T10:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Introducing Businesses in ChatGPT",
-        "en": "Introducing Businesses in ChatGPT"
-      },
-      "summary": {
-        "ko": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-        "en": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "69d4d9d74efa0162",
-      "publishedAt": "2026-11-10T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Closing the AI guidance gap in education",
-        "en": "Closing the AI guidance gap in education"
-      },
-      "summary": {
-        "ko": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-        "en": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e31b9c180c04a62b",
-      "publishedAt": "2026-11-10T08:48:50Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.13747v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Essential $p$-dimension of simple algebras and noncrossed products of prime exponent",
-        "en": "Essential $p$-dimension of simple algebras and noncrossed products of prime exponent"
-      },
-      "summary": {
-        "ko": "Let $p$ be a prime and $F$ a field of characteristic different from $p$. For integers $n\\ge2$ and $1\\le m\\le n$, we complete the determination of the essential $p$-dimension of the class of central simple algebras of degree $p^n$ and exponent dividing $p^m$. In particular, we have $\\operatorname{ed}_p(\\operatorname{PGL}(p^n))=p^{2n-2}+1$, extending a result of Merkurjev for $n=2$. Using the comparison theorem of Chernousov and Merkurjev, we also determine ",
-        "en": "Let $p$ be a prime and $F$ a field of characteristic different from $p$. For integers $n\\ge2$ and $1\\le m\\le n$, we complete the determination of the essential $p$-dimension of the class of central simple algebras of degree $p^n$ and exponent dividing $p^m$. In particular, we have $\\operatorname{ed}_p(\\operatorname{PGL}(p^n))=p^{2n-2}+1$, extending a result of Merkurjev for $n=2$. Using the comparison theorem of Chernousov and Merkurjev, we also determine "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9092d5eb66f29547",
-      "publishedAt": "2026-11-10T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Singapore Airlines elevates travel & work with OpenAI technology",
-        "en": "Singapore Airlines elevates travel & work with OpenAI technology"
-      },
-      "summary": {
-        "ko": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-        "en": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f3fc54cd1d78c100",
-      "publishedAt": "2026-11-10T07:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Work at the Frontier: AI’s effect on freelance work",
-        "en": "Work at the Frontier: AI’s effect on freelance work"
-      },
-      "summary": {
-        "ko": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-        "en": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "37e4452e64c861cf",
-      "publishedAt": "2026-11-10T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/cogent-security",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Cogent and OpenAI build cyber defense factories for enterprises",
-        "en": "Cogent and OpenAI build cyber defense factories for enterprises"
-      },
-      "summary": {
-        "ko": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-        "en": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6b6709b612e5913e",
-      "publishedAt": "2026-11-09T19:51:47Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-        "en": "Gemini Robotics 2.5 accelerates real-world general dexterity"
-      },
-      "summary": {
-        "ko": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-        "en": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "caa9073cefb43725",
-      "publishedAt": "2026-11-09T19:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "ChatGPT Enterprise now available in AWS Marketplace",
-        "en": "ChatGPT Enterprise now available in AWS Marketplace"
-      },
-      "summary": {
-        "ko": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-        "en": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5a499dd9df645953",
-      "publishedAt": "2026-11-09T17:41:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12769v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Learning Rate Decay Can Exponentially Accelerate SGD for Global Optimization of Nonconvex Functions",
-        "en": "Learning Rate Decay Can Exponentially Accelerate SGD for Global Optimization of Nonconvex Functions"
-      },
-      "summary": {
-        "ko": "Stochastic Gradient Descent (SGD) is a workhorse algorithm for continuous optimization. It is a folk belief among deep learning practitioners that learning rate decay in SGD substantially improves performance. However, it has remained unclear whether learning rate decay offers an asymptotic advantage for global nonconvex optimization. We answer this question in the affirmative by demonstrating a natural class of nonconvex functions for which, we prove that",
-        "en": "Stochastic Gradient Descent (SGD) is a workhorse algorithm for continuous optimization. It is a folk belief among deep learning practitioners that learning rate decay in SGD substantially improves performance. However, it has remained unclear whether learning rate decay offers an asymptotic advantage for global nonconvex optimization. We answer this question in the affirmative by demonstrating a natural class of nonconvex functions for which, we prove that"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c2a625ff3bf90388",
-      "publishedAt": "2026-11-09T17:38:16Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12763v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "PORT: Preference Optimization via Robust Token-Level Reweighting",
-        "en": "PORT: Preference Optimization via Robust Token-Level Reweighting"
-      },
-      "summary": {
-        "ko": "Preference optimization has become a central approach for aligning large language models with human values, but its effectiveness depends heavily on the quality of preference annotations. In practice, preference data is often noisy due to annotation errors and ambiguity. Existing robust preference optimization methods primarily operate at the sequence level, implicitly treating entire responses as uniformly correct or incorrect. However, rejected responses",
-        "en": "Preference optimization has become a central approach for aligning large language models with human values, but its effectiveness depends heavily on the quality of preference annotations. In practice, preference data is often noisy due to annotation errors and ambiguity. Existing robust preference optimization methods primarily operate at the sequence level, implicitly treating entire responses as uniformly correct or incorrect. However, rejected responses"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "aef2187b64d400ff",
-      "publishedAt": "2026-11-09T16:56:44Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12697v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "When is Polynomial Optimization SoS-Exact? Sufficient Regularization and Strict Gram Representations",
-        "en": "When is Polynomial Optimization SoS-Exact? Sufficient Regularization and Strict Gram Representations"
-      },
-      "summary": {
-        "ko": "Global minimization of multivariate polynomials is computationally difficult in general, and nonnegativity does not necessarily imply a sum-of-squares (SoS) representation. We show that adding sufficiently strong Euclidean regularization to a polynomial provides a general mechanism for overcoming such challenges. Namely, for any multivariate polynomial $P$ of degree at most $p$ with a nonzero linear coefficient, and any even integer $2d>p$, we prove that $",
-        "en": "Global minimization of multivariate polynomials is computationally difficult in general, and nonnegativity does not necessarily imply a sum-of-squares (SoS) representation. We show that adding sufficiently strong Euclidean regularization to a polynomial provides a general mechanism for overcoming such challenges. Namely, for any multivariate polynomial $P$ of degree at most $p$ with a nonzero linear coefficient, and any even integer $2d>p$, we prove that $"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "cb8b9b4836d0c624",
-      "publishedAt": "2026-11-09T15:56:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12613v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Budan--Fourier theorem for circuit polynomial systems",
-        "en": "Budan--Fourier theorem for circuit polynomial systems"
-      },
-      "summary": {
-        "ko": "We prove a Budan--Fourier theorem for linear combinations of analytic functions whose successive Wronskians are positive: the number of zeros of $g=\\sum_{k=1}^s c_kh_k$ in an interval $(a,b]$, counted with multiplicities, is bounded by the drop of the number of sign changes of the sequence of Wronskians $W(h_1,\\ldots,h_{k-1},g)$ between $a$ and $b$, and the difference is even. This refines the bound $s-1$ of Koiran, Portier and Tavenas, and we show that it",
-        "en": "We prove a Budan--Fourier theorem for linear combinations of analytic functions whose successive Wronskians are positive: the number of zeros of $g=\\sum_{k=1}^s c_kh_k$ in an interval $(a,b]$, counted with multiplicities, is bounded by the drop of the number of sign changes of the sequence of Wronskians $W(h_1,\\ldots,h_{k-1},g)$ between $a$ and $b$, and the difference is even. This refines the bound $s-1$ of Koiran, Portier and Tavenas, and we show that it"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4a76a59e479635d0",
-      "publishedAt": "2026-11-09T14:40:10Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.12491v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 67,
-      "title": {
-        "ko": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery",
-        "en": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery"
-      },
-      "summary": {
-        "ko": "Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabP",
-        "en": "Bayesian optimization is widely used in active learning loops for materials science. Gaussian processes serve as the de-facto surrogate model family, but require task-dependent kernel choices and can lack the modeling capacity for complex relationships. Tabular foundation models (TFMs) have recently emerged as the state-of-the-art for predictive tasks on structured data, without requiring bespoke kernels or hyperparameter tuning. We evaluate two TFMs, TabP"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

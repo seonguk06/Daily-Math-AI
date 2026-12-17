@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:50:12.748409Z",
+  "generatedAt": "2026-12-17T02:22:37.961239Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,138 @@
     }
   ],
   "articles": [
+    {
+      "id": "97468ff51b265be9",
+      "publishedAt": "2026-12-16T21:50:44Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "category": "ai",
+      "kind": "article",
+      "score": 40,
+      "title": {
+        "ko": "Building planetary resilience against disease outbreaks",
+        "en": "Building planetary resilience against disease outbreaks"
+      },
+      "summary": {
+        "ko": "Earth AI",
+        "en": "Earth AI"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f4a756cac3967188",
+      "publishedAt": "2026-12-16T02:01:25Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25743v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "Numeral Base Determines the Fourier Features of Language Models",
+        "en": "Numeral Base Determines the Fourier Features of Language Models"
+      },
+      "summary": {
+        "ko": "If a language model were trained on text with numbers written in a different base, how would it represent them? Typical language models are trained on base-10 numbers and learn representations that consist of Fourier features with periods matching this numeral base, i.e., 10, 5, 10/3, 10/4, and 2. We investigate how the numeral base in data influences the learned representations of numbers by rewriting every number in a pretraining corpus to be expressed i",
+        "en": "If a language model were trained on text with numbers written in a different base, how would it represent them? Typical language models are trained on base-10 numbers and learn representations that consist of Fourier features with periods matching this numeral base, i.e., 10, 5, 10/3, 10/4, and 2. We investigate how the numeral base in data influences the learned representations of numbers by rewriting every number in a pretraining corpus to be expressed i"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b9e09e746230010f",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "How Deutsche Telekom turns conversation into connection",
+        "en": "How Deutsche Telekom turns conversation into connection"
+      },
+      "summary": {
+        "ko": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+        "en": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b687b48e7be829d5",
+      "publishedAt": "2026-12-15T23:37:22Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25630v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 68,
+      "title": {
+        "ko": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+        "en": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models"
+      },
+      "summary": {
+        "ko": "Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance. This paper presents an agentic loop based on large language models (L",
+        "en": "Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance. This paper presents an agentic loop based on large language models (L"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2b47dc88121b005c",
+      "publishedAt": "2026-12-15T23:12:35Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25603v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 62,
+      "title": {
+        "ko": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+        "en": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning"
+      },
+      "summary": {
+        "ko": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, ",
+        "en": "Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c1827ad1d7648eba",
+      "publishedAt": "2026-12-15T22:00:34Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.25546v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 64,
+      "title": {
+        "ko": "Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services",
+        "en": "Joint Routing and Reasoning-Budget Optimization for Heterogeneous LLM Services"
+      },
+      "summary": {
+        "ko": "Large language model (LLM) inference services must balance response quality against the latency caused by reasoning at inference time. We study queueing-aware allocation of reasoning tokens across heterogeneous LLM servers that process several task types. Each server is modeled as an $M/G/1$ queue in which the reasoning-token budget of a query determines both its service time and its response accuracy. We jointly optimize static routing probabilities and t",
+        "en": "Large language model (LLM) inference services must balance response quality against the latency caused by reasoning at inference time. We study queueing-aware allocation of reasoning tokens across heterogeneous LLM servers that process several task types. Each server is modeled as an $M/G/1$ queue in which the reasoning-token budget of a query determines both its service time and its response accuracy. We jointly optimize static routing probabilities and t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "054ba0101c395208",
       "publishedAt": "2026-12-15T18:56:58Z",
@@ -7839,138 +7971,6 @@
       "summary": {
         "ko": "Formal verification using proof assistants provides strong correctness guarantees for software, but constructing proofs remains labor-intensive and requires significant expertise. Recent approaches based on large language models (LLMs) have shown promise in automating proof synthesis. However, these approaches typically constrain the model to a rigid tactic-generation loop, in which the surrounding system controls premise retrieval, proof-state management,",
         "en": "Formal verification using proof assistants provides strong correctness guarantees for software, but constructing proofs remains labor-intensive and requires significant expertise. Recent approaches based on large language models (LLMs) have shown promise in automating proof synthesis. However, these approaches typically constrain the model to a rigid tactic-generation loop, in which the surrounding system controls premise retrieval, proof-state management,"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d75fc4cf7e5fd9ec",
-      "publishedAt": "2026-11-10T13:47:29Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.14083v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models",
-        "en": "Sable: A Small-Field Sumcheck Argument for Bit-Exact Inference of Large Language Models"
-      },
-      "summary": {
-        "ko": "We present Sable, an argument system and single-GPU prover for the statement that a committed, integer-quantized transformer produced a given token sequence from a given prompt, bit for bit. Sable fixes an integer function F_O with no floating-point step, in which every rounding, normalization, softmax and sampling decision is determined by its inputs, and proves it with a constraint system whose relations provably never wrap modulo the 31-bit KoalaBear pr",
-        "en": "We present Sable, an argument system and single-GPU prover for the statement that a committed, integer-quantized transformer produced a given token sequence from a given prompt, bit for bit. Sable fixes an integer function F_O with no floating-point step, in which every rounding, normalization, softmax and sampling decision is determined by its inputs, and proves it with a constraint system whose relations provably never wrap modulo the 31-bit KoalaBear pr"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "92d36e29add22cbe",
-      "publishedAt": "2026-11-10T13:25:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.14060v1",
-      "category": "ai",
-      "kind": "paper",
-      "score": 44,
-      "title": {
-        "ko": "Where Do Vision-Language Models Get Left and Right? Position-Code Counterfactuals in Qwen2.5-VL, Qwen3-VL and InternVL3",
-        "en": "Where Do Vision-Language Models Get Left and Right? Position-Code Counterfactuals in Qwen2.5-VL, Qwen3-VL and InternVL3"
-      },
-      "summary": {
-        "ko": "A vision-language model may take left-right direction from the orientation of image content within patches, its vision transformer's (ViT) position code, or token positions and order in its language model (LLM). Ablations show the ViT code is necessary; we test sufficiency by mirroring only a position code. In Qwen2.5-VL-7B, Qwen3-VL-4B and InternVL3-2B, mirroring ViT width positions reproduces the flipped-image answer on 84.3-93.2% of CV-Bench left-right ",
-        "en": "A vision-language model may take left-right direction from the orientation of image content within patches, its vision transformer's (ViT) position code, or token positions and order in its language model (LLM). Ablations show the ViT code is necessary; we test sufficiency by mirroring only a position code. In Qwen2.5-VL-7B, Qwen3-VL-4B and InternVL3-2B, mirroring ViT width positions reproduces the flipped-image answer on 84.3-93.2% of CV-Bench left-right "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0e9fb0eb84f13acf",
-      "publishedAt": "2026-11-10T12:02:28Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code",
-      "category": "proof",
-      "kind": "article",
-      "score": 67,
-      "title": {
-        "ko": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-        "en": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth"
-      },
-      "summary": {
-        "ko": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-        "en": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0f0020abcf733229",
-      "publishedAt": "2026-11-10T12:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "Helping caregivers use AI in everyday life",
-        "en": "Helping caregivers use AI in everyday life"
-      },
-      "summary": {
-        "ko": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-        "en": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1972a6107d7cc016",
-      "publishedAt": "2026-11-10T11:13:04Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Opening the datasets behind our AI weather models",
-        "en": "Opening the datasets behind our AI weather models"
-      },
-      "summary": {
-        "ko": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-        "en": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d31d88dd2e0b7e77",
-      "publishedAt": "2026-11-10T10:09:27Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.13848v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "A Moment Proof of the Hollman-Xiang Conjectures on Kloosterman Polynomials",
-        "en": "A Moment Proof of the Hollman-Xiang Conjectures on Kloosterman Polynomials"
-      },
-      "summary": {
-        "ko": "Let $F=\\F_{2^n}$ and let \\[ \\mathcal T_1=\\{t\\in F:\\Tr_{F/\\F_2}(t)=1\\}. \\] For an integer $u=\\sum_{i=0}^{n-1}u_i2^i$ of even binary weight, put \\[ L_u(X)=\\sum_{i=0}^{n-1}u_iX^{2^i}, \\qquad L_{1,u}(t)=t+L_u(t^{-1}). \\] Hollmann and Xiang conjectured that $L_{1,u}$ permutes $\\mathcal T_1$ if and only if $u\\in\\{0,3,6,10\\}$. We prove the necessity by a moment method; the sufficiency is their Theorem~4.1. The quadratic moment yields a cyclic autocorrelation iden",
-        "en": "Let $F=\\F_{2^n}$ and let \\[ \\mathcal T_1=\\{t\\in F:\\Tr_{F/\\F_2}(t)=1\\}. \\] For an integer $u=\\sum_{i=0}^{n-1}u_i2^i$ of even binary weight, put \\[ L_u(X)=\\sum_{i=0}^{n-1}u_iX^{2^i}, \\qquad L_{1,u}(t)=t+L_u(t^{-1}). \\] Hollmann and Xiang conjectured that $L_{1,u}$ permutes $\\mathcal T_1$ if and only if $u\\in\\{0,3,6,10\\}$. We prove the necessity by a moment method; the sufficiency is their Theorem~4.1. The quadratic moment yields a cyclic autocorrelation iden"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

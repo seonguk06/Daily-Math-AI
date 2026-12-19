@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:29:16.586276Z",
+  "generatedAt": "2026-12-19T01:16:14.741284Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -59,6 +59,204 @@
   ],
   "articles": [
     {
+      "id": "907da1cd29727012",
+      "publishedAt": "2026-12-18T19:40:00Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "category": "mathai",
+      "kind": "article",
+      "score": 71,
+      "title": {
+        "ko": "Mathematical proof discovery with Gemini",
+        "en": "Mathematical proof discovery with Gemini"
+      },
+      "summary": {
+        "ko": "Algorithms & Theory",
+        "en": "Algorithms & Theory"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ea2f6250042c9b36",
+      "publishedAt": "2026-12-18T16:53:57Z",
+      "source": "Google Research",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "category": "ai",
+      "kind": "article",
+      "score": 45,
+      "title": {
+        "ko": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+        "en": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+      },
+      "summary": {
+        "ko": "Health & Bioscience",
+        "en": "Health & Bioscience"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "88f5bfc0a828ea1a",
+      "publishedAt": "2026-12-18T11:30:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "ai",
+      "kind": "article",
+      "score": 56,
+      "title": {
+        "ko": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "en": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+      },
+      "summary": {
+        "ko": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "en": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "59a3bc9939b05d6b",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "ai",
+      "kind": "article",
+      "score": 53,
+      "title": {
+        "ko": "Introducing GPT-Live-1.2 with full-duplex video",
+        "en": "Introducing GPT-Live-1.2 with full-duplex video"
+      },
+      "summary": {
+        "ko": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "en": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "88243b2551bd3a7b",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "How we built Intelligent UI in ChatGPT",
+        "en": "How we built Intelligent UI in ChatGPT"
+      },
+      "summary": {
+        "ko": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "en": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5bd559d3620895a8",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "en": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+      },
+      "summary": {
+        "ko": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+        "en": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "69748ed582278ac1",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "ai",
+      "kind": "article",
+      "score": 45,
+      "title": {
+        "ko": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+      },
+      "summary": {
+        "ko": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "en": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7d88869a6d4976e2",
+      "publishedAt": "2026-12-17T18:52:19Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29398v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+        "en": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt"
+      },
+      "summary": {
+        "ko": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each a",
+        "en": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each a"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "64dc373f8f9b494f",
+      "publishedAt": "2026-12-17T18:50:48Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29391v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "en": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning"
+      },
+      "summary": {
+        "ko": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational ",
+        "en": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "87588e29dd0215bb",
       "publishedAt": "2026-12-17T17:00:00Z",
       "source": "OpenAI",
@@ -73,6 +271,138 @@
       "summary": {
         "ko": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
         "en": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "454d337dd52f001f",
+      "publishedAt": "2026-12-17T16:51:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29125v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+        "en": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels"
+      },
+      "summary": {
+        "ko": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying t",
+        "en": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e819079056cec62f",
+      "publishedAt": "2026-12-17T16:25:29Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29070v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "A Jordan-Hölder Theorem for Affine Partial Difference Algebraic Groups",
+        "en": "A Jordan-Hölder Theorem for Affine Partial Difference Algebraic Groups"
+      },
+      "summary": {
+        "ko": "We establish a Jordan-Hölder decomposition theorem for affine difference algebraic groups in the case where we have finitely many pairwise commuting difference operators. To this end, we prove the relevant analogues of the classical isomorphism theorems, introduce the identity component and strong identity component of a difference algebraic group, and establish several results on the difference dimension of difference algebraic groups.",
+        "en": "We establish a Jordan-Hölder decomposition theorem for affine difference algebraic groups in the case where we have finitely many pairwise commuting difference operators. To this end, we prove the relevant analogues of the classical isomorphism theorems, introduce the identity component and strong identity component of a difference algebraic group, and establish several results on the difference dimension of difference algebraic groups."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "1481d263878530a4",
+      "publishedAt": "2026-12-17T13:22:37Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28645v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Almost all Kronecker coefficients have a combinatorial interpretation",
+        "en": "Almost all Kronecker coefficients have a combinatorial interpretation"
+      },
+      "summary": {
+        "ko": "We give a combinatorial interpretation of almost all Kronecker coefficients. A single $\\#\\mathrm{P}$ function agrees with the coefficient on a fraction $1-O(1/n)$ of all triples of partitions of $n$, and with probability tending to one under Plancherel measure. We also prove that every row sum of the character table of $S_n$ has a combinatorial interpretation. Our results prove a positivity conjecture of Pak--Panova and disprove a conjecture of Pak. The pr",
+        "en": "We give a combinatorial interpretation of almost all Kronecker coefficients. A single $\\#\\mathrm{P}$ function agrees with the coefficient on a fraction $1-O(1/n)$ of all triples of partitions of $n$, and with probability tending to one under Plancherel measure. We also prove that every row sum of the character table of $S_n$ has a combinatorial interpretation. Our results prove a positivity conjecture of Pak--Panova and disprove a conjecture of Pak. The pr"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e505c225be435d24",
+      "publishedAt": "2026-12-17T13:03:39Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28601v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Positivity of Hodge line bundles and an analytic proof of Iitaka subadditivity",
+        "en": "Positivity of Hodge line bundles and an analytic proof of Iitaka subadditivity"
+      },
+      "summary": {
+        "ko": "We give an analytic proof of the subadditivity of Kodaira dimension for algebraic fiber spaces over $\\mathbb{C}$. For a polarized integral pure variation of Hodge structure whose highest step is a line, we prove that the parabolic extension of this line descends along its nef reduction. We establish adjoint bigness on the reduction base by interpolation and a boundary estimate. The resulting comparison of sections reduces the problem to Iitaka subadditivit",
+        "en": "We give an analytic proof of the subadditivity of Kodaira dimension for algebraic fiber spaces over $\\mathbb{C}$. For a polarized integral pure variation of Hodge structure whose highest step is a line, we prove that the parabolic extension of this line descends along its nef reduction. We establish adjoint bigness on the reduction base by interpolation and a boundary estimate. The resulting comparison of sections reduces the problem to Iitaka subadditivit"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ff7813530d7e6055",
+      "publishedAt": "2026-12-17T11:28:52Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28432v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Gauss Inequality for Star-Unimodal Random Vectors: A Direct Proof and Sharpness",
+        "en": "Gauss Inequality for Star-Unimodal Random Vectors: A Direct Proof and Sharpness"
+      },
+      "summary": {
+        "ko": "A multivariate generalization of the Gauss inequality bounding the probability of radial deviations from the mode for star-unimodal distributions in $\\mathbb{R}^n$ is revisited. A new, more direct proof of the inequality is given, without recourse to Choquet theory or semidefinite programming. The sharpness of the inequality is established by constructing an explicit family of distributions whose tail functions have the bound as their upper envelope, with ",
+        "en": "A multivariate generalization of the Gauss inequality bounding the probability of radial deviations from the mode for star-unimodal distributions in $\\mathbb{R}^n$ is revisited. A new, more direct proof of the inequality is given, without recourse to Choquet theory or semidefinite programming. The sharpness of the inequality is established by constructing an explicit family of distributions whose tail functions have the bound as their upper envelope, with "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4502b4e75af75b92",
+      "publishedAt": "2026-12-17T11:10:18Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28414v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "An asymptotic formula for subset sums avoiding a prescribed value, with an extremal theorem on finite abelian groups",
+        "en": "An asymptotic formula for subset sums avoiding a prescribed value, with an extremal theorem on finite abelian groups"
+      },
+      "summary": {
+        "ko": "For real $c>0$ and a positive integer $n$, let $F_c(n)$ be the largest size of a set $A \\subseteq \\{1,\\dots,\\lfloor cn\\rfloor\\}$ no subset of which sums to $n$. Answering a question of Erdős and Graham (Erdős Problem #361), we prove that $F_c(n) = nΓ_n(c) + o(n)$, where for $0",
+        "en": "For real $c>0$ and a positive integer $n$, let $F_c(n)$ be the largest size of a set $A \\subseteq \\{1,\\dots,\\lfloor cn\\rfloor\\}$ no subset of which sums to $n$. Answering a question of Erdős and Graham (Erdős Problem #361), we prove that $F_c(n) = nΓ_n(c) + o(n)$, where for $0"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -139,6 +469,28 @@
       "summary": {
         "ko": "Earth AI",
         "en": "Earth AI"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "426d0015ac991523",
+      "publishedAt": "2026-12-16T20:03:38Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "category": "ai",
+      "kind": "article",
+      "score": 46,
+      "title": {
+        "ko": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+      },
+      "summary": {
+        "ko": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -227,6 +579,28 @@
       "summary": {
         "ko": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\ge 1$. For $0 < β\\le1$, the unit geodesic $β$-Hölder class consists of functions bounded in absolute value by one whose values differ by at most $r^β$ over geodesic distance $r$. For a family of perturbed dyadic--triangular activations, we prove that, at a sui",
         "en": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\ge 1$. For $0 < β\\le1$, the unit geodesic $β$-Hölder class consists of functions bounded in absolute value by one whose values differ by at most $r^β$ over geodesic distance $r$. For a family of perturbed dyadic--triangular activations, we prove that, at a sui"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4cebee8e00bfdb0d",
+      "publishedAt": "2026-12-16T16:00:35Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "category": "ai",
+      "kind": "article",
+      "score": 46,
+      "title": {
+        "ko": "Advancing frontier cyber defense with Gemini Titanium",
+        "en": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      "summary": {
+        "ko": "Advancing frontier cyber defense with Gemini Titanium",
+        "en": "Advancing frontier cyber defense with Gemini Titanium"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7597,380 +7971,6 @@
       "summary": {
         "ko": "Protein language models (pLMs) produce highly accurate contact maps from single-sequence inputs. People often take this accuracy as proof that these models implicitly learn invariant coevolutionary statistics, extracting the same signals as classical alignment-based methods like Potts. In this work, we introduce a diagnostic framework around a global bijective relabeling of the amino-acid alphabet. This transformation permutes residue letters while leaving",
         "en": "Protein language models (pLMs) produce highly accurate contact maps from single-sequence inputs. People often take this accuracy as proof that these models implicitly learn invariant coevolutionary statistics, extracting the same signals as classical alignment-based methods like Potts. In this work, we introduce a diagnostic framework around a global bijective relabeling of the amino-acid alphabet. This transformation permutes residue letters while leaving"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "cf693a2cc3853ddc",
-      "publishedAt": "2026-11-12T14:38:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16871v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "DPA: Decentralized Primal Averaging with Quasi-Global Momentum for Highly Heterogeneous Data",
-        "en": "DPA: Decentralized Primal Averaging with Quasi-Global Momentum for Highly Heterogeneous Data"
-      },
-      "summary": {
-        "ko": "Decentralized training of deep learning models keeps training data local and supports on-device learning over networks. In realistic scenarios, heterogeneity across agents' local data poses an optimization challenge and can severely degrade test accuracy, especially on sparse communication graphs. Building on recent advances in centralized primal averaging, we propose Decentralized Primal Averaging (DPA), a decentralized learning algorithm that combines pr",
-        "en": "Decentralized training of deep learning models keeps training data local and supports on-device learning over networks. In realistic scenarios, heterogeneity across agents' local data poses an optimization challenge and can severely degrade test accuracy, especially on sparse communication graphs. Building on recent advances in centralized primal averaging, we propose Decentralized Primal Averaging (DPA), a decentralized learning algorithm that combines pr"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "61d34101c762f37e",
-      "publishedAt": "2026-11-12T14:34:43Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16862v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Incidence Geometry with Polarity and Tiled Surfaces",
-        "en": "Incidence Geometry with Polarity and Tiled Surfaces"
-      },
-      "summary": {
-        "ko": "In 2023, Fomin and Pylyavskyy introduced the master theorem to find and prove linear incidence theorems using quadrilateral tilings of oriented surfaces. Each face of the surface corresponds to an incidence condition, which they call a coherence condition. We extend their master theorem by incorporating polarity into coherence and allowing nonorientable surfaces. Our new coherence condition can be interpreted as perpendicularity from the perspective of Cay",
-        "en": "In 2023, Fomin and Pylyavskyy introduced the master theorem to find and prove linear incidence theorems using quadrilateral tilings of oriented surfaces. Each face of the surface corresponds to an incidence condition, which they call a coherence condition. We extend their master theorem by incorporating polarity into coherence and allowing nonorientable surfaces. Our new coherence condition can be interpreted as perpendicularity from the perspective of Cay"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "881276042adb6448",
-      "publishedAt": "2026-11-12T14:12:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16837v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 36,
-      "title": {
-        "ko": "Chern characteristic classes of normal bundles of complex generalized flag submanifolds in generalized flag manifolds",
-        "en": "Chern characteristic classes of normal bundles of complex generalized flag submanifolds in generalized flag manifolds"
-      },
-      "summary": {
-        "ko": "We study Chern characteristic classes of normal vector bundles of complex generalized flag submanifolds $G_{n-1}/P_{n-1}$ in complex generalized flag manifolds $G_n/P_n$. This procedure can be regarded as the relative version of Schubert calculus for the pair $G_{n-1}/P_{n-1}$ and $G_n/P_n$. The CW structure and additive structure of the cohomology of $\\mathrm{Gr}(n, k)$ allows inductive calculation of Chern classes of the canonical and complementary canon",
-        "en": "We study Chern characteristic classes of normal vector bundles of complex generalized flag submanifolds $G_{n-1}/P_{n-1}$ in complex generalized flag manifolds $G_n/P_n$. This procedure can be regarded as the relative version of Schubert calculus for the pair $G_{n-1}/P_{n-1}$ and $G_n/P_n$. The CW structure and additive structure of the cohomology of $\\mathrm{Gr}(n, k)$ allows inductive calculation of Chern classes of the canonical and complementary canon"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0fdaab0371d65712",
-      "publishedAt": "2026-11-12T12:31:51Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16713v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Higher moments of twisted Kloosterman sums and the arithmetic of algebraic varieties",
-        "en": "Higher moments of twisted Kloosterman sums and the arithmetic of algebraic varieties"
-      },
-      "summary": {
-        "ko": "For an odd prime $p,$ consider the affine varieties $X_k: \\sum\\limits_{i=1}^{k}(x_i+x_i^{-1})=0$ over the finite field $\\F_p.$ In this paper, a key feature of our work is arithmetic interpretation between the higher power moments of Kloosterman sums, modular forms and arithmetic geometry of the varieties $X_5$ and $X_6$ through their rational point counts. Our main results provide two distinct explicit formulas for the point count $\\#X_5(\\F_p).$ In the fir",
-        "en": "For an odd prime $p,$ consider the affine varieties $X_k: \\sum\\limits_{i=1}^{k}(x_i+x_i^{-1})=0$ over the finite field $\\F_p.$ In this paper, a key feature of our work is arithmetic interpretation between the higher power moments of Kloosterman sums, modular forms and arithmetic geometry of the varieties $X_5$ and $X_6$ through their rational point counts. Our main results provide two distinct explicit formulas for the point count $\\#X_5(\\F_p).$ In the fir"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e2fc660975b15e25",
-      "publishedAt": "2026-11-12T12:12:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16695v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Free Gödel algebras over Gödel hoops",
-        "en": "Free Gödel algebras over Gödel hoops"
-      },
-      "summary": {
-        "ko": "We give an explicit description of the left adjoint $F$ of the forgetful functor $U\\colon\\mathsf{GAlg}\\to\\mathsf{GHoops}$ from Gödel algebras to Gödel hoops. If $H$ is a Gödel hoop with a least element $m$, then $F(H)$ is the direct product of the Gödel algebra obtained by adjoining a new bottom element to $H$ and of $H$ itself, regarded as a Gödel algebra with bottom element $m$. For an arbitrary Gödel hoop $H$, we glue these products along the principal ",
-        "en": "We give an explicit description of the left adjoint $F$ of the forgetful functor $U\\colon\\mathsf{GAlg}\\to\\mathsf{GHoops}$ from Gödel algebras to Gödel hoops. If $H$ is a Gödel hoop with a least element $m$, then $F(H)$ is the direct product of the Gödel algebra obtained by adjoining a new bottom element to $H$ and of $H$ itself, regarded as a Gödel algebra with bottom element $m$. For an arbitrary Gödel hoop $H$, we glue these products along the principal "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b9840fd67063a36a",
-      "publishedAt": "2026-11-12T12:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Gondola doubles revenue as its team builds more with Codex",
-        "en": "Gondola doubles revenue as its team builds more with Codex"
-      },
-      "summary": {
-        "ko": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work.",
-        "en": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "75306d0a27e2bd61",
-      "publishedAt": "2026-11-12T11:41:03Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16665v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Proof of the Quasi Riemann Hypothesis using $\\mathbb Q[i]$",
-        "en": "Proof of the Quasi Riemann Hypothesis using $\\mathbb Q[i]$"
-      },
-      "summary": {
-        "ko": "Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $ζ$-function $ζ_{\\mathbb Q(i)}(s)$ of $\\mathbb Q(i)$ has no zeros in the half-plane $\\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $ζ$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the functional equation of the quartic Kubota series of angular weight $1$.I",
-        "en": "Using quartic Gauss sums in place of the cubic Gauss sums in OpenAI's original proof, we prove that the Dedekind $ζ$-function $ζ_{\\mathbb Q(i)}(s)$ of $\\mathbb Q(i)$ has no zeros in the half-plane $\\Re s>599/600$, thereby obtaining the same zero-free half-plane for the Riemann $ζ$-function.We obtain the upper bound for the smoothed sum by applying Poisson summation twice and using the functional equation of the quartic Kubota series of angular weight $1$.I"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "32106767bed34ae1",
-      "publishedAt": "2026-11-12T11:36:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16659v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 36,
-      "title": {
-        "ko": "Complete enumeration of maximal T-curves in degrees eight and nine",
-        "en": "Complete enumeration of maximal T-curves in degrees eight and nine"
-      },
-      "summary": {
-        "ko": "We use a highly parallelized backtracking algorithm implemented in CUDA to enumerate every compatible collection of Harnack splits in degrees eight and nine. By a theorem of Haas (1997) this yields every maximal T-curve. In this way, we find that exactly 38 real schemes of real plane algebraic curves of degree eight with 22 real components and 225 of degree nine with 29 real components are realized by combinatorial patchworking.",
-        "en": "We use a highly parallelized backtracking algorithm implemented in CUDA to enumerate every compatible collection of Harnack splits in degrees eight and nine. By a theorem of Haas (1997) this yields every maximal T-curve. In this way, we find that exactly 38 real schemes of real plane algebraic curves of degree eight with 22 real components and 225 of degree nine with 29 real components are realized by combinatorial patchworking."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ef3afb8fb438a103",
-      "publishedAt": "2026-11-12T11:28:20Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16651v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Matrix Waring Problem in finite fields with coefficients from $\\mathrm{GL}(2, \\mathbb{F}_p)$",
-        "en": "Matrix Waring Problem in finite fields with coefficients from $\\mathrm{GL}(2, \\mathbb{F}_p)$"
-      },
-      "summary": {
-        "ko": "Let $k$ be a fixed positive integer and $p$ be an odd prime such that $\\gcd(p-1,k)=1$. For sufficiently large primes $p$, we show that the equation $AX^k+BY^k=C$ has solutions $X,Y \\in \\mathrm{GL}(2, \\mathbb{F}_p)$, where $A$ and $B$ are fixed matrices in $\\mathrm{GL}(2, \\mathbb{F}_p)$, and $C$ is a fixed matrix in $\\mathrm{M}(2,\\mathbb{F}_p).$ Our proof relies on Fourier analysis over $\\mathrm{GL}(2, \\mathbb{F}_p).$",
-        "en": "Let $k$ be a fixed positive integer and $p$ be an odd prime such that $\\gcd(p-1,k)=1$. For sufficiently large primes $p$, we show that the equation $AX^k+BY^k=C$ has solutions $X,Y \\in \\mathrm{GL}(2, \\mathbb{F}_p)$, where $A$ and $B$ are fixed matrices in $\\mathrm{GL}(2, \\mathbb{F}_p)$, and $C$ is a fixed matrix in $\\mathrm{M}(2,\\mathbb{F}_p).$ Our proof relies on Fourier analysis over $\\mathrm{GL}(2, \\mathbb{F}_p).$"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d7c1da8cb7dc41da",
-      "publishedAt": "2026-11-12T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/children-first-declaration",
-      "category": "ai",
-      "kind": "article",
-      "score": 56,
-      "title": {
-        "ko": "Supporting research on AI and children’s safety",
-        "en": "Supporting research on AI and children’s safety"
-      },
-      "summary": {
-        "ko": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-        "en": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "35bcc4b3dafe10f2",
-      "publishedAt": "2026-11-12T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "ChatGPT Ads increases its market presence in 44 countries",
-        "en": "ChatGPT Ads increases its market presence in 44 countries"
-      },
-      "summary": {
-        "ko": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-        "en": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "65b96c238445cded",
-      "publishedAt": "2026-11-12T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "category": "ai",
-      "kind": "article",
-      "score": 44,
-      "title": {
-        "ko": "Gilbert + Tobin rethinks the business of law with AI",
-        "en": "Gilbert + Tobin rethinks the business of law with AI"
-      },
-      "summary": {
-        "ko": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-        "en": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ac94b61a25ade5ed",
-      "publishedAt": "2026-11-11T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "ChatGPT Plus for veterans and servicemembers",
-        "en": "ChatGPT Plus for veterans and servicemembers"
-      },
-      "summary": {
-        "ko": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-        "en": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "19b4fcb1faac9c9b",
-      "publishedAt": "2026-11-11T05:01:16Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "category": "ai",
-      "kind": "article",
-      "score": 45,
-      "title": {
-        "ko": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-        "en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
-      },
-      "summary": {
-        "ko": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-        "en": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "55ff14dc4213127d",
-      "publishedAt": "2026-11-11T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "JioStar’s chief architect on AI discovery at 500M-user scale",
-        "en": "JioStar’s chief architect on AI discovery at 500M-user scale"
-      },
-      "summary": {
-        "ko": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-        "en": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c8669e10263a564f",
-      "publishedAt": "2026-11-10T18:58:59Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.14517v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "The closure of the nonreal roots of bounded-height polynomials is connected exactly at pronic heights",
-        "en": "The closure of the nonreal roots of bounded-height polynomials is connected exactly at pronic heights"
-      },
-      "summary": {
-        "ko": "Let C_h be the closure of the nonreal roots of integer polynomials with coefficients of modulus at most h. With the nonzero real roots included, the closure is connected at every height; without them, connectedness becomes arithmetic. We prove that C_h is connected exactly when h=q(q-1) is a pronic number 2, 6, 12, 20, ..., and has at least five components otherwise. At height two this confirms a twenty-year-old numerical observation of Shmerkin and Solomy",
-        "en": "Let C_h be the closure of the nonreal roots of integer polynomials with coefficients of modulus at most h. With the nonzero real roots included, the closure is connected at every height; without them, connectedness becomes arithmetic. We prove that C_h is connected exactly when h=q(q-1) is a pronic number 2, 6, 12, 20, ..., and has at least five components otherwise. At height two this confirms a twenty-year-old numerical observation of Shmerkin and Solomy"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "fcb358d24fde432a",
-      "publishedAt": "2026-11-10T18:31:36Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.14467v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 56,
-      "title": {
-        "ko": "A Theory of Policy Optimization in Post-Training: Coverage Collapse and Reference Resets",
-        "en": "A Theory of Policy Optimization in Post-Training: Coverage Collapse and Reference Resets"
-      },
-      "summary": {
-        "ko": "Policy optimization is central to language model post-training, yet principled guidance remains limited. We revisit its theoretical foundations to identify algorithms that learn near-optimal policies using total samples and gradient steps governed by the base model's response coverage, a measure of how readily it generates optimal responses. We call such algorithms coverage-preserving. This guarantee captures the goal of amplifying capabilities accessible ",
-        "en": "Policy optimization is central to language model post-training, yet principled guidance remains limited. We revisit its theoretical foundations to identify algorithms that learn near-optimal policies using total samples and gradient steps governed by the base model's response coverage, a measure of how readily it generates optimal responses. We call such algorithms coverage-preserving. This guarantee captures the goal of amplifying capabilities accessible "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

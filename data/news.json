@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:16:14.741284Z",
+  "generatedAt": "2026-12-20T00:55:16.045249Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -213,6 +213,72 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "cafa28babd98a68f",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "en": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+      },
+      "summary": {
+        "ko": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+        "en": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d83a856607b58afd",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Market beyond your means",
+        "en": "Market beyond your means"
+      },
+      "summary": {
+        "ko": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "en": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "30bc467cf00aa228",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "From better models to faster inference with Etched",
+        "en": "From better models to faster inference with Etched"
+      },
+      "summary": {
+        "ko": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "7d88869a6d4976e2",
       "publishedAt": "2026-12-17T18:52:19Z",
       "source": "arXiv",
@@ -249,6 +315,72 @@
       "summary": {
         "ko": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational ",
         "en": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax attention has the form of the Boltzmann distribution and sequence negative log-probability has the form of a free energy: a convergence defining computational "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "307161cf5d946638",
+      "publishedAt": "2026-12-17T18:11:38Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29296v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 50,
+      "title": {
+        "ko": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+        "en": "Executable contracts and version selection govern capability retention in artificial intelligence agents"
+      },
+      "summary": {
+        "ko": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic hashes, and enforces deployment selection and rollback gati",
+        "en": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic hashes, and enforces deployment selection and rollback gati"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "77719da96617aa94",
+      "publishedAt": "2026-12-17T17:57:48Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29267v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "en": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models"
+      },
+      "summary": {
+        "ko": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. W",
+        "en": "Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent's policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent's gradient estimate drowns in its teammates' exploration noise. W"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "db9e939e896faf85",
+      "publishedAt": "2026-12-17T17:25:55Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29202v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 50,
+      "title": {
+        "ko": "The Erdős--Szekeres Theorem for Not Too Restricted Point Sets",
+        "en": "The Erdős--Szekeres Theorem for Not Too Restricted Point Sets"
+      },
+      "summary": {
+        "ko": "For an integer $d \\geq 2$ and a finite set $P$ of points from $\\mathbb{R}^d$, let $Δ(P)$ be the ratio of the maximum pairwise distance to the minimum pairwise distance of points from $P$. We address questions posed by Dumitrescu and Tóth (2022) and prove that, for every $γ\\in [\\frac{1}{d},1)$, there is an $\\varepsilon = \\varepsilon(d,γ)>0$ such that any set $P$ of $n$ points in $\\mathbb{R}^{d}$ with $Δ(P) \\in O(n^γ)$ contains $Ω(n^{\\varepsilon})$ points in",
+        "en": "For an integer $d \\geq 2$ and a finite set $P$ of points from $\\mathbb{R}^d$, let $Δ(P)$ be the ratio of the maximum pairwise distance to the minimum pairwise distance of points from $P$. We address questions posed by Dumitrescu and Tóth (2022) and prove that, for every $γ\\in [\\frac{1}{d},1)$, there is an $\\varepsilon = \\varepsilon(d,γ)>0$ such that any set $P$ of $n$ points in $\\mathbb{R}^{d}$ with $Δ(P) \\in O(n^γ)$ contains $Ω(n^{\\varepsilon})$ points in"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -323,6 +455,72 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "2d3f01b1752def8d",
+      "publishedAt": "2026-12-17T16:13:45Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29041v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+        "en": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving"
+      },
+      "summary": {
+        "ko": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezing completed rows instead of continuing to update them changed the text of 16 out of 256 answers. Fixing the number of rows in each expert matrix multiplication eliminated the observed differences. Sensitivity to neighbor",
+        "en": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezing completed rows instead of continuing to update them changed the text of 16 out of 256 answers. Fixing the number of rows in each expert matrix multiplication eliminated the observed differences. Sensitivity to neighbor"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "073eee3bbbb66528",
+      "publishedAt": "2026-12-17T14:15:10Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28753v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 42,
+      "title": {
+        "ko": "Knuth's Arborescence Problem: Listing Trees One Arc Change at a Time",
+        "en": "Knuth's Arborescence Problem: Listing Trees One Arc Change at a Time"
+      },
+      "summary": {
+        "ko": "Let $G$ be a finite directed multigraph with distinctly labelled arcs and a root $r$, and suppose that $G$ has a spanning out-arborescence rooted at $r$. We prove that the rooted spanning out-arborescences of $G$ admit a pivot Gray code whose first tree contains any prescribed simple directed path starting at $r$. Consecutive trees differ in the chosen incoming arc of exactly one nonroot vertex, and parallel arcs are distinguished by their labels. The proo",
+        "en": "Let $G$ be a finite directed multigraph with distinctly labelled arcs and a root $r$, and suppose that $G$ has a spanning out-arborescence rooted at $r$. We prove that the rooted spanning out-arborescences of $G$ admit a pivot Gray code whose first tree contains any prescribed simple directed path starting at $r$. Consecutive trees differ in the chosen incoming arc of exactly one nonroot vertex, and parallel arcs are distinguished by their labels. The proo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c653ad4f5547fa46",
+      "publishedAt": "2026-12-17T14:12:42Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28740v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "A Numerical Vanishing Theorem for Nef Vector Bundles",
+        "en": "A Numerical Vanishing Theorem for Nef Vector Bundles"
+      },
+      "summary": {
+        "ko": "Let $E$ be a nef vector bundle on a smooth complex projective variety $X$, and put $L=\\OO_{\\PP_X(E)}(1)$. We prove that $H^q(X,Ω_X^p\\otimes E)=0$ if $ν(L|_V)>2\\dim V-p-q$ for every irreducible subvariety $V$ of $\\PP_X(E)$ of dimension at least $\\max\\{p,q\\}$. We deduce this from a vanishing theorem for the graded pieces of the Du Bois complex. We give examples showing that none of the dimensions in the hypothesis can be omitted in general. For nef line bund",
+        "en": "Let $E$ be a nef vector bundle on a smooth complex projective variety $X$, and put $L=\\OO_{\\PP_X(E)}(1)$. We prove that $H^q(X,Ω_X^p\\otimes E)=0$ if $ν(L|_V)>2\\dim V-p-q$ for every irreducible subvariety $V$ of $\\PP_X(E)$ of dimension at least $\\max\\{p,q\\}$. We deduce this from a vanishing theorem for the graded pieces of the Du Bois complex. We give examples showing that none of the dimensions in the hypothesis can be omitted in general. For nef line bund"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "1481d263878530a4",
       "publishedAt": "2026-12-17T13:22:37Z",
       "source": "arXiv",
@@ -345,6 +543,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "06d06321d8091d6b",
+      "publishedAt": "2026-12-17T13:15:22Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28627v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "The Erdős--Pósa property of long cycles",
+        "en": "The Erdős--Pósa property of long cycles"
+      },
+      "summary": {
+        "ko": "For an integer $\\ell\\ge3$, a cycle is long if it has at least $\\ell$ edges. Birmelé conjectured that in every graph without two vertex-disjoint long cycles, some set of at most $\\ell$ vertices intersects every long cycle. We prove this conjecture for all sufficiently large $\\ell$. The complete graph on $2\\ell-1$ vertices shows that the bound is sharp.",
+        "en": "For an integer $\\ell\\ge3$, a cycle is long if it has at least $\\ell$ edges. Birmelé conjectured that in every graph without two vertex-disjoint long cycles, some set of at most $\\ell$ vertices intersects every long cycle. We prove this conjecture for all sufficiently large $\\ell$. The complete graph on $2\\ell-1$ vertices shows that the bound is sharp."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "e505c225be435d24",
       "publishedAt": "2026-12-17T13:03:39Z",
       "source": "arXiv",
@@ -359,6 +579,28 @@
       "summary": {
         "ko": "We give an analytic proof of the subadditivity of Kodaira dimension for algebraic fiber spaces over $\\mathbb{C}$. For a polarized integral pure variation of Hodge structure whose highest step is a line, we prove that the parabolic extension of this line descends along its nef reduction. We establish adjoint bigness on the reduction base by interpolation and a boundary estimate. The resulting comparison of sections reduces the problem to Iitaka subadditivit",
         "en": "We give an analytic proof of the subadditivity of Kodaira dimension for algebraic fiber spaces over $\\mathbb{C}$. For a polarized integral pure variation of Hodge structure whose highest step is a line, we prove that the parabolic extension of this line descends along its nef reduction. We establish adjoint bigness on the reduction base by interpolation and a boundary estimate. The resulting comparison of sections reduces the problem to Iitaka subadditivit"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "779e7c82e2fc9f6d",
+      "publishedAt": "2026-12-17T12:57:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28583v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "The odd-order convex geometric $S_3$ extremal problem",
+        "en": "The odd-order convex geometric $S_3$ extremal problem"
+      },
+      "summary": {
+        "ko": "Two triangles in a strictly convex polygon form $S_3$ if they share exactly one vertex and the sides opposite that vertex cross properly. For every odd $n\\ge5$, we prove that the maximum size of an $S_3$-free family of triangles on the vertices of a strictly convex $n$-gon is $(n-1)(n-2)/2+1$ and determine all extremal families up to dihedral relabeling of the vertices. This answers a question of Füredi, Mubayi, O'Neill, and Verstraëte. The proof combines ",
+        "en": "Two triangles in a strictly convex polygon form $S_3$ if they share exactly one vertex and the sides opposite that vertex cross properly. For every odd $n\\ge5$, we prove that the maximum size of an $S_3$-free family of triangles on the vertices of a strictly convex $n$-gon is $(n-1)(n-2)/2+1$ and determine all extremal families up to dihedral relabeling of the vertices. This answers a question of Füredi, Mubayi, O'Neill, and Verstraëte. The proof combines "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7729,248 +7971,6 @@
       "summary": {
         "ko": "Introducing Gemini 4 Hydrogen",
         "en": "Introducing Gemini 4 Hydrogen"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d99062b65824dbf4",
-      "publishedAt": "2026-11-12T17:39:35Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17162v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "Symmetry in Time: A Representation Theory of Linear Recurrent Memory",
-        "en": "Symmetry in Time: A Representation Theory of Linear Recurrent Memory"
-      },
-      "summary": {
-        "ko": "State space models (SSMs) are an emerging alternative to Transformers. SSMs offer linear-time inference and parallel training, but most implementations make the parallel scan efficient by making the recurrence diagonal: each channel of the hidden state is multiplied by an input-dependent real or complex number. These numbers commute, so the state records which inputs occurred but not their order. We formalize this with representation theory, which explains",
-        "en": "State space models (SSMs) are an emerging alternative to Transformers. SSMs offer linear-time inference and parallel training, but most implementations make the parallel scan efficient by making the recurrence diagonal: each channel of the hidden state is multiplied by an input-dependent real or complex number. These numbers commute, so the state records which inputs occurred but not their order. We formalize this with representation theory, which explains"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8d1a96d99503cf0d",
-      "publishedAt": "2026-11-12T17:37:01Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17155v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Algebraic and geometric aspects of Demazure weaves",
-        "en": "Algebraic and geometric aspects of Demazure weaves"
-      },
-      "summary": {
-        "ko": "These are notes to supplement my talks at the Current Developments in Mathematics Conference in 2026. They are an expository account of recent work in the study of braid varieties and their relation to low-dimensional contact and symplectic topology. A driving theme is the development and use of Demazure weaves to construct cluster algebra structures on the coordinate rings of such braid varieties.",
-        "en": "These are notes to supplement my talks at the Current Developments in Mathematics Conference in 2026. They are an expository account of recent work in the study of braid varieties and their relation to low-dimensional contact and symplectic topology. A driving theme is the development and use of Demazure weaves to construct cluster algebra structures on the coordinate rings of such braid varieties."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "16a714594e46a1a9",
-      "publishedAt": "2026-11-12T17:31:50Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17145v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Enhancing Preference Detection using Eye Movement Cascade and Multilayer Combinatorial Fusion",
-        "en": "Enhancing Preference Detection using Eye Movement Cascade and Multilayer Combinatorial Fusion"
-      },
-      "summary": {
-        "ko": "Understanding how visual attention influences human preference formation is a fundamental problem in consumer behavior and cognitive science. In this work, we investigate how eye movement patterns can be used to predict preference decisions when subjects compare two alternatives. To address this problem, we analyze an eye-tracking dataset, where subjects view pairs of face images and their gaze behavior is recorded throughout the decision process. We model",
-        "en": "Understanding how visual attention influences human preference formation is a fundamental problem in consumer behavior and cognitive science. In this work, we investigate how eye movement patterns can be used to predict preference decisions when subjects compare two alternatives. To address this problem, we analyze an eye-tracking dataset, where subjects view pairs of face images and their gaze behavior is recorded throughout the decision process. We model"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "534334f9f85e89d8",
-      "publishedAt": "2026-11-12T17:26:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17136v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "On the multidimensional polynomial Szemerédi theorem",
-        "en": "On the multidimensional polynomial Szemerédi theorem"
-      },
-      "summary": {
-        "ko": "We study the multidimensional polynomial Szemerédi theorem over prime fields. Let $P_1,\\dots,P_m\\in\\F_p[t]^k$ be block independent vector polynomials of degree at most $d$, with $P_i(0)=0$ for every $i$. We prove that there is a constant $c=c(k,m,d)>0$ such that, for every sufficiently large prime $p$, every set $A\\subset\\F_p^k$ with $|A|\\ge p^{k-c}$ contains a configuration $x,x+P_1(t),\\dots,x+P_m(t)$ with $t\\in\\F_p\\setminus\\{0\\}$.",
-        "en": "We study the multidimensional polynomial Szemerédi theorem over prime fields. Let $P_1,\\dots,P_m\\in\\F_p[t]^k$ be block independent vector polynomials of degree at most $d$, with $P_i(0)=0$ for every $i$. We prove that there is a constant $c=c(k,m,d)>0$ such that, for every sufficiently large prime $p$, every set $A\\subset\\F_p^k$ with $|A|\\ge p^{k-c}$ contains a configuration $x,x+P_1(t),\\dots,x+P_m(t)$ with $t\\in\\F_p\\setminus\\{0\\}$."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e49a1526cac52f1e",
-      "publishedAt": "2026-11-12T16:33:51Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17052v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "Auditing AI peer reviewers: a benchmark on real scientific papers",
-        "en": "Auditing AI peer reviewers: a benchmark on real scientific papers"
-      },
-      "summary": {
-        "ko": "LLM-based peer review is now used at production scale, but its evaluation remains limited. We introduce a benchmark that injects objective, localisable errors of four types (general issues, mathematics, numerics, citations) at three severity levels into real papers and measures each reviewer's detection rate by error type and severity, together with its false-positive rate on clean copies. We also present Skepthical, a multi-agent reviewer that verifies ci",
-        "en": "LLM-based peer review is now used at production scale, but its evaluation remains limited. We introduce a benchmark that injects objective, localisable errors of four types (general issues, mathematics, numerics, citations) at three severity levels into real papers and measures each reviewer's detection rate by error type and severity, together with its false-positive rate on clean copies. We also present Skepthical, a multi-agent reviewer that verifies ci"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "67b74680bfa88581",
-      "publishedAt": "2026-11-12T15:56:13Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16991v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design",
-        "en": "AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design"
-      },
-      "summary": {
-        "ko": "Coding agents have demonstrated strong capabilities in software development, yet their ability to tackle long-horizon engineering tasks governed by physical constraints remains less understood. We study this question through analog circuit layout, which demands domain knowledge, geometric reasoning, and iterative interaction with design and verification tools. We introduce \\textbf{AnalogLayoutWorld}, an open-source agent benchmark with 40 expert-reviewed t",
-        "en": "Coding agents have demonstrated strong capabilities in software development, yet their ability to tackle long-horizon engineering tasks governed by physical constraints remains less understood. We study this question through analog circuit layout, which demands domain knowledge, geometric reasoning, and iterative interaction with design and verification tools. We introduce \\textbf{AnalogLayoutWorld}, an open-source agent benchmark with 40 expert-reviewed t"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e36f4fc16d236753",
-      "publishedAt": "2026-11-12T15:16:19Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16929v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "SPADE: Soft Prompts for Ai-text DEtection",
-        "en": "SPADE: Soft Prompts for Ai-text DEtection"
-      },
-      "summary": {
-        "ko": "The easy access to Large Language Models (LLMs) has made AI-generated texts on the web increasingly ubiquitous, making AI-text detection a crucial task. Prompts greatly influence the generation process, but existing detectors focus solely on the generated texts --- supervised methods learn from labeled texts only, and zero-shot methods rely on the text's probability distributions --- ignoring the underlying generation process, which limits their robustness",
-        "en": "The easy access to Large Language Models (LLMs) has made AI-generated texts on the web increasingly ubiquitous, making AI-text detection a crucial task. Prompts greatly influence the generation process, but existing detectors focus solely on the generated texts --- supervised methods learn from labeled texts only, and zero-shot methods rely on the text's probability distributions --- ignoring the underlying generation process, which limits their robustness"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9e98f51fd71faf1a",
-      "publishedAt": "2026-11-12T14:51:51Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16895v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "Human or Synthetic? What a Fixed Budget Buys for Post-Training",
-        "en": "Human or Synthetic? What a Fixed Budget Buys for Post-Training"
-      },
-      "summary": {
-        "ko": "Post-training of large language models typically combines supervised fine-tuning (SFT) with preference-based fine-tuning such as Direct Preference Optimization (DPO). Human-annotated and synthetically generated preference data differ substantially in per-sample cost, but prior work typically holds sample count fixed when comparing the two. In this work, we explicitly study the interplay between cost and performance by comparing the effect of post-training ",
-        "en": "Post-training of large language models typically combines supervised fine-tuning (SFT) with preference-based fine-tuning such as Direct Preference Optimization (DPO). Human-annotated and synthetically generated preference data differ substantially in per-sample cost, but prior work typically holds sample count fixed when comparing the two. In this work, we explicitly study the interplay between cost and performance by comparing the effect of post-training "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9daddc559ef57d5b",
-      "publishedAt": "2026-11-12T14:48:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16886v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 69,
-      "title": {
-        "ko": "LLM-Assisted Verification in Dafny",
-        "en": "LLM-Assisted Verification in Dafny"
-      },
-      "summary": {
-        "ko": "Formal verification of complex algorithms requires expertise in program specification, invariant construction, mathematical proof, and the management of automated theorem provers. Although large language models (LLMs) can generate program code and proof fragments, reliably developing complete machine-checked verifications remains challenging: it requires an iterative process of constructing and validating specifications and invariants, building proofs, dia",
-        "en": "Formal verification of complex algorithms requires expertise in program specification, invariant construction, mathematical proof, and the management of automated theorem provers. Although large language models (LLMs) can generate program code and proof fragments, reliably developing complete machine-checked verifications remains challenging: it requires an iterative process of constructing and validating specifications and invariants, building proofs, dia"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "93dbdc2017f81693",
-      "publishedAt": "2026-11-12T14:45:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16882v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 58,
-      "title": {
-        "ko": "Pretraining Data Statistics Shape the Phases of Learning Entity Comparison in Language Models",
-        "en": "Pretraining Data Statistics Shape the Phases of Learning Entity Comparison in Language Models"
-      },
-      "summary": {
-        "ko": "How does data shape language model (LM) behavior throughout pretraining? We investigate this question through a case study on entity comparison, e.g., Between France and Brazil, which country is larger?, across nine comparison tasks spanning five entity types. We begin with controlled experiments in which we train small LMs (163M parameters) on mixtures of natural text from pretraining corpora and synthetic task data. Our analysis identifies three distinct",
-        "en": "How does data shape language model (LM) behavior throughout pretraining? We investigate this question through a case study on entity comparison, e.g., Between France and Brazil, which country is larger?, across nine comparison tasks spanning five entity types. We begin with controlled experiments in which we train small LMs (163M parameters) on mixtures of natural text from pretraining corpora and synthetic task data. Our analysis identifies three distinct"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f730af289690c913",
-      "publishedAt": "2026-11-12T14:45:07Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.16881v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Protein Language Models Fail To Capture Contact Predictions Under Invariant Relabeling",
-        "en": "Protein Language Models Fail To Capture Contact Predictions Under Invariant Relabeling"
-      },
-      "summary": {
-        "ko": "Protein language models (pLMs) produce highly accurate contact maps from single-sequence inputs. People often take this accuracy as proof that these models implicitly learn invariant coevolutionary statistics, extracting the same signals as classical alignment-based methods like Potts. In this work, we introduce a diagnostic framework around a global bijective relabeling of the amino-acid alphabet. This transformation permutes residue letters while leaving",
-        "en": "Protein language models (pLMs) produce highly accurate contact maps from single-sequence inputs. People often take this accuracy as proof that these models implicitly learn invariant coevolutionary statistics, extracting the same signals as classical alignment-based methods like Potts. In this work, we introduce a diagnostic framework around a global bijective relabeling of the amino-acid alphabet. This transformation permutes residue letters while leaving"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

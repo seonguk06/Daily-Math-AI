@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:55:16.045249Z",
+  "generatedAt": "2026-12-21T01:15:27.809453Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -367,6 +367,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "db6958158d35b64b",
+      "publishedAt": "2026-12-17T17:40:22Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29229v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Mean gap exponents and irrationality measures in two-generator semigroups",
+        "en": "Mean gap exponents and irrationality measures in two-generator semigroups"
+      },
+      "summary": {
+        "ko": "Let $0 < α < 1$ be irrational and $Q>1$. Arrange the numbers $Q^{aα+b}$, with $a,b$ nonnegative integers, in increasing order as $(x_i)$. We average the nonnegative values of $\\log(x_i/(x_{i+1}-x_i))/\\log\\log x_i$ over $x_i>e$ up to index $k$. The lower and upper limits of these averages are $1$ and $μ(α)-1$, respectively, where $μ$ is the irrationality exponent and may be infinite. Thus convergence characterizes $μ(α)=2$. The proof uses lattice translatio",
+        "en": "Let $0 < α < 1$ be irrational and $Q>1$. Arrange the numbers $Q^{aα+b}$, with $a,b$ nonnegative integers, in increasing order as $(x_i)$. We average the nonnegative values of $\\log(x_i/(x_{i+1}-x_i))/\\log\\log x_i$ over $x_i>e$ up to index $k$. The lower and upper limits of these averages are $1$ and $μ(α)-1$, respectively, where $μ$ is the irrationality exponent and may be infinite. Thus convergence characterizes $μ(α)=2$. The proof uses lattice translatio"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5ae1c908afffe54e",
+      "publishedAt": "2026-12-17T17:28:45Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29210v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 47,
+      "title": {
+        "ko": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+        "en": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery"
+      },
+      "summary": {
+        "ko": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They can",
+        "en": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model's comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They can"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "db9e939e896faf85",
       "publishedAt": "2026-12-17T17:25:55Z",
       "source": "arXiv",
@@ -411,6 +455,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "6a7b35ac88f2dbdc",
+      "publishedAt": "2026-12-17T16:57:35Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29133v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Iditarod: What Makes a Good Distributed Trace Representation?",
+        "en": "Iditarod: What Makes a Good Distributed Trace Representation?"
+      },
+      "summary": {
+        "ko": "Distributed traces (graph-based records of individual request executions) are critical for understanding and operating production software systems across industries, supporting security, performance optimization, and debugging. However, they have received comparatively little attention in machine learning, despite rapid progress in both AI-driven software engineering and graph representation learning. We address this gap with Iditarod, the first multitask ",
+        "en": "Distributed traces (graph-based records of individual request executions) are critical for understanding and operating production software systems across industries, supporting security, performance optimization, and debugging. However, they have received comparatively little attention in machine learning, despite rapid progress in both AI-driven software engineering and graph representation learning. We address this gap with Iditarod, the first multitask "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "454d337dd52f001f",
       "publishedAt": "2026-12-17T16:51:08Z",
       "source": "arXiv",
@@ -425,6 +491,28 @@
       "summary": {
         "ko": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying t",
         "en": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We therefore seek to formally verify that agent-generated Rust CUDA kernels satisfy their specifications. Verus is a natural choice for this task, but verifying t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "6e50b496425cc420",
+      "publishedAt": "2026-12-17T16:48:43Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.29121v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 49,
+      "title": {
+        "ko": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+        "en": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs"
+      },
+      "summary": {
+        "ko": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity Recognition (HAR). Three Claude models (Haiku, Sonnet and Opus) are instructed to assign the weights and biases of a fixed, zero-initialized one-dimensional co",
+        "en": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity Recognition (HAR). Three Claude models (Haiku, Sonnet and Opus) are instructed to assign the weights and biases of a fixed, zero-initialized one-dimensional co"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -477,6 +565,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "40af8cd4413c46fc",
+      "publishedAt": "2026-12-17T14:41:47Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28820v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "Note on distribution of $L(1,χ_d)$",
+        "en": "Note on distribution of $L(1,χ_d)$"
+      },
+      "summary": {
+        "ko": "For fundamental discriminants $1 < |d|\\le x$, we compare the proportions $Φ_x(τ)$ and $Ψ_x(τ)$ of values of $L(1,χ_d)$ above $e^γτ$ and below $ζ(2)/(e^γτ)$ with the corresponding random Euler product probabilities. For $\\mbox{\\(0 < τ\\le\\log_2 x+\\log_4 x-12\\)}$ the relative errors are $O(e^τ/(\\log x\\log_3 x))$. Under GRH they are $O(e^τ/(\\log x\\log_2 x))$ up to $\\log_2 x+\\log_3 x-12$. We combine a weighted truncation of the moment expansion with one-sided F",
+        "en": "For fundamental discriminants $1 < |d|\\le x$, we compare the proportions $Φ_x(τ)$ and $Ψ_x(τ)$ of values of $L(1,χ_d)$ above $e^γτ$ and below $ζ(2)/(e^γτ)$ with the corresponding random Euler product probabilities. For $\\mbox{\\(0 < τ\\le\\log_2 x+\\log_4 x-12\\)}$ the relative errors are $O(e^τ/(\\log x\\log_3 x))$. Under GRH they are $O(e^τ/(\\log x\\log_2 x))$ up to $\\log_2 x+\\log_3 x-12$. We combine a weighted truncation of the moment expansion with one-sided F"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "073eee3bbbb66528",
       "publishedAt": "2026-12-17T14:15:10Z",
       "source": "arXiv",
@@ -513,6 +623,28 @@
       "summary": {
         "ko": "Let $E$ be a nef vector bundle on a smooth complex projective variety $X$, and put $L=\\OO_{\\PP_X(E)}(1)$. We prove that $H^q(X,Ω_X^p\\otimes E)=0$ if $ν(L|_V)>2\\dim V-p-q$ for every irreducible subvariety $V$ of $\\PP_X(E)$ of dimension at least $\\max\\{p,q\\}$. We deduce this from a vanishing theorem for the graded pieces of the Du Bois complex. We give examples showing that none of the dimensions in the hypothesis can be omitted in general. For nef line bund",
         "en": "Let $E$ be a nef vector bundle on a smooth complex projective variety $X$, and put $L=\\OO_{\\PP_X(E)}(1)$. We prove that $H^q(X,Ω_X^p\\otimes E)=0$ if $ν(L|_V)>2\\dim V-p-q$ for every irreducible subvariety $V$ of $\\PP_X(E)$ of dimension at least $\\max\\{p,q\\}$. We deduce this from a vanishing theorem for the graded pieces of the Du Bois complex. We give examples showing that none of the dimensions in the hypothesis can be omitted in general. For nef line bund"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c5f133fae5db8986",
+      "publishedAt": "2026-12-17T13:55:13Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28709v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Joint Moments",
+        "en": "Toda Lattices and Isomonodromic Tau-Functions Associated with CUE Joint Moments"
+      },
+      "summary": {
+        "ko": "We establish a Toda lattice equation for a family of Painlevé III$'$ tau-functions associated with joint moments of characteristic polynomials and their first derivatives in the circular unitary ensemble (CUE). The equation holds along every forward orbit of the unit shift in the real moment parameter $s$, throughout the admissible range $s>-1/2$. Our proof proceeds directly from the limiting Riemann--Hilbert problem introduced by Bothner and Wei. We furth",
+        "en": "We establish a Toda lattice equation for a family of Painlevé III$'$ tau-functions associated with joint moments of characteristic polynomials and their first derivatives in the circular unitary ensemble (CUE). The equation holds along every forward orbit of the unit shift in the real moment parameter $s$, throughout the admissible range $s>-1/2$. Our proof proceeds directly from the limiting Riemann--Hilbert problem introduced by Bothner and Wei. We furth"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -565,6 +697,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "74c639157202f985",
+      "publishedAt": "2026-12-17T13:08:11Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28609v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 33,
+      "title": {
+        "ko": "The slope of Kodaira fibrations",
+        "en": "The slope of Kodaira fibrations"
+      },
+      "summary": {
+        "ko": "We give some effective estimate for the slope of a Kodaira fibration away from $3$, the one corresponding to the Miyaoka-Yau inequality. The estimates are also valid for a holomorphic family of smooth punctured Riemann surfaces.",
+        "en": "We give some effective estimate for the slope of a Kodaira fibration away from $3$, the one corresponding to the Miyaoka-Yau inequality. The estimates are also valid for a holomorphic family of smooth punctured Riemann surfaces."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "e505c225be435d24",
       "publishedAt": "2026-12-17T13:03:39Z",
       "source": "arXiv",
@@ -601,6 +755,28 @@
       "summary": {
         "ko": "Two triangles in a strictly convex polygon form $S_3$ if they share exactly one vertex and the sides opposite that vertex cross properly. For every odd $n\\ge5$, we prove that the maximum size of an $S_3$-free family of triangles on the vertices of a strictly convex $n$-gon is $(n-1)(n-2)/2+1$ and determine all extremal families up to dihedral relabeling of the vertices. This answers a question of Füredi, Mubayi, O'Neill, and Verstraëte. The proof combines ",
         "en": "Two triangles in a strictly convex polygon form $S_3$ if they share exactly one vertex and the sides opposite that vertex cross properly. For every odd $n\\ge5$, we prove that the maximum size of an $S_3$-free family of triangles on the vertices of a strictly convex $n$-gon is $(n-1)(n-2)/2+1$ and determine all extremal families up to dihedral relabeling of the vertices. This answers a question of Füredi, Mubayi, O'Neill, and Verstraëte. The proof combines "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d3126fe2ba3b1fc5",
+      "publishedAt": "2026-12-17T12:18:31Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.28518v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Gal's conjecture for the $h^*$-polynomials of Gorenstein polytopes",
+        "en": "Gal's conjecture for the $h^*$-polynomials of Gorenstein polytopes"
+      },
+      "summary": {
+        "ko": "Motivated by Gal's conjecture, Ferroni and Higashitani conjectured that the $h^*$-polynomial of a Gorenstein lattice polytope admitting a regular unimodular flag triangulation is $γ$-positive. Inspired by Choi's recent proof of the Gal's conjecture, we prove that the regularity assumption in the Ferroni--Higashitani conjecture can be omitted. For any unimodular triangulation of a Gorenstein lattice polytope $P$, we express the $h^*$-polynomial of $P$ as a ",
+        "en": "Motivated by Gal's conjecture, Ferroni and Higashitani conjectured that the $h^*$-polynomial of a Gorenstein lattice polytope admitting a regular unimodular flag triangulation is $γ$-positive. Inspired by Choi's recent proof of the Gal's conjecture, we prove that the regularity assumption in the Ferroni--Higashitani conjecture can be omitted. For any unimodular triangulation of a Gorenstein lattice polytope $P$, we express the $h^*$-polynomial of $P$ as a "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
         "en": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "67672a694e389b29",
-      "publishedAt": "2026-11-12T20:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-        "en": "How Amplitude ships product improvements in 1–2 days with OpenAI"
-      },
-      "summary": {
-        "ko": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-        "en": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "84ec87286cb35a64",
-      "publishedAt": "2026-11-12T19:07:35Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-        "en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
-      },
-      "summary": {
-        "ko": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-        "en": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "254d65d6a9675db1",
-      "publishedAt": "2026-11-12T18:52:33Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17287v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 65,
-      "title": {
-        "ko": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards",
-        "en": "Negative-Only Policy Optimization for One-Sided Verifiable Rewards"
-      },
-      "summary": {
-        "ko": "Reinforcement learning with verifiable rewards (RLVR) typically relies on a verifier that can reliably judge whether sampled solutions are correct. However, in many realistic settings, complete verification is generally unavailable, while cheap checks can only falsify failures. We formalize this regime as one-sided verifiability (OSV): verified negatives are reliable counterexamples, but verified positives are merely non-falsified candidates and may contai",
-        "en": "Reinforcement learning with verifiable rewards (RLVR) typically relies on a verifier that can reliably judge whether sampled solutions are correct. However, in many realistic settings, complete verification is generally unavailable, while cheap checks can only falsify failures. We formalize this regime as one-sided verifiability (OSV): verified negatives are reliable counterexamples, but verified positives are merely non-falsified candidates and may contai"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4ce104f30d0fd5ae",
-      "publishedAt": "2026-11-12T18:34:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17246v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Programming Quantum Circuit Parameters with Large Language Models",
-        "en": "Programming Quantum Circuit Parameters with Large Language Models"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) have recently demonstrated the ability to generate parameters for variational quantum circuits without conventional optimization. However, the conditions under which this approach is effective remain unclear. Here, we investigate a frozen, general-purpose LLM that generates complete circuit parameter vectors from symbolic circuit and Hamiltonian descriptions, with optional iterative energy feedback. We evaluate the approach on ",
-        "en": "Large language models (LLMs) have recently demonstrated the ability to generate parameters for variational quantum circuits without conventional optimization. However, the conditions under which this approach is effective remain unclear. Here, we investigate a frozen, general-purpose LLM that generates complete circuit parameter vectors from symbolic circuit and Hamiltonian descriptions, with optional iterative energy feedback. We evaluate the approach on "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e5a4611a25d3f9ef",
-      "publishedAt": "2026-11-12T18:28:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17241v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 60,
-      "title": {
-        "ko": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery",
-        "en": "Ballad: Bandit-Based LLM Routing for Automated Heuristic Discovery"
-      },
-      "summary": {
-        "ko": "Modern automated heuristic discovery (AHD) systems increasingly rival hand-crafted heuristics by leveraging Large Language Models (LLMs) to iteratively mutate and refine solutions. A natural assumption is that more powerful and more expensive models consistently yield better heuristics. We challenge this empirically: across multiple NP-hard combinatorial optimization problems, we find no consistent advantage for larger, costlier models. This raises a deepe",
-        "en": "Modern automated heuristic discovery (AHD) systems increasingly rival hand-crafted heuristics by leveraging Large Language Models (LLMs) to iteratively mutate and refine solutions. A natural assumption is that more powerful and more expensive models consistently yield better heuristics. We challenge this empirically: across multiple NP-hard combinatorial optimization problems, we find no consistent advantage for larger, costlier models. This raises a deepe"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f8ac94d5bbea096a",
-      "publishedAt": "2026-11-12T18:19:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17223v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Combinatorial Bernoulli Factories with Polynomially Many Coins",
-        "en": "Combinatorial Bernoulli Factories with Polynomially Many Coins"
-      },
-      "summary": {
-        "ko": "We provide an efficient implementation of combinatorial Bernoulli factories. Such a factory turns coins of unknown biases $x$ into a random vertex of a polytope $P$ whose mean is exactly $x$. For every affine slice of the cube (the class of polytopes that admit a factory), we give a single algorithm whose expected number of coin flips and running time at every interior $x$ are polynomial in the dimension and in $1/{δ_*}$, where ${δ_*}=\\min_i\\{x_i,1-x_i\\}$ ",
-        "en": "We provide an efficient implementation of combinatorial Bernoulli factories. Such a factory turns coins of unknown biases $x$ into a random vertex of a polytope $P$ whose mean is exactly $x$. For every affine slice of the cube (the class of polytopes that admit a factory), we give a single algorithm whose expected number of coin flips and running time at every interior $x$ are polynomial in the dimension and in $1/{δ_*}$, where ${δ_*}=\\min_i\\{x_i,1-x_i\\}$ "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5121ced03a1fcb1c",
-      "publishedAt": "2026-11-12T18:05:45Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17205v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Forbidden subset sums in a linear range: an inverse theorem and the Erdős-Graham irregularity problem",
-        "en": "Forbidden subset sums in a linear range: an inverse theorem and the Erdős-Graham irregularity problem"
-      },
-      "summary": {
-        "ko": "For $c>0$ let $f_c(n)$ be the largest size of a set $A\\subseteq\\{1,\\dots,\\lfloor cn\\rfloor\\}$ such that $n$ is not a sum of distinct elements of $A$. Erdős and Graham asked whether $f_c(n)$ depends on $n$ in an irregular way (Erdős Problem \\#361). We prove that $f_c(n)=\\lfloor cn\\rfloor-\\lceil n/2\\rceil$ for $c\\ge 1$, while for $0 0$, then every $A\\subseteq\\{1,\\dots,E\\}$ with $|A|\\ge E/q+\\varepsilon T$ has a subset summing to $sT$, uniformly for all suffic",
-        "en": "For $c>0$ let $f_c(n)$ be the largest size of a set $A\\subseteq\\{1,\\dots,\\lfloor cn\\rfloor\\}$ such that $n$ is not a sum of distinct elements of $A$. Erdős and Graham asked whether $f_c(n)$ depends on $n$ in an irregular way (Erdős Problem \\#361). We prove that $f_c(n)=\\lfloor cn\\rfloor-\\lceil n/2\\rceil$ for $c\\ge 1$, while for $0 0$, then every $A\\subseteq\\{1,\\dots,E\\}$ with $|A|\\ge E/q+\\varepsilon T$ has a subset summing to $sT$, uniformly for all suffic"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5b69826eead48a96",
-      "publishedAt": "2026-11-12T18:00:50Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Introducing Gemini 4 Hydrogen",
-        "en": "Introducing Gemini 4 Hydrogen"
-      },
-      "summary": {
-        "ko": "Introducing Gemini 4 Hydrogen",
-        "en": "Introducing Gemini 4 Hydrogen"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

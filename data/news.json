@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T01:15:27.809453Z",
+  "generatedAt": "2026-12-22T03:19:16.334836Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,292 @@
     }
   ],
   "articles": [
+    {
+      "id": "52890464b930b8e6",
+      "publishedAt": "2026-12-21T17:08:49Z",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "ai",
+      "kind": "article",
+      "score": 37,
+      "title": {
+        "ko": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      },
+      "summary": {
+        "ko": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "en": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9935b53850acd722",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "Introducing OpenAI Voyager",
+        "en": "Introducing OpenAI Voyager"
+      },
+      "summary": {
+        "ko": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+        "en": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "446ffdd3202a17c5",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "GPT-Ada helps physicists make progress on decades-old problems",
+        "en": "GPT-Ada helps physicists make progress on decades-old problems"
+      },
+      "summary": {
+        "ko": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "en": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7686e777aa8296aa",
+      "publishedAt": "2026-12-21T05:44:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "The next generation of game development",
+        "en": "The next generation of game development"
+      },
+      "summary": {
+        "ko": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+        "en": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "8d12fe1fc95325c9",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "en": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+      },
+      "summary": {
+        "ko": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+        "en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c46e616d08468bdb",
+      "publishedAt": "2026-12-19T17:46:04Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32444v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "The Behavioral Fingerprint: A Meta Universal Approximation Theorem",
+        "en": "The Behavioral Fingerprint: A Meta Universal Approximation Theorem"
+      },
+      "summary": {
+        "ko": "Neural networks learn geometric representations of data. Can this relationship be reversed? Can the activations elicited by data of known structure organize neural networks into a shared weight space across architectures and modalities? In category theory, the Yoneda lemma implies that an object is determined up to isomorphism by the structure of its relationships with all objects in its category. How much of a neural network can similarly be determined by",
+        "en": "Neural networks learn geometric representations of data. Can this relationship be reversed? Can the activations elicited by data of known structure organize neural networks into a shared weight space across architectures and modalities? In category theory, the Yoneda lemma implies that an object is determined up to isomorphism by the structure of its relationships with all objects in its category. How much of a neural network can similarly be determined by"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2b283d97507b8d0b",
+      "publishedAt": "2026-12-19T17:38:02Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32439v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 65,
+      "title": {
+        "ko": "Compositional RTL Verification with Theorem Proving and Model Checking",
+        "en": "Compositional RTL Verification with Theorem Proving and Model Checking"
+      },
+      "summary": {
+        "ko": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the bl",
+        "en": "LLMs now write SystemVerilog Assertions (SVAs) quickly and in large numbers, which makes an old sign-off question harder: are the assertions complete? Teams answer it only indirectly, with formal coverage, mutation scores and bug hunts. We present AssertALL, a flow in which an LLM agent does the heavy work and a theorem prover keeps it honest, so that completeness is proved rather than argued. The agent writes, in Lean, a functional specification of the bl"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "91e5b04b533469e6",
+      "publishedAt": "2026-12-19T16:38:25Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32384v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "A Riemannian perspective on generalized smoothness",
+        "en": "A Riemannian perspective on generalized smoothness"
+      },
+      "summary": {
+        "ko": "Motivated by the difficulty of applying existing optimization theory in many machine learning settings, we develop Riemannian optimization formulations for problems posed on Euclidean spaces that may not satisfy classical smoothness criteria. We introduce a family of metrics that establish global Riemannian smoothness in function classes including certain neural-network training problems, enabling convergence guarantees for Riemannian optimization schemes ",
+        "en": "Motivated by the difficulty of applying existing optimization theory in many machine learning settings, we develop Riemannian optimization formulations for problems posed on Euclidean spaces that may not satisfy classical smoothness criteria. We introduce a family of metrics that establish global Riemannian smoothness in function classes including certain neural-network training problems, enabling convergence guarantees for Riemannian optimization schemes "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4f845a37029f9dac",
+      "publishedAt": "2026-12-19T15:03:54Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32252v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 68,
+      "title": {
+        "ko": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+        "en": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data"
+      },
+      "summary": {
+        "ko": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in L",
+        "en": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in L"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "bb0cc0779bb61420",
+      "publishedAt": "2026-12-19T14:26:27Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32208v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 47,
+      "title": {
+        "ko": "A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms",
+        "en": "A Unified Theoretical Framework for AI-Empowered Research: Unifying Ecosystems, Processes, Collaborations, and Thinking Paradigms"
+      },
+      "summary": {
+        "ko": "Despite the increasing application of Artificial Intelligence (AI) in scientific research, the field lacks a unified theoretical framework to systematically guide and understand this transformation, leading to a disconnect between practice and theory. To bridge this gap, this paper proposes a unified, multi-level framework for AI-empowered research. The framework first deconstructs the AI-driven research ecosystem into a three-stage process (pre-paper, cor",
+        "en": "Despite the increasing application of Artificial Intelligence (AI) in scientific research, the field lacks a unified theoretical framework to systematically guide and understand this transformation, leading to a disconnect between practice and theory. To bridge this gap, this paper proposes a unified, multi-level framework for AI-empowered research. The framework first deconstructs the AI-driven research ecosystem into a three-stage process (pre-paper, cor"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "843c154aedfc93e9",
+      "publishedAt": "2026-12-19T13:56:57Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32176v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+        "en": "DISA: A Depth-Indexed Safety Audit for Looped Language Models"
+      },
+      "summary": {
+        "ko": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and within one architecture. We introduce \\textbf{DISA} (Depth-Indexed Safety Audit), a single protocol that reads the same depth-indexed hidden-s",
+        "en": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and within one architecture. We introduce \\textbf{DISA} (Depth-Indexed Safety Audit), a single protocol that reads the same depth-indexed hidden-s"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d7fce06b9f06522a",
+      "publishedAt": "2026-12-19T13:01:37Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.32112v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 49,
+      "title": {
+        "ko": "A positive tableau formula for Macdonald-Kostka polynomials",
+        "en": "A positive tableau formula for Macdonald-Kostka polynomials"
+      },
+      "summary": {
+        "ko": "In his 1988 paper, Macdonald asked for a natural pair of statistics on standard Young tableaux whose joint generating function is the two-parameter Kostka polynomial $K_{λμ}(q,t)$. For arbitrary partitions $λ,μ\\vdash n$, we construct a permutation $π_μ$ of $\\operatorname{SYT}(λ)$ such that $K_{λμ}(q,t)=\\sum_{T\\in\\operatorname{SYT}(λ)}q^{A_μ(T)}t^{n(μ)-A_{μ'}(π_μT)}$. Here $A_μ$ is a weighted descent statistic, $μ'$ is the conjugate of $μ$, and $n(μ)=\\sum_i",
+        "en": "In his 1988 paper, Macdonald asked for a natural pair of statistics on standard Young tableaux whose joint generating function is the two-parameter Kostka polynomial $K_{λμ}(q,t)$. For arbitrary partitions $λ,μ\\vdash n$, we construct a permutation $π_μ$ of $\\operatorname{SYT}(λ)$ such that $K_{λμ}(q,t)=\\sum_{T\\in\\operatorname{SYT}(λ)}q^{A_μ(T)}t^{n(μ)-A_{μ'}(π_μT)}$. Here $A_μ$ is a weighted descent statistic, $μ'$ is the conjugate of $μ$, and $n(μ)=\\sum_i"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "57651813a2b0e48e",
+      "publishedAt": "2026-12-19T05:43:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.31976v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "One-Shot Separation Theorems",
+        "en": "One-Shot Separation Theorems"
+      },
+      "summary": {
+        "ko": "Modern AI models are routinely tasked to classify inputs from just a handful of labeled examples or none at all. However, a theoretical justification of why a model could be expected to solve such tasks is not yet available. We argue that a possible mechanism explaining the phenomenon is that in appropriately high dimensions, many random points could in fact be linearly separable by hyperplanes that depend only on the point being separated from the rest. T",
+        "en": "Modern AI models are routinely tasked to classify inputs from just a handful of labeled examples or none at all. However, a theoretical justification of why a model could be expected to solve such tasks is not yet available. We argue that a possible mechanism explaining the phenomenon is that in appropriately high dimensions, many random points could in fact be linearly separable by hyperplanes that depend only on the point being separated from the rest. T"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "907da1cd29727012",
       "publishedAt": "2026-12-18T19:40:00Z",
@@ -7685,292 +7971,6 @@
       "summary": {
         "ko": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
         "en": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "33b95c2112c46efd",
-      "publishedAt": "2026-11-15T22:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "category": "ai",
-      "kind": "article",
-      "score": 42,
-      "title": {
-        "ko": "Our new blog for science",
-        "en": "Our new blog for science"
-      },
-      "summary": {
-        "ko": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-        "en": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "58b53c2745b9cbfa",
-      "publishedAt": "2026-11-13T18:47:24Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18538v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 49,
-      "title": {
-        "ko": "Why Finite Intelligence Works in an Infinite World: A Mathematical Theory",
-        "en": "Why Finite Intelligence Works in an Infinite World: A Mathematical Theory"
-      },
-      "summary": {
-        "ko": "An information system often has to learn before it knows what it will be asked. A finite representation can succeed without recording an infinite environment in full when those asks share collective structure, rather than demand unrelated facts scattered arbitrarily across it. We formalize this phenomenon through future-task information, the minimum retained information needed to preserve decision value relative to the available evidence. A joint decision-",
-        "en": "An information system often has to learn before it knows what it will be asked. A finite representation can succeed without recording an infinite environment in full when those asks share collective structure, rather than demand unrelated facts scattered arbitrarily across it. We formalize this phenomenon through future-task information, the minimum retained information needed to preserve decision value relative to the available evidence. A joint decision-"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1307b611519837a2",
-      "publishedAt": "2026-11-13T18:05:33Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18494v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models",
-        "en": "ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models"
-      },
-      "summary": {
-        "ko": "Small language models are attractive for local, low-cost, and privacy-sensitive deployment, but they remain unreliable on mathematical reasoning tasks that require decomposition, exact computation, tool use, and verification. We introduce \\textbf{ARCHER}: \\textbf{A}ction-trace \\textbf{R}einforcement for \\textbf{C}alculator-grounded \\textbf{H}ierarchical \\textbf{E}xecutable \\textbf{R}easoning, a two-stage framework for training small language models (SLMs) ",
-        "en": "Small language models are attractive for local, low-cost, and privacy-sensitive deployment, but they remain unreliable on mathematical reasoning tasks that require decomposition, exact computation, tool use, and verification. We introduce \\textbf{ARCHER}: \\textbf{A}ction-trace \\textbf{R}einforcement for \\textbf{C}alculator-grounded \\textbf{H}ierarchical \\textbf{E}xecutable \\textbf{R}easoning, a two-stage framework for training small language models (SLMs) "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4f19139174832c88",
-      "publishedAt": "2026-11-13T16:39:22Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18396v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics?",
-        "en": "Deep Neural Networks Training Efficiency: Does Grokking Modify its Dynamics?"
-      },
-      "summary": {
-        "ko": "We study whether grokking, the delayed emergence of out-of-distribution generalization after apparent overfitting, alters training efficiency in deep neural networks, where efficiency is measured as accuracy per unit energy. Using two canonical settings, modular arithmetic and MNIST, we analyze two neural network models under 16-, 32-, and 64-bit precision and use Orthograd to test whether grokking produces noticeable deviations from the typically decreasi",
-        "en": "We study whether grokking, the delayed emergence of out-of-distribution generalization after apparent overfitting, alters training efficiency in deep neural networks, where efficiency is measured as accuracy per unit energy. Using two canonical settings, modular arithmetic and MNIST, we analyze two neural network models under 16-, 32-, and 64-bit precision and use Orthograd to test whether grokking produces noticeable deviations from the typically decreasi"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4245f2e13d0e45ea",
-      "publishedAt": "2026-11-13T15:46:18Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18333v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 48,
-      "title": {
-        "ko": "Emulating physics-based XCO2 retrievals across OCO-2 viewing modes with compact neural networks",
-        "en": "Emulating physics-based XCO2 retrievals across OCO-2 viewing modes with compact neural networks"
-      },
-      "summary": {
-        "ko": "Operational full-physics retrieval of the column-averaged dry-air mole fraction of carbon dioxide from satellite spectra is computationally demanding. We use singular value decomposition to compress spectra from the Orbiting Carbon Observatory-2 separately by band. Compact multilayer perceptrons use the resulting spectral scores, prior information, and viewing geometry to predict the difference between the full-physics retrieval and its operational prior. ",
-        "en": "Operational full-physics retrieval of the column-averaged dry-air mole fraction of carbon dioxide from satellite spectra is computationally demanding. We use singular value decomposition to compress spectra from the Orbiting Carbon Observatory-2 separately by band. Compact multilayer perceptrons use the resulting spectral scores, prior information, and viewing geometry to predict the difference between the full-physics retrieval and its operational prior. "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7d4d71d056da0286",
-      "publishedAt": "2026-11-13T15:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Introducing ChatGPT Wallet",
-        "en": "Introducing ChatGPT Wallet"
-      },
-      "summary": {
-        "ko": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-        "en": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a10b46698de883b6",
-      "publishedAt": "2026-11-13T14:43:55Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18248v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Dancing Tokens on the Vocabulary Network from LLM Generation",
-        "en": "Dancing Tokens on the Vocabulary Network from LLM Generation"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) generate text one token at a time, yet how a particular generation relates to the geometry learned in pre-training remains unclear. The fundamental explainability of LLMs is elusive. Here, we build a similarity network from the input embeddings of six open LLMs and map generation onto it. The token-embedding network is scale-free while heavy-tailed, as are random embeddings with matched covariance, but far more fragmented. Dist",
-        "en": "Large language models (LLMs) generate text one token at a time, yet how a particular generation relates to the geometry learned in pre-training remains unclear. The fundamental explainability of LLMs is elusive. Here, we build a similarity network from the input embeddings of six open LLMs and map generation onto it. The token-embedding network is scale-free while heavy-tailed, as are random embeddings with matched covariance, but far more fragmented. Dist"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6841e619fcd7e8d9",
-      "publishedAt": "2026-11-13T14:05:22Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "category": "ai",
-      "kind": "article",
-      "score": 45,
-      "title": {
-        "ko": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-        "en": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem"
-      },
-      "summary": {
-        "ko": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-        "en": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1ffc97b2b2da828f",
-      "publishedAt": "2026-11-13T13:11:04Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18140v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries",
-        "en": "Large Language Model-Empowered Intelligent Agent for Adaptive Fast-Charging Control of Lithium-Ion Batteries"
-      },
-      "summary": {
-        "ko": "Fast charging of lithium-ion batteries is a multi-objective control problem that requires reducing charging time and sustaining high energy throughput while suppressing accelerated degradation and safety-critical electrochemical reactions. Conventional protocols are easy to implement but have limited ability to adapt to variations in battery chemistry, operating conditions, and aging state. Model-based optimization and conventional data-driven control ofte",
-        "en": "Fast charging of lithium-ion batteries is a multi-objective control problem that requires reducing charging time and sustaining high energy throughput while suppressing accelerated degradation and safety-critical electrochemical reactions. Conventional protocols are easy to implement but have limited ability to adapt to variations in battery chemistry, operating conditions, and aging state. Model-based optimization and conventional data-driven control ofte"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "76922c2db5fe10fb",
-      "publishedAt": "2026-11-13T12:53:45Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.18125v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Efficient Poincaré Convolutions through Patch-Statistics Factorization",
-        "en": "Efficient Poincaré Convolutions through Patch-Statistics Factorization"
-      },
-      "summary": {
-        "ko": "Published implementations of the Poincaré convolution in Hyperbolic Neural Networks++ (HNN++) map every overlapping image patch to the Poincaré ball before evaluating its score. We show that the clipped score depends on each patch only through two statistics, its squared norm and its inner products with the filters, which a native convolution and a single-channel box filter compute directly. The factorized layer therefore evaluates the specified score exac",
-        "en": "Published implementations of the Poincaré convolution in Hyperbolic Neural Networks++ (HNN++) map every overlapping image patch to the Poincaré ball before evaluating its score. We show that the clipped score depends on each patch only through two statistics, its squared norm and its inner products with the filters, which a native convolution and a single-channel box filter compute directly. The factorized layer therefore evaluates the specified score exac"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a99dfdd20d85acbb",
-      "publishedAt": "2026-11-13T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Shield helps technicians hand off legacy portal work with OpenAI",
-        "en": "Shield helps technicians hand off legacy portal work with OpenAI"
-      },
-      "summary": {
-        "ko": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-        "en": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ea8978f6d0966d80",
-      "publishedAt": "2026-11-13T07:23:06Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.17841v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Inequalities for intersection numbers from Hodge-Riemann relations",
-        "en": "Inequalities for intersection numbers from Hodge-Riemann relations"
-      },
-      "summary": {
-        "ko": "We derived inequalities for intersection numbers of nef classes inside algebras satisfying the Kähler package, using Hodge-Riemann relations up to degree two. As an application, we construct certain strictly Lorentzian polynomials and show that they cannot be realized as the volume polynomial of nef classes inside such an algebra.",
-        "en": "We derived inequalities for intersection numbers of nef classes inside algebras satisfying the Kähler package, using Hodge-Riemann relations up to degree two. As an application, we construct certain strictly Lorentzian polynomials and show that they cannot be realized as the volume polynomial of nef classes inside such an algebra."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a491aa90d650ab2b",
-      "publishedAt": "2026-11-12T20:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/amplitude",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-        "en": "How Amplitude ships product improvements in 1–2 days with OpenAI"
-      },
-      "summary": {
-        "ko": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-        "en": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

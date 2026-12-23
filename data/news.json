@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:19:16.334836Z",
+  "generatedAt": "2026-12-23T02:17:04.307065Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "485b3725f878d0a2",
+      "publishedAt": "2026-12-22T19:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "ai",
+      "kind": "article",
+      "score": 58,
+      "title": {
+        "ko": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      },
+      "summary": {
+        "ko": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "405742c61e44c0a9",
+      "publishedAt": "2026-12-22T14:02:46Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "category": "ai",
+      "kind": "article",
+      "score": 49,
+      "title": {
+        "ko": "Bringing real-time security oversight to AI agents",
+        "en": "Bringing real-time security oversight to AI agents"
+      },
+      "summary": {
+        "ko": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+        "en": "An early assessment of Google DeepMind’s built-in security oversight agent."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "bcb138e2775990be",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "ai",
+      "kind": "article",
+      "score": 47,
+      "title": {
+        "ko": "An update on OpenAI’s approach to safety cases",
+        "en": "An update on OpenAI’s approach to safety cases"
+      },
+      "summary": {
+        "ko": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "en": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "39dbfcfa1067f1e1",
+      "publishedAt": "2026-12-22T01:47:19Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36110v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 69,
+      "title": {
+        "ko": "Agentic Optimization for Hardware-Aware Large Language Model Compression",
+        "en": "Agentic Optimization for Hardware-Aware Large Language Model Compression"
+      },
+      "summary": {
+        "ko": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with trade-offs that vary across models, workloads, and deployment objectives. We present Agentic Compression Optimizer (ACO) for joint weight and attention compression. ACO uses LLM guidance to decide where to search next based on measured feedback,",
+        "en": "Large language model (LLM) compression policies can combine weight quantization, low-rank key-value (KV) representations, and sparse attention. These choices affect both model quality and inference efficiency, with trade-offs that vary across models, workloads, and deployment objectives. We present Agentic Compression Optimizer (ACO) for joint weight and attention compression. ACO uses LLM guidance to decide where to search next based on measured feedback,"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ed7115481c870492",
+      "publishedAt": "2026-12-22T00:56:29Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36066v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 64,
+      "title": {
+        "ko": "ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master",
+        "en": "ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master"
+      },
+      "summary": {
+        "ko": "As AI accelerators evolve, so must the software that realizes their performance. LLM agents can automate kernel optimization, yet their effectiveness on a particular accelerator depends on hardware-specific knowledge of what to optimize and how to realize it. We introduce ARTISAN, which acquires this knowledge through practice on a few expert kernels without updating model weights. Rather than imitating experts, ARTISAN uses expert-agent discrepancies to d",
+        "en": "As AI accelerators evolve, so must the software that realizes their performance. LLM agents can automate kernel optimization, yet their effectiveness on a particular accelerator depends on hardware-specific knowledge of what to optimize and how to realize it. We introduce ARTISAN, which acquires this knowledge through practice on a few expert kernels without updating model weights. Rather than imitating experts, ARTISAN uses expert-agent discrepancies to d"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0bfc4c824cd4060f",
+      "publishedAt": "2026-12-22T00:34:49Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.36054v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "Arithmetic Matrix Approximation and Rank-Constrained Lifts",
+        "en": "Arithmetic Matrix Approximation and Rank-Constrained Lifts"
+      },
+      "summary": {
+        "ko": "How closely can a low-rank rational matrix with a prescribed common denominator approximate a real matrix if we may adjust each entry by multiples of a fixed positive integer? In OpenAI's arithmetic tensor geometry, an index shared by two sites gives an identity matrix, and the question is how much rank a given accuracy requires. Nilsson described two limiting regimes as the denominator and the correction step grow. In one, a rank bound alone determines wh",
+        "en": "How closely can a low-rank rational matrix with a prescribed common denominator approximate a real matrix if we may adjust each entry by multiples of a fixed positive integer? In OpenAI's arithmetic tensor geometry, an index shared by two sites gives an identity matrix, and the question is how much rank a given accuracy requires. Nilsson described two limiting regimes as the denominator and the correction step grow. In one, a rank bound alone determines wh"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f0d10c2831494cc6",
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "ai",
+      "kind": "article",
+      "score": 50,
+      "title": {
+        "ko": "Opening an OpenAI Office in Canada",
+        "en": "Opening an OpenAI Office in Canada"
+      },
+      "summary": {
+        "ko": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "en": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ba09e213093adc62",
+      "publishedAt": "2026-12-21T22:32:58Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.35952v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "Geometric Deep Learning for Molecular Modelling and Design",
+        "en": "Geometric Deep Learning for Molecular Modelling and Design"
+      },
+      "summary": {
+        "ko": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space ",
+        "en": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "52890464b930b8e6",
       "publishedAt": "2026-12-21T17:08:49Z",
@@ -161,6 +337,28 @@
       "summary": {
         "ko": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
         "en": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7bcfd617ed679f32",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+      },
+      "summary": {
+        "ko": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7773,204 +7971,6 @@
       "summary": {
         "ko": "For a polynomial $f$, $a>0$ and $b,ω\\in\\mathbb{C}$, consider the translate $J^{(a,b,ω)}f(z)=f(z/a)-ωf(b/a)$. We show that for $f(x)=(x^{2}-1)^{n}$ and $ω=\\pm1$ every zero of $J^{(a,b,ω)}f$ lies on the Cassini oval $|z^{2}-a^{2}|=|b^{2}-a^{2}|$. We call these translates \\emph{Cassini polynomials} and give their zeros explicitly, prove that the zeros for $ω=1$ and $ω=-1$ strictly interlace on each component of the oval, and evaluate their discriminants and r",
         "en": "For a polynomial $f$, $a>0$ and $b,ω\\in\\mathbb{C}$, consider the translate $J^{(a,b,ω)}f(z)=f(z/a)-ωf(b/a)$. We show that for $f(x)=(x^{2}-1)^{n}$ and $ω=\\pm1$ every zero of $J^{(a,b,ω)}f$ lies on the Cassini oval $|z^{2}-a^{2}|=|b^{2}-a^{2}|$. We call these translates \\emph{Cassini polynomials} and give their zeros explicitly, prove that the zeros for $ω=1$ and $ω=-1$ strictly interlace on each component of the oval, and evaluate their discriminants and r"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d91fd06de7b8771e",
-      "publishedAt": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Science at the Frontier: How scientists use ChatGPT",
-        "en": "Science at the Frontier: How scientists use ChatGPT"
-      },
-      "summary": {
-        "ko": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-        "en": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b82b64ef90f76e66",
-      "publishedAt": "2026-11-16T09:30:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "How Revolut raises ambition without lowering the bar",
-        "en": "How Revolut raises ambition without lowering the bar"
-      },
-      "summary": {
-        "ko": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-        "en": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ff7833693fa2a067",
-      "publishedAt": "2026-11-16T09:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "LVMH’s Media Division announces strategic partnership with OpenAI",
-        "en": "LVMH’s Media Division announces strategic partnership with OpenAI"
-      },
-      "summary": {
-        "ko": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-        "en": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9fe6d2ae73e55f52",
-      "publishedAt": "2026-11-16T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Our first phase of embedded assessments",
-        "en": "Our first phase of embedded assessments"
-      },
-      "summary": {
-        "ko": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-        "en": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "813cb7e1c2169dc2",
-      "publishedAt": "2026-11-16T07:19:20Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.20659v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Polynomial twisted periods and affine vertex algebras",
-        "en": "Polynomial twisted periods and affine vertex algebras"
-      },
-      "summary": {
-        "ko": "We prove the conjecture of Kang, Lawrie, and Song that Zhu's $C_2$-algebra of a simply-laced boundary admissible affine vertex algebra is isomorphic to the Jacobian ring of an invariant potential obtained by lifting a polynomial twisted period from a Cartan subalgebra via the Chevalley isomorphism. We further identify the $C_2$-algebras of the corresponding Drinfeld-Sokolov reductions with the Jacobian rings of the restrictions of this potential to Slodowy",
-        "en": "We prove the conjecture of Kang, Lawrie, and Song that Zhu's $C_2$-algebra of a simply-laced boundary admissible affine vertex algebra is isomorphic to the Jacobian ring of an invariant potential obtained by lifting a polynomial twisted period from a Cartan subalgebra via the Chevalley isomorphism. We further identify the $C_2$-algebras of the corresponding Drinfeld-Sokolov reductions with the Jacobian rings of the restrictions of this potential to Slodowy"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f97fab0718614b04",
-      "publishedAt": "2026-11-16T07:13:15Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.20657v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Universality of Brown measure convergence for non-Gaussian matrix polynomials with adjoints",
-        "en": "Universality of Brown measure convergence for non-Gaussian matrix polynomials with adjoints"
-      },
-      "summary": {
-        "ko": "Let $P$ be a noncommutative polynomial of arbitrary degree. We prove that the empirical spectral distribution of $P$ evaluated at independent Wigner matrices converges weakly in probability to its Brown measure limit. The same conclusion holds for arbitrary $*$-polynomials in independent iid matrices and their adjoints. The entry laws have bounded real or joint planar densities and a finite $(2+\\varepsilon)$ moment; only second moments are required on the ",
-        "en": "Let $P$ be a noncommutative polynomial of arbitrary degree. We prove that the empirical spectral distribution of $P$ evaluated at independent Wigner matrices converges weakly in probability to its Brown measure limit. The same conclusion holds for arbitrary $*$-polynomials in independent iid matrices and their adjoints. The entry laws have bounded real or joint planar densities and a finite $(2+\\varepsilon)$ moment; only second moments are required on the "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "21e886491b30cfff",
-      "publishedAt": "2026-11-16T06:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "category": "ai",
-      "kind": "article",
-      "score": 44,
-      "title": {
-        "ko": "More ways to move care forward with ChatGPT for Healthcare",
-        "en": "More ways to move care forward with ChatGPT for Healthcare"
-      },
-      "summary": {
-        "ko": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-        "en": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "60f3c7381bc61eae",
-      "publishedAt": "2026-11-16T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "The King’s Trust and OpenAI launch £1m partnership",
-        "en": "The King’s Trust and OpenAI launch £1m partnership"
-      },
-      "summary": {
-        "ko": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-        "en": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2e8f421d2ee2a3df",
-      "publishedAt": "2026-11-15T22:00:01Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "A step toward defining the Standard Model on a lattice",
-        "en": "A step toward defining the Standard Model on a lattice"
-      },
-      "summary": {
-        "ko": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-        "en": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

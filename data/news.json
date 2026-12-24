@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:17:04.307065Z",
+  "generatedAt": "2026-12-24T02:36:12.639030Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -58,6 +58,160 @@
     }
   ],
   "articles": [
+    {
+      "id": "83fd5b29b798a7c5",
+      "publishedAt": "2026-12-23T15:18:59Z",
+      "source": "Quanta Magazine",
+      "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223",
+      "category": "ai",
+      "kind": "article",
+      "score": 41,
+      "title": {
+        "ko": "The Year Mathematics Changed Forever",
+        "en": "The Year Mathematics Changed Forever"
+      },
+      "summary": {
+        "ko": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+        "en": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "29824e900f23349e",
+      "publishedAt": "2026-12-23T04:16:24Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38286v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+        "en": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers"
+      },
+      "summary": {
+        "ko": "Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which patents to maintain, which positions to take in a negotiation, which contracts to review in due diligence and which attorneys to staff. A decision is usable only if it satisfies every rule and makes the best use of the budget. We compare two ways of using a large language model (LLM) for such decisions: answering directly (LLM only) and t",
+        "en": "Many legal decisions allocate a limited budget under hard rules: which patents to analyse for freedom to operate, which patents to maintain, which positions to take in a negotiation, which contracts to review in due diligence and which attorneys to staff. A decision is usable only if it satisfies every rule and makes the best use of the budget. We compare two ways of using a large language model (LLM) for such decisions: answering directly (LLM only) and t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "12b8848ec73f2c41",
+      "publishedAt": "2026-12-23T01:23:26Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38135v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 66,
+      "title": {
+        "ko": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+        "en": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier"
+      },
+      "summary": {
+        "ko": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 19",
+        "en": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker alone decides which proofs to accept, and a public library lets others build on them. In its first 27 days more than 1,200 accounts took part. Our community proved the Corrádi-Kátai conjecture, open since 19"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "219e9395f5a5b937",
+      "publishedAt": "2026-12-23T01:12:58Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.38122v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+        "en": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning"
+      },
+      "summary": {
+        "ko": "Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups examples into scenario leaves based on operati",
+        "en": "Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data mixing, which groups examples into scenario leaves based on operati"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "category": "ai",
+      "kind": "article",
+      "score": 42,
+      "title": {
+        "ko": "A Sonnet for Another Machine",
+        "en": "A Sonnet for Another Machine"
+      },
+      "summary": {
+        "ko": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+        "en": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "ai",
+      "kind": "article",
+      "score": 39,
+      "title": {
+        "ko": "Animating worlds",
+        "en": "Animating worlds"
+      },
+      "summary": {
+        "ko": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "en": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "658340e6816ffe4c",
+      "publishedAt": "2026-12-22T20:56:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.37917v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+        "en": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner"
+      },
+      "summary": {
+        "ko": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start",
+        "en": "General-purpose AI assistants are increasingly asked to plan electric-vehicle (EV) road trips, where a plausible-looking plan can strand a driver. We asked ChatGPT, Claude and Gemini, in their consumer web apps with web search on, to plan five EV road trips five times each (75 answers, 831 legs): a summer drive, a winter cross-country trip, a 6,000 lb tow, a winter crossing of the Rockies and a sparse-charger route. Every prompt fixed the same rules (start"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "485b3725f878d0a2",
       "publishedAt": "2026-12-22T19:00:00Z",
@@ -7817,160 +7971,6 @@
       "summary": {
         "ko": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
         "en": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "1798f2fcfed1b54d",
-      "publishedAt": "2026-11-16T18:41:01Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21565v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 58,
-      "title": {
-        "ko": "When Do Histology Foundation Models Need Geometric Test-Time Augmentation?",
-        "en": "When Do Histology Foundation Models Need Geometric Test-Time Augmentation?"
-      },
-      "summary": {
-        "ko": "Test-time augmentation (TTA) aggregates model predictions across multiple transformed views of an input during inference. Because histology images lack a canonical orientation, $D_4$ TTA---pooling across the 8 rotations and reflections of a square---is a standard default in computational pathology. However, the rise of self-supervised histology foundation models (FMs) with inherent rotational invariance calls its continued utility into question. We benchma",
-        "en": "Test-time augmentation (TTA) aggregates model predictions across multiple transformed views of an input during inference. Because histology images lack a canonical orientation, $D_4$ TTA---pooling across the 8 rotations and reflections of a square---is a standard default in computational pathology. However, the rise of self-supervised histology foundation models (FMs) with inherent rotational invariance calls its continued utility into question. We benchma"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2d7a5d6b20fff3cd",
-      "publishedAt": "2026-11-16T17:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Broadening access to AI for scientists",
-        "en": "Broadening access to AI for scientists"
-      },
-      "summary": {
-        "ko": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-        "en": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a38c84d88f37070e",
-      "publishedAt": "2026-11-16T16:07:43Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21310v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "Can AI Mature a Model's Geometry? Training-Free Weight Baking in LLMs",
-        "en": "Can AI Mature a Model's Geometry? Training-Free Weight Baking in LLMs"
-      },
-      "summary": {
-        "ko": "Can an AI make a trained language model more mature, in the sense of a better organized latent space, by looking only at the geometry of that space? An analyst model reads a fixed-size digest of topological descriptors of the layers of a frozen target and proposes a transformation, which closed-form ridge regression writes into the feed-forward weights without gradient training. Using lightweight models, 126 runs show that category purity rose on unseen wo",
-        "en": "Can an AI make a trained language model more mature, in the sense of a better organized latent space, by looking only at the geometry of that space? An analyst model reads a fixed-size digest of topological descriptors of the layers of a frozen target and proposes a transformation, which closed-form ridge regression writes into the feed-forward weights without gradient training. Using lightweight models, 126 runs show that category purity rose on unseen wo"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "35df672aa3f74672",
-      "publishedAt": "2026-11-16T16:02:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21299v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 85,
-      "title": {
-        "ko": "Turing Agent: Agentic Formal Verification for Mathematical Research",
-        "en": "Turing Agent: Agentic Formal Verification for Mathematical Research"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent ",
-        "en": "Large language models (LLMs) are rapidly advancing mathematical discovery, moving beyond benchmark-level problem solving to tackle frontier research problems. This progress is ushering mathematics into an era of proof abundance, raising a fundamental challenge: how can we ensure the correctness of the ever-growing volume of AI-generated proofs and transform them into trustworthy, machine-verified mathematical knowledge? We introduce Turing Agent, an agent "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "023be1edfca598ca",
-      "publishedAt": "2026-11-16T15:56:53Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21295v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "Deep Learning for Physicists: From Linear Regression to Reasoning Models",
-        "en": "Deep Learning for Physicists: From Linear Regression to Reasoning Models"
-      },
-      "summary": {
-        "ko": "These lecture notes are based on an introductory course on neural networks and deep learning that the author taught in the School of Mathematical Sciences at Queen Mary University of London in 2023/24 and 2024/25. The author, however, is a physicist, and it shows: wherever possible, ideas are explained with physical intuition rather than heavy formalism. Readers with a background in physics or mathematics who want a self-contained, introductory route into ",
-        "en": "These lecture notes are based on an introductory course on neural networks and deep learning that the author taught in the School of Mathematical Sciences at Queen Mary University of London in 2023/24 and 2024/25. The author, however, is a physicist, and it shows: wherever possible, ideas are explained with physical intuition rather than heavy formalism. Readers with a background in physics or mathematics who want a self-contained, introductory route into "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c20620a6a76d8665",
-      "publishedAt": "2026-11-16T14:54:41Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21201v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Möbius-Pseudorandomness for Algebraic Circuits",
-        "en": "Möbius-Pseudorandomness for Algebraic Circuits"
-      },
-      "summary": {
-        "ko": "We define a notion of Möbius-pseudorandomness for integer sequences generated by multivariate polynomials computed by small and simple algebraic circuits. This mirrors a related definition of Kalai that concerns boolean functions computed by small boolean circuits. We then prove Möbius-pseudorandomness results for polynomials computed by algebraic circuits with few multiplication gates (of any depth), for polynomials with small-dimensional partial derivati",
-        "en": "We define a notion of Möbius-pseudorandomness for integer sequences generated by multivariate polynomials computed by small and simple algebraic circuits. This mirrors a related definition of Kalai that concerns boolean functions computed by small boolean circuits. We then prove Möbius-pseudorandomness results for polynomials computed by algebraic circuits with few multiplication gates (of any depth), for polynomials with small-dimensional partial derivati"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "70ace9505a6df3ff",
-      "publishedAt": "2026-11-16T14:14:34Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.21142v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "Cassini ovals, translated polynomials, and the arithmetic of their discriminants and resultants",
-        "en": "Cassini ovals, translated polynomials, and the arithmetic of their discriminants and resultants"
-      },
-      "summary": {
-        "ko": "For a polynomial $f$, $a>0$ and $b,ω\\in\\mathbb{C}$, consider the translate $J^{(a,b,ω)}f(z)=f(z/a)-ωf(b/a)$. We show that for $f(x)=(x^{2}-1)^{n}$ and $ω=\\pm1$ every zero of $J^{(a,b,ω)}f$ lies on the Cassini oval $|z^{2}-a^{2}|=|b^{2}-a^{2}|$. We call these translates \\emph{Cassini polynomials} and give their zeros explicitly, prove that the zeros for $ω=1$ and $ω=-1$ strictly interlace on each component of the oval, and evaluate their discriminants and r",
-        "en": "For a polynomial $f$, $a>0$ and $b,ω\\in\\mathbb{C}$, consider the translate $J^{(a,b,ω)}f(z)=f(z/a)-ωf(b/a)$. We show that for $f(x)=(x^{2}-1)^{n}$ and $ω=\\pm1$ every zero of $J^{(a,b,ω)}f$ lies on the Cassini oval $|z^{2}-a^{2}|=|b^{2}-a^{2}|$. We call these translates \\emph{Cassini polynomials} and give their zeros explicitly, prove that the zeros for $ω=1$ and $ω=-1$ strictly interlace on each component of the oval, and evaluate their discriminants and r"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

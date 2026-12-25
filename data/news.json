@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:36:12.639030Z",
+  "generatedAt": "2026-12-25T02:33:31.496792Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "1018664393bed221",
+      "publishedAt": "2026-12-24T00:54:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40125v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 63,
+      "title": {
+        "ko": "Agentic $q$-Series and Modular Forms",
+        "en": "Agentic $q$-Series and Modular Forms"
+      },
+      "summary": {
+        "ko": "We demonstrate just how easily AI agents find, verify, and prove both known and new results for $q$-series and modular forms. This covers modular equations, partition congruences, dissections of generating functions, Nahm sums, tails of colored Jones polynomials, truncated theta series, and the circle method. All results are found and proved by AI agents when gently prompted. Further, the agents write the human-readable proofs as well as the Lean formaliza",
+        "en": "We demonstrate just how easily AI agents find, verify, and prove both known and new results for $q$-series and modular forms. This covers modular equations, partition congruences, dissections of generating functions, Nahm sums, tails of colored Jones polynomials, truncated theta series, and the circle method. All results are found and proved by AI agents when gently prompted. Further, the agents write the human-readable proofs as well as the Lean formaliza"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f091ad9bd148e67d",
+      "publishedAt": "2026-12-23T18:50:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39733v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "The Sharper Erdős-Turán Inequality",
+        "en": "The Sharper Erdős-Turán Inequality"
+      },
+      "summary": {
+        "ko": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this ",
+        "en": "We prove the sharp Erdős-Turán inequality for the equidistribution of the zeros of a polynomial in terms of its average size on the unit circle. The optimal constant is expressed in terms of a special value of a Dirichlet $L$-function, and equality holds exactly for polynomials whose zeros all coincide at a point of the unit circle. Our method uses tools from harmonic analysis, including extremal properties of Hilbert transforms. Using a variation of this "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "0737a353f16c99b2",
+      "publishedAt": "2026-12-23T18:12:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39654v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "Local theorem for primes in several bases",
+        "en": "Local theorem for primes in several bases"
+      },
+      "summary": {
+        "ko": "Let $s_q(n)$ denote the sum of the digits of $n$ in base $q$. We prove joint local central limit theorems for integers and primes satisfying $r$ simultaneous restrictions of the form \\[ s_{q_1}(n)=k_1,\\quad \\ldots,\\quad s_{q_r}(n)=k_r \\] for pairwise coprime bases $q_1, \\ldots, q_r$ uniformly in the admissible values of $k_1,\\ldots,k_r$. For integers, this extends the result of Drmota for two bases; for primes, it extends one of the results in our recent w",
+        "en": "Let $s_q(n)$ denote the sum of the digits of $n$ in base $q$. We prove joint local central limit theorems for integers and primes satisfying $r$ simultaneous restrictions of the form \\[ s_{q_1}(n)=k_1,\\quad \\ldots,\\quad s_{q_r}(n)=k_r \\] for pairwise coprime bases $q_1, \\ldots, q_r$ uniformly in the admissible values of $k_1,\\ldots,k_r$. For integers, this extends the result of Drmota for two bases; for primes, it extends one of the results in our recent w"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b299120253d4d2ae",
+      "publishedAt": "2026-12-23T17:14:17Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.39532v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Zero-freeness and Approximate Counting for Potts Antiferromagnets on Sparse Erdős-Rényi Random Graphs under Condensation",
+        "en": "Zero-freeness and Approximate Counting for Potts Antiferromagnets on Sparse Erdős-Rényi Random Graphs under Condensation"
+      },
+      "summary": {
+        "ko": "We study deterministic approximate counting for the $q$-state Potts antiferromagnet on sparse Erdős-Rényi random graphs $\\mathcal{G}(n, d/n)$. Fix an integer $q \\ge 2$ and a rational edge weight $w \\in [0, 1]$, with $q \\ge 3$ if $w = 0$. We give a fully polynomial-time approximation scheme (FPTAS) for the partition function with high probability for every fixed $d$ below the condensation threshold $d_{\\mathrm{cond}}(q, w)$. In particular, for any fixed $η>",
+        "en": "We study deterministic approximate counting for the $q$-state Potts antiferromagnet on sparse Erdős-Rényi random graphs $\\mathcal{G}(n, d/n)$. Fix an integer $q \\ge 2$ and a rational edge weight $w \\in [0, 1]$, with $q \\ge 3$ if $w = 0$. We give a fully polynomial-time approximation scheme (FPTAS) for the partition function with high probability for every fixed $d$ below the condensation threshold $d_{\\mathrm{cond}}(q, w)$. In particular, for any fixed $η>"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "83fd5b29b798a7c5",
       "publishedAt": "2026-12-23T15:18:59Z",
@@ -7883,94 +7971,6 @@
       "summary": {
         "ko": "We establish continuous versions of the improved Hölder and reverse Hölder inequalities for correlated Gaussian random vectors, where a finite covariance matrix is replaced by a covariance operator acting on a Hilbert space of parameter fields. Under operator comparisons between the covariance and the exponent multiplier, we prove both inequalities and characterize equality in terms of a compatible probability density on the underlying Gaussian space. We f",
         "en": "We establish continuous versions of the improved Hölder and reverse Hölder inequalities for correlated Gaussian random vectors, where a finite covariance matrix is replaced by a covariance operator acting on a Hilbert space of parameter fields. Under operator comparisons between the covariance and the exponent multiplier, we prove both inequalities and characterize equality in terms of a compatible probability density on the underlying Gaussian space. We f"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "bd98139b40ba8dfb",
-      "publishedAt": "2026-11-17T02:51:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.22110v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Real-Rootedness and Log-Concavity of Zigzag Eulerian Polynomials",
-        "en": "Real-Rootedness and Log-Concavity of Zigzag Eulerian Polynomials"
-      },
-      "summary": {
-        "ko": "We prove that the zigzag Eulerian polynomials have only real, negative, simple zeros, and hence strictly log-concave coefficients, settling the first two parts of a conjecture of Petersen and Zhuang. Real-rootedness in combinatorics is usually proved inside a single algebraic framework, such as interlacing or stability. Our proof rests on a different premise: different parts of a zero set become visible in different representations of the same polynomial, ",
-        "en": "We prove that the zigzag Eulerian polynomials have only real, negative, simple zeros, and hence strictly log-concave coefficients, settling the first two parts of a conjecture of Petersen and Zhuang. Real-rootedness in combinatorics is usually proved inside a single algebraic framework, such as interlacing or stability. Our proof rests on a different premise: different parts of a zero set become visible in different representations of the same polynomial, "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "3b3be741a87f5e21",
-      "publishedAt": "2026-11-17T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Introducing OpenAI for Chile",
-        "en": "Introducing OpenAI for Chile"
-      },
-      "summary": {
-        "ko": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-        "en": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "0e7f690aa4ff229b",
-      "publishedAt": "2026-11-17T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Strengthening NATO and allied cyber defenses with AI",
-        "en": "Strengthening NATO and allied cyber defenses with AI"
-      },
-      "summary": {
-        "ko": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-        "en": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b43ef08ac3ed4f7a",
-      "publishedAt": "2026-11-17T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/astra-law-6-2",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Astra for Law leads in legal intelligence",
-        "en": "Astra for Law leads in legal intelligence"
-      },
-      "summary": {
-        "ko": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-        "en": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

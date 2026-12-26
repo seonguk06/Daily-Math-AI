@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:33:31.496792Z",
+  "generatedAt": "2026-12-26T02:19:48.239945Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -58,6 +58,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "46c7cc2a346a8b7b",
+      "publishedAt": "2026-12-24T18:56:31Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "category": "ai",
+      "kind": "paper",
+      "score": 55,
+      "title": {
+        "ko": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "en": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+      },
+      "summary": {
+        "ko": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solv",
+        "en": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solv"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "4cf8d0a4398807ce",
+      "publishedAt": "2026-12-24T18:33:08Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41391v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 52,
+      "title": {
+        "ko": "CoreCalc: A Core Sequent Calculus Tool",
+        "en": "CoreCalc: A Core Sequent Calculus Tool"
+      },
+      "summary": {
+        "ko": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
+        "en": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "26d775e11e1f2b96",
+      "publishedAt": "2026-12-24T17:27:04Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41292v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+        "en": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents"
+      },
+      "summary": {
+        "ko": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from ",
+        "en": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f3abd9dfeaff1e78",
+      "publishedAt": "2026-12-24T15:49:03Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41157v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction",
+        "en": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable Student Orientation Prediction"
+      },
+      "summary": {
+        "ko": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the data but are not trained end-to-end for the purpose of prediction. We present the SOM-Attention Transformer (SAT) whic",
+        "en": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the data but are not trained end-to-end for the purpose of prediction. We present the SOM-Attention Transformer (SAT) whic"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "15c046cda837b9fd",
+      "publishedAt": "2026-12-24T14:32:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41057v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "Nesterov Policy Optimization",
+        "en": "Nesterov Policy Optimization"
+      },
+      "summary": {
+        "ko": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as",
+        "en": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "c404038cf4e5eec7",
+      "publishedAt": "2026-12-24T14:11:33Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41026v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",
+        "en": "Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks"
+      },
+      "summary": {
+        "ko": "Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. It is known that the same information is often represented in nonisomorphic forms. In this paper, we postulate that GNNs should be invariant/equivariant and expressive with respect to these variations. We introduce the notions of invariance/equivariance of GNNs with respect to these variations and prove that current GNN architectures are not invariant/equivar",
+        "en": "Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. It is known that the same information is often represented in nonisomorphic forms. In this paper, we postulate that GNNs should be invariant/equivariant and expressive with respect to these variations. We introduce the notions of invariance/equivariance of GNNs with respect to these variations and prove that current GNN architectures are not invariant/equivar"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "9687c870bf84bdde",
+      "publishedAt": "2026-12-24T11:49:38Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40840v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Small deviation probabilities and functional limit theorems for reduced critical Galton-Watson processes with possibly infinite variance",
+        "en": "Small deviation probabilities and functional limit theorems for reduced critical Galton-Watson processes with possibly infinite variance"
+      },
+      "summary": {
+        "ko": "We consider a critical Galton-Watson process in which the number of offspring of a particle may have infinite variance. We obtain an asymptotic formula for small deviation probabilities. We prove two functional limit theorems for reduced processes under two-sided restrictions on the population size at the final time. We determine the transition probabilities of the limiting Markov processes. Convergence is established in Skorokhod space with the $J_1$ topo",
+        "en": "We consider a critical Galton-Watson process in which the number of offspring of a particle may have infinite variance. We obtain an asymptotic formula for small deviation probabilities. We prove two functional limit theorems for reduced processes under two-sided restrictions on the population size at the final time. We determine the transition probabilities of the limiting Markov processes. Convergence is established in Skorokhod space with the $J_1$ topo"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "8efafba8a4117c65",
+      "publishedAt": "2026-12-24T10:18:25Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40722v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Symmetry oracles for integer factoring: reductions and sharp graph-size bounds",
+        "en": "Symmetry oracles for integer factoring: reductions and sharp graph-size bounds"
+      },
+      "summary": {
+        "ko": "We (Semiqlassical) study two questions about representing arithmetic symmetries. Which symmetry decisions suffice for integer factoring, and how many vertices does an ordinary graph need to retain a prescribed action? We give deterministic quasipolynomial-time Turing reductions from complete factoring to deciding whether explicit unmarked commutative finite free algebras over $\\mathbb{Z}/N$ admit an automorphism of determinant $-1$, and from splitting a pr",
+        "en": "We (Semiqlassical) study two questions about representing arithmetic symmetries. Which symmetry decisions suffice for integer factoring, and how many vertices does an ordinary graph need to retain a prescribed action? We give deterministic quasipolynomial-time Turing reductions from complete factoring to deciding whether explicit unmarked commutative finite free algebras over $\\mathbb{Z}/N$ admit an automorphism of determinant $-1$, and from splitting a pr"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "1018664393bed221",
       "publishedAt": "2026-12-24T00:54:07Z",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Small language models that run on a laptop are attractive for writing signal-processing code offline, but they make systematic errors on digital signal processing (DSP) conventions. We apply supervised fine-tuning (SFT) to the Gemma 4 edge models E2B and E4B with 66 checked examples covering 11 signal-processing MATLAB subtasks, using low-rank adaptation (LoRA) and quantized LoRA (QLoRA) on the integrated GPU (iGPU) of a laptop, and deploy the 8-bit intege",
         "en": "Small language models that run on a laptop are attractive for writing signal-processing code offline, but they make systematic errors on digital signal processing (DSP) conventions. We apply supervised fine-tuning (SFT) to the Gemma 4 edge models E2B and E4B with 66 checked examples covering 11 signal-processing MATLAB subtasks, using low-rank adaptation (LoRA) and quantized LoRA (QLoRA) on the integrated GPU (iGPU) of a laptop, and deploy the 8-bit intege"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8f6af8c44a4a1bfb",
-      "publishedAt": "2026-11-17T17:45:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Introducing GPT-6.2 Astra and Sol",
-        "en": "Introducing GPT-6.2 Astra and Sol"
-      },
-      "summary": {
-        "ko": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-        "en": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "b2d9bb85bee8398f",
-      "publishedAt": "2026-11-17T17:06:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.23080v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 59,
-      "title": {
-        "ko": "Colombo: A Frontier-to-Frontier Autoresearch System for Oracle-Based Optimization",
-        "en": "Colombo: A Frontier-to-Frontier Autoresearch System for Oracle-Based Optimization"
-      },
-      "summary": {
-        "ko": "Science advances from frontier to frontier as discoveries reshape what is known and create the basis for further discovery. We present Colombo, a self-organizing AI researcher that drives this renewal, first instantiated in oracle-based optimization. Here, the central question is how efficiently a problem class can be solved through a prescribed information interface and what costs no admissible algorithm can avoid. The gap between achievable guarantees an",
-        "en": "Science advances from frontier to frontier as discoveries reshape what is known and create the basis for further discovery. We present Colombo, a self-organizing AI researcher that drives this renewal, first instantiated in oracle-based optimization. Here, the central question is how efficiently a problem class can be solved through a prescribed information interface and what costs no admissible algorithm can avoid. The gap between achievable guarantees an"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d5acd0bb28837d14",
-      "publishedAt": "2026-11-17T17:03:02Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.23076v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Pareto-Informed Smart \"Predict, then Optimize\" for Multi-Objective Combinatorial Problems",
-        "en": "Pareto-Informed Smart \"Predict, then Optimize\" for Multi-Objective Combinatorial Problems"
-      },
-      "summary": {
-        "ko": "Many real-world planning applications, from logistics, routing to resource allocation, give rise to optimization problems that need to balance multiple, conflicting objectives. While machine learning is often used to predict the unknown parameters or costs of these problems, standard models trained on prediction accuracy can lead to suboptimal plans. Decision-Focused Learning (DFL) addresses this by integrating the downstream optimization task into the tra",
-        "en": "Many real-world planning applications, from logistics, routing to resource allocation, give rise to optimization problems that need to balance multiple, conflicting objectives. While machine learning is often used to predict the unknown parameters or costs of these problems, standard models trained on prediction accuracy can lead to suboptimal plans. Decision-Focused Learning (DFL) addresses this by integrating the downstream optimization task into the tra"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a7f1ea47e467465f",
-      "publishedAt": "2026-11-17T15:51:29Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.22965v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 61,
-      "title": {
-        "ko": "High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models",
-        "en": "High-Dimensional Black-Box Optimization via Guidance Sampling of Diffusion Models"
-      },
-      "summary": {
-        "ko": "Many real-world optimization problems involve optimizing black-box objectives for which only a limited number of evaluations are available. Bayesian optimization (BO) is a powerful framework for such problems, but its effectiveness often deteriorates in high-dimensional spaces. Recent work leverages diffusion models for black-box optimization, often through pre-training a reward-conditioned score network to steer generation towards high-reward samples. Alt",
-        "en": "Many real-world optimization problems involve optimizing black-box objectives for which only a limited number of evaluations are available. Bayesian optimization (BO) is a powerful framework for such problems, but its effectiveness often deteriorates in high-dimensional spaces. Recent work leverages diffusion models for black-box optimization, often through pre-training a reward-conditioned score network to steer generation towards high-reward samples. Alt"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4a6193c286c9f15f",
-      "publishedAt": "2026-11-17T14:52:57Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.22878v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies",
-        "en": "Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies"
-      },
-      "summary": {
-        "ko": "Reinforcement learning (RL) enables post-training of flow-based vision-language-action (VLA) policies by optimizing expected task return through environment interaction. However, this optimization raises two challenges: policy updates can alter the velocity-field geometry underlying the score approximation used for stochastic transitions, and sparse multi-task rollouts can yield uneven learning signals across tasks and advantage signs. We introduce an RL f",
-        "en": "Reinforcement learning (RL) enables post-training of flow-based vision-language-action (VLA) policies by optimizing expected task return through environment interaction. However, this optimization raises two challenges: policy updates can alter the velocity-field geometry underlying the score approximation used for stochastic transitions, and sparse multi-task rollouts can yield uneven learning signals across tasks and advantage signs. We introduce an RL f"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "232bfe0e04806767",
-      "publishedAt": "2026-11-17T11:41:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.22624v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "Stochastic Representation-Inspired Physics-Informed Neural Networks for Incompressible Fluid Flows",
-        "en": "Stochastic Representation-Inspired Physics-Informed Neural Networks for Incompressible Fluid Flows"
-      },
-      "summary": {
-        "ko": "The effectiveness of neural networks in solving partial differential equations depends not only on their approximation capability but also on the suitability of their representations for the underlying solutions. Motivated by stochastic integral representations of incompressible fluid flows and the associated Biot--Savart kernel, we propose a Biot--Savart-informed (i.e. physics-informed) neural network (BS-PINN) for the incompressible Navier--Stokes equati",
-        "en": "The effectiveness of neural networks in solving partial differential equations depends not only on their approximation capability but also on the suitability of their representations for the underlying solutions. Motivated by stochastic integral representations of incompressible fluid flows and the associated Biot--Savart kernel, we propose a Biot--Savart-informed (i.e. physics-informed) neural network (BS-PINN) for the incompressible Navier--Stokes equati"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "3047d7657748ea76",
-      "publishedAt": "2026-11-17T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "Introducing ChatGPT for Sales",
-        "en": "Introducing ChatGPT for Sales"
-      },
-      "summary": {
-        "ko": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-        "en": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c7fa397d8fe6413a",
-      "publishedAt": "2026-11-17T03:28:28Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.22143v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Continuous improved Hölder and reverse Hölder inequalities for Gaussian random vectors",
-        "en": "Continuous improved Hölder and reverse Hölder inequalities for Gaussian random vectors"
-      },
-      "summary": {
-        "ko": "We establish continuous versions of the improved Hölder and reverse Hölder inequalities for correlated Gaussian random vectors, where a finite covariance matrix is replaced by a covariance operator acting on a Hilbert space of parameter fields. Under operator comparisons between the covariance and the exponent multiplier, we prove both inequalities and characterize equality in terms of a compatible probability density on the underlying Gaussian space. We f",
-        "en": "We establish continuous versions of the improved Hölder and reverse Hölder inequalities for correlated Gaussian random vectors, where a finite covariance matrix is replaced by a covariance operator acting on a Hilbert space of parameter fields. Under operator comparisons between the covariance and the exponent multiplier, we prove both inequalities and characterize equality in terms of a compatible probability density on the underlying Gaussian space. We f"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

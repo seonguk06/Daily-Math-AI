@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:19:48.239945Z",
+  "generatedAt": "2026-12-27T01:29:05.505988Z",
   "demo": false,
   "health": {
     "ok": 8,
@@ -59,6 +59,28 @@
   ],
   "articles": [
     {
+      "id": "6bee473bee37275e",
+      "publishedAt": "2026-12-24T18:57:07Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 49,
+      "title": {
+        "ko": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+        "en": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure"
+      },
+      "summary": {
+        "ko": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. R",
+        "en": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. R"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "46c7cc2a346a8b7b",
       "publishedAt": "2026-12-24T18:56:31Z",
       "source": "arXiv",
@@ -103,6 +125,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "50296406c24cf7b2",
+      "publishedAt": "2026-12-24T17:59:09Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41338v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+        "en": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps"
+      },
+      "summary": {
+        "ko": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that prod",
+        "en": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. We introduce CDLM-Solver, a training-free sampler that prod"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "26d775e11e1f2b96",
       "publishedAt": "2026-12-24T17:27:04Z",
       "source": "arXiv",
@@ -125,6 +169,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "1b1ea49352c1f038",
+      "publishedAt": "2026-12-24T16:38:51Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41227v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems",
+        "en": "Parrot: Pareto-Guided Search for Compositional Perturbation Testing of Deep Learning Systems"
+      },
+      "summary": {
+        "ko": "Deep learning models remain vulnerable to input perturbations, particularly when multiple corruptions co-occur. Compositional robustness testing poses two challenges: the combinatorial growth of the perturbation space and identifying configurations that expose model weaknesses without severely distorting the inputs. We present Parrot, a Pareto-guided framework for configuration-level compositional robustness testing. Parrot formulates testing as bi-objecti",
+        "en": "Deep learning models remain vulnerable to input perturbations, particularly when multiple corruptions co-occur. Compositional robustness testing poses two challenges: the combinatorial growth of the perturbation space and identifying configurations that expose model weaknesses without severely distorting the inputs. We present Parrot, a Pareto-guided framework for configuration-level compositional robustness testing. Parrot formulates testing as bi-objecti"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5b2ccfa473a2acb6",
+      "publishedAt": "2026-12-24T16:08:03Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41191v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+        "en": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation"
+      },
+      "summary": {
+        "ko": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off between enforcing orthogonality in the weight matrices and adapting to new tasks. We also find that (1) regularization can preserve plasticity e",
+        "en": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off between enforcing orthogonality in the weight matrices and adapting to new tasks. We also find that (1) regularization can preserve plasticity e"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "f3abd9dfeaff1e78",
       "publishedAt": "2026-12-24T15:49:03Z",
       "source": "arXiv",
@@ -139,6 +227,28 @@
       "summary": {
         "ko": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the data but are not trained end-to-end for the purpose of prediction. We present the SOM-Attention Transformer (SAT) whic",
         "en": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the data but are not trained end-to-end for the purpose of prediction. We present the SOM-Attention Transformer (SAT) whic"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e0bbe030dd64bc15",
+      "publishedAt": "2026-12-24T14:42:37Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41065v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 45,
+      "title": {
+        "ko": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+        "en": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding"
+      },
+      "summary": {
+        "ko": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on t",
+        "en": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on t"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -191,6 +301,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "cbdbc34ecf2ca907",
+      "publishedAt": "2026-12-24T13:24:27Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40963v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Graph bootstrap percolation on the hypercube",
+        "en": "Graph bootstrap percolation on the hypercube"
+      },
+      "summary": {
+        "ko": "Let $F$ be a fixed subgraph of a hypercube with minimum degree $δ(F)$ at least $2$. We prove that the critical probability for a $p$-random subgraph of $Q_n$ to percolate in $Q_n$ under $F$-bootstrap percolation is $1/2+o(1)$. Moreover, we establish a hitting-time version of this result. In the random graph process on $Q_n$, with high probability, the first time at which the graph percolates coincides with the first time at which its minimum degree reaches",
+        "en": "Let $F$ be a fixed subgraph of a hypercube with minimum degree $δ(F)$ at least $2$. We prove that the critical probability for a $p$-random subgraph of $Q_n$ to percolate in $Q_n$ under $F$-bootstrap percolation is $1/2+o(1)$. Moreover, we establish a hitting-time version of this result. In the random graph process on $Q_n$, with high probability, the first time at which the graph percolates coincides with the first time at which its minimum degree reaches"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "9687c870bf84bdde",
       "publishedAt": "2026-12-24T11:49:38Z",
       "source": "arXiv",
@@ -213,6 +345,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "4a416bcd3549f43d",
+      "publishedAt": "2026-12-24T11:35:18Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40824v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Geometric Ricci condition for free difference quotients",
+        "en": "Geometric Ricci condition for free difference quotients"
+      },
+      "summary": {
+        "ko": "We study the free difference quotient Laplacian associated with a self-adjoint tuple admitting Lipschitz conjugate variables in the sense of Dabrowski (2014). We prove that the intrinsic curvature-dimension condition $\\mathrm{CD}(K,\\infty)$, introduced by the first author (2026) and expressed as a lower bound on the noncommutative Jacobian of the conjugate variables, implies the geometric Ricci condition $\\mathrm{GRic}(K)$ in the sense of Li, Junge and LaR",
+        "en": "We study the free difference quotient Laplacian associated with a self-adjoint tuple admitting Lipschitz conjugate variables in the sense of Dabrowski (2014). We prove that the intrinsic curvature-dimension condition $\\mathrm{CD}(K,\\infty)$, introduced by the first author (2026) and expressed as a lower bound on the noncommutative Jacobian of the conjugate variables, implies the geometric Ricci condition $\\mathrm{GRic}(K)$ in the sense of Li, Junge and LaR"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "8efafba8a4117c65",
       "publishedAt": "2026-12-24T10:18:25Z",
       "source": "arXiv",
@@ -227,6 +381,28 @@
       "summary": {
         "ko": "We (Semiqlassical) study two questions about representing arithmetic symmetries. Which symmetry decisions suffice for integer factoring, and how many vertices does an ordinary graph need to retain a prescribed action? We give deterministic quasipolynomial-time Turing reductions from complete factoring to deciding whether explicit unmarked commutative finite free algebras over $\\mathbb{Z}/N$ admit an automorphism of determinant $-1$, and from splitting a pr",
         "en": "We (Semiqlassical) study two questions about representing arithmetic symmetries. Which symmetry decisions suffice for integer factoring, and how many vertices does an ordinary graph need to retain a prescribed action? We give deterministic quasipolynomial-time Turing reductions from complete factoring to deciding whether explicit unmarked commutative finite free algebras over $\\mathbb{Z}/N$ admit an automorphism of determinant $-1$, and from splitting a pr"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "3072036f1cd99ab3",
+      "publishedAt": "2026-12-24T10:04:15Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.40705v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "A proof of the density Hales-Jewett theorem",
+        "en": "A proof of the density Hales-Jewett theorem"
+      },
+      "summary": {
+        "ko": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions.",
+        "en": "We give a fully self-contained combinatorial proof of the density Hales-Jewett theorem by induction on the alphabet size, packing subspaces in individual sections of insensitive sets and using double counting of substitutions."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
         "en": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "6f1bad60bd0d37eb",
-      "publishedAt": "2026-11-18T09:43:44Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24128v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Central limit theorem for linear eigenvalue statistics of random spatial networks",
-        "en": "Central limit theorem for linear eigenvalue statistics of random spatial networks"
-      },
-      "summary": {
-        "ko": "The random connection model provides a flexible framework for spatial networks in which connectivity is determined by both geometry and randomness. Its vertices form a Poisson point process, and pairs are connected independently, conditional on their positions, with distance-dependent probabilities. This generalizes the hard distance threshold of random geometric graphs and accommodates long-range connections. We also consider a weighted extension in which",
-        "en": "The random connection model provides a flexible framework for spatial networks in which connectivity is determined by both geometry and randomness. Its vertices form a Poisson point process, and pairs are connected independently, conditional on their positions, with distance-dependent probabilities. This generalizes the hard distance threshold of random geometric graphs and accommodates long-range connections. We also consider a weighted extension in which"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "58da586369f33999",
-      "publishedAt": "2026-11-18T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "category": "ai",
-      "kind": "article",
-      "score": 48,
-      "title": {
-        "ko": "Research acceleration: The jagged frontier",
-        "en": "Research acceleration: The jagged frontier"
-      },
-      "summary": {
-        "ko": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-        "en": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "53d809d7420a3923",
-      "publishedAt": "2026-11-18T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "category": "ai",
-      "kind": "article",
-      "score": 47,
-      "title": {
-        "ko": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-        "en": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise"
-      },
-      "summary": {
-        "ko": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-        "en": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "99be0c0a7e074380",
-      "publishedAt": "2026-11-18T06:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Managing frontier AI risk: From training to deployment",
-        "en": "Managing frontier AI risk: From training to deployment"
-      },
-      "summary": {
-        "ko": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-        "en": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a1de396d3910fa2e",
-      "publishedAt": "2026-11-18T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "category": "ai",
-      "kind": "article",
-      "score": 58,
-      "title": {
-        "ko": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT"
-      },
-      "summary": {
-        "ko": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-        "en": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "68ddb817fe4001c0",
-      "publishedAt": "2026-11-18T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Advancing chip design with OpenAI models",
-        "en": "Advancing chip design with OpenAI models"
-      },
-      "summary": {
-        "ko": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-        "en": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ec56b5eff9affb1c",
-      "publishedAt": "2026-11-18T00:00:00Z",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "category": "ai",
-      "kind": "article",
-      "score": 37,
-      "title": {
-        "ko": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-        "en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers"
-      },
-      "summary": {
-        "ko": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-        "en": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "cb9af4741aba60de",
-      "publishedAt": "2026-11-17T18:47:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.23205v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 54,
-      "title": {
-        "ko": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU",
-        "en": "Fine-Tuning Gemma 4 Edge Models for MATLAB Signal-Processing Code with SFT and QLoRA on a Laptop iGPU"
-      },
-      "summary": {
-        "ko": "Small language models that run on a laptop are attractive for writing signal-processing code offline, but they make systematic errors on digital signal processing (DSP) conventions. We apply supervised fine-tuning (SFT) to the Gemma 4 edge models E2B and E4B with 66 checked examples covering 11 signal-processing MATLAB subtasks, using low-rank adaptation (LoRA) and quantized LoRA (QLoRA) on the integrated GPU (iGPU) of a laptop, and deploy the 8-bit intege",
-        "en": "Small language models that run on a laptop are attractive for writing signal-processing code offline, but they make systematic errors on digital signal processing (DSP) conventions. We apply supervised fine-tuning (SFT) to the Gemma 4 edge models E2B and E4B with 66 checked examples covering 11 signal-processing MATLAB subtasks, using low-rank adaptation (LoRA) and quantized LoRA (QLoRA) on the integrated GPU (iGPU) of a laptop, and deploy the 8-bit intege"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

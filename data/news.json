@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:29:05.505988Z",
+  "generatedAt": "2026-12-28T02:07:48.550956Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -103,6 +103,50 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "f2d3beb8f80b4ce6",
+      "publishedAt": "2026-12-24T18:55:17Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+        "en": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution"
+      },
+      "summary": {
+        "ko": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-bas",
+        "en": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-bas"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d48c05d215a6e186",
+      "publishedAt": "2026-12-24T18:43:14Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+        "en": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss"
+      },
+      "summary": {
+        "ko": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean cont",
+        "en": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean cont"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "4cf8d0a4398807ce",
       "publishedAt": "2026-12-24T18:33:08Z",
       "source": "arXiv",
@@ -117,6 +161,50 @@
       "summary": {
         "ko": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students.",
         "en": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and complete. The tool has been used for several years as a gentle introduction to propositional logic and automated reasoning in courses for computer science students."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "f5937911f916b11a",
+      "publishedAt": "2026-12-24T18:33:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41390v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients",
+        "en": "A criterion for the concentration of zeros of orthogonal polynomials on the unit circle, and random Verblunsky coefficients"
+      },
+      "summary": {
+        "ko": "Let $Φ_n$ be the monic orthogonal polynomials of a nontrivial probability measure on the unit circle $\\mathbb{T}$, and let $(α_n)_{n\\ge0}$ be its Verblunsky coefficients. All the zeros of $Φ_n$ lie in the unit disc. We prove the following criterion: the zeros concentrate at $\\mathbb{T}$ (that is, for every $r < 1$ the proportion of zeros in the disc $\\{|z|\\le r\\}$ tends to zero) if and only if there is a sequence of indices $l_n\\sim n$ such that $\\log(1/|α",
+        "en": "Let $Φ_n$ be the monic orthogonal polynomials of a nontrivial probability measure on the unit circle $\\mathbb{T}$, and let $(α_n)_{n\\ge0}$ be its Verblunsky coefficients. All the zeros of $Φ_n$ lie in the unit disc. We prove the following criterion: the zeros concentrate at $\\mathbb{T}$ (that is, for every $r < 1$ the proportion of zeros in the disc $\\{|z|\\le r\\}$ tends to zero) if and only if there is a sequence of indices $l_n\\sim n$ such that $\\log(1/|α"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ce7554ac23d94900",
+      "publishedAt": "2026-12-24T18:06:21Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41354v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions",
+        "en": "Criteria for the quasi-Riemann hypothesis for automorphic $L$-functions"
+      },
+      "summary": {
+        "ko": "We study the quasi-Riemann hypothesis (QRH), a zero-free half-plane $\\operatorname{Re}s>Θ$ with some $Θ < 1$, for automorphic $L$-functions $L(s,π)$ of degree $\\ge2$. Our main result is a matrix-valued criterion for QRH based on Rankin--Selberg theory. For pairwise non-isomorphic cuspidal $π_1,\\dots,π_m$, the coefficients of the $L(s,π_i\\times\\tildeπ_j)$ at each unramified prime power form a positive semi-definite matrix of rank one, without the Ramanujan ",
+        "en": "We study the quasi-Riemann hypothesis (QRH), a zero-free half-plane $\\operatorname{Re}s>Θ$ with some $Θ < 1$, for automorphic $L$-functions $L(s,π)$ of degree $\\ge2$. Our main result is a matrix-valued criterion for QRH based on Rankin--Selberg theory. For pairwise non-isomorphic cuspidal $π_1,\\dots,π_m$, the coefficients of the $L(s,π_i\\times\\tildeπ_j)$ at each unramified prime power form a positive semi-definite matrix of rank one, without the Ramanujan "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -257,6 +345,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "0491c3c17fdcea29",
+      "publishedAt": "2026-12-24T14:41:40Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41064v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition",
+        "en": "Geometry-First Pretraining: Distilling Environment-Invariant Skeleton Structure into Lightweight Convolutional WiFi CSI Encoders for Cross-Environment Activity Recognition"
+      },
+      "summary": {
+        "ko": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi (27 categories, four environments), within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471. A three-modality attribution localizes the failure to the CSI observation layer: action semantics are environment-invariant (skeleton 0.9973 LODO, mmWave 0.5185, CSI 0.2471), and two falsifications close the zero-label route. Our alternative is geome",
+        "en": "Cross-environment deployment is a central WiFi CSI bottleneck: on MMFi (27 categories, four environments), within-domain accuracy is 0.9386 while zero-shot leave-one-environment-out (LODO) collapses to 0.2471. A three-modality attribution localizes the failure to the CSI observation layer: action semantics are environment-invariant (skeleton 0.9973 LODO, mmWave 0.5185, CSI 0.2471), and two falsifications close the zero-label route. Our alternative is geome"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "15c046cda837b9fd",
       "publishedAt": "2026-12-24T14:32:00Z",
       "source": "arXiv",
@@ -279,6 +389,28 @@
       "languageQuality": "source-only"
     },
     {
+      "id": "dc73e2d72841c973",
+      "publishedAt": "2026-12-24T14:11:57Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41028v1",
+      "category": "proof",
+      "kind": "paper",
+      "score": 42,
+      "title": {
+        "ko": "An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers",
+        "en": "An Unconditional All-$N$ Closed-Form Upper Bound for Finite Sidon Sets, Quantitative Modular Equidistribution, and Symmetric Window-and-Table Barriers"
+      },
+      "summary": {
+        "ko": "Let $h(N)$ be the maximum size of a Sidon subset of $\\{1,\\dots,N\\}$ (Erdős #30; Green #31; Tao 5a, $C_{5a}:=\\limsup_{N\\to\\infty}(h(N)-\\sqrt{N})/N^{1/4}$). Carter, O'Bryant, and Tao (arXiv:2610.36207v2) proved $C_{5a} \\le \\frac{2\\sqrt{2}}{3}$ via window-and-table (WT) triples and $h(N) \\le \\sqrt{N}+0.945 N^{1/4}+0.447$ for all $N$ via tables; Umaru (PALOMAR-2026-12-05-000029) formalized $\\sqrt{N}+\\frac{2\\sqrt{2}}{3}N^{1/4}+\\frac{4}{9}$ in Lean 4 for $N \\ge ",
+        "en": "Let $h(N)$ be the maximum size of a Sidon subset of $\\{1,\\dots,N\\}$ (Erdős #30; Green #31; Tao 5a, $C_{5a}:=\\limsup_{N\\to\\infty}(h(N)-\\sqrt{N})/N^{1/4}$). Carter, O'Bryant, and Tao (arXiv:2610.36207v2) proved $C_{5a} \\le \\frac{2\\sqrt{2}}{3}$ via window-and-table (WT) triples and $h(N) \\le \\sqrt{N}+0.945 N^{1/4}+0.447$ for all $N$ via tables; Umaru (PALOMAR-2026-12-05-000029) formalized $\\sqrt{N}+\\frac{2\\sqrt{2}}{3}N^{1/4}+\\frac{4}{9}$ in Lean 4 for $N \\ge "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
       "id": "c404038cf4e5eec7",
       "publishedAt": "2026-12-24T14:11:33Z",
       "source": "arXiv",
@@ -293,6 +425,50 @@
       "summary": {
         "ko": "Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. It is known that the same information is often represented in nonisomorphic forms. In this paper, we postulate that GNNs should be invariant/equivariant and expressive with respect to these variations. We introduce the notions of invariance/equivariance of GNNs with respect to these variations and prove that current GNN architectures are not invariant/equivar",
         "en": "Graph Neural Networks (GNNs) leverage the topology of graphs to learn informative representations. It is known that the same information is often represented in nonisomorphic forms. In this paper, we postulate that GNNs should be invariant/equivariant and expressive with respect to these variations. We introduce the notions of invariance/equivariance of GNNs with respect to these variations and prove that current GNN architectures are not invariant/equivar"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "a8e873de9c7025e6",
+      "publishedAt": "2026-12-24T14:10:39Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41025v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Far-apart Erdős--Pósa Property of Tree Minors",
+        "en": "Far-apart Erdős--Pósa Property of Tree Minors"
+      },
+      "summary": {
+        "ko": "We prove that trees have the far-apart Erdős--Pósa property. More precisely, for each tree $T$, there exist functions $f,g:\\mathbb{N}\\rightarrow \\mathbb{N}$ such that, for all $k,d\\in \\mathbb{N}$ and every graph $G$, either $G$ has $k$ subgraphs that are pairwise at distance greater than $d$ and each contains $T$ as a minor, or there exists $X\\subseteq V(G)$ with $|X|\\leqslant f(k)$ such that $G-B_G(X,g(d))$ is $T$ minor-free, where $B_G(X,r)$ is the set o",
+        "en": "We prove that trees have the far-apart Erdős--Pósa property. More precisely, for each tree $T$, there exist functions $f,g:\\mathbb{N}\\rightarrow \\mathbb{N}$ such that, for all $k,d\\in \\mathbb{N}$ and every graph $G$, either $G$ has $k$ subgraphs that are pairwise at distance greater than $d$ and each contains $T$ as a minor, or there exists $X\\subseteq V(G)$ with $|X|\\leqslant f(k)$ such that $G-B_G(X,g(d))$ is $T$ minor-free, where $B_G(X,r)$ is the set o"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2894fe111ebb51b4",
+      "publishedAt": "2026-12-24T14:09:00Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.41021v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Negut's composition-series and purity conjectures for quantum loop algebras",
+        "en": "Negut's composition-series and purity conjectures for quantum loop algebras"
+      },
+      "summary": {
+        "ko": "We prove Negut's composition-series conjecture for quantum loop algebras of finite type when $q$ has infinite order. For a generic deformation the Jantzen layers of a standard module are semisimple. In every quotient of the $k$th layer, each prescribed highest $\\ell$-weight vector has maximal normalized shuffle order $k$. We realize the residue pairing by intersections of flags and use local hard Lefschetz to determine the degrees of the multiplicity space",
+        "en": "We prove Negut's composition-series conjecture for quantum loop algebras of finite type when $q$ has infinite order. For a generic deformation the Jantzen layers of a standard module are semisimple. In every quotient of the $k$th layer, each prescribed highest $\\ell$-weight vector has maximal normalized shuffle order $k$. We realize the residue pairing by intersections of flags and use local hard Lefschetz to determine the degrees of the multiplicity space"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Most existing approaches enhance mathematical reasoning in large language models (LLMs) as a monolithic capability, despite the fact that different mathematical problems require different reasoning skills. Recent work has explored a more fine-grained perspective by decomposing mathematical reasoning into atomic skills and developing specialized modules for individual capabilities. However, how to effectively utilize these atomic abilities remains underexpl",
         "en": "Most existing approaches enhance mathematical reasoning in large language models (LLMs) as a monolithic capability, despite the fact that different mathematical problems require different reasoning skills. Recent work has explored a more fine-grained perspective by decomposing mathematical reasoning into atomic skills and developing specialized modules for individual capabilities. However, how to effectively utilize these atomic abilities remains underexpl"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c02facc072b9db22",
-      "publishedAt": "2026-11-18T17:59:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24830v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 57,
-      "title": {
-        "ko": "A Foundation Model to Measure and Predict Human Behaviour",
-        "en": "A Foundation Model to Measure and Predict Human Behaviour"
-      },
-      "summary": {
-        "ko": "Large language models (LLMs) are increasingly used to infer psychological attributes, predict individual behaviour, and simulate human populations. However, despite generating plausible responses, they often misrepresent individuals and distort population statistics. Here we introduce Chiron, a foundation model to measure and predict human behaviour. We jointly fine-tune an LLM to represent psychological constructs, predict individual behaviour, and align ",
-        "en": "Large language models (LLMs) are increasingly used to infer psychological attributes, predict individual behaviour, and simulate human populations. However, despite generating plausible responses, they often misrepresent individuals and distort population statistics. Here we introduce Chiron, a foundation model to measure and predict human behaviour. We jointly fine-tune an LLM to represent psychological constructs, predict individual behaviour, and align "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2f29fb1ea997d9d1",
-      "publishedAt": "2026-11-18T17:42:23Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24799v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Prognosis Without Prediction: The Intrinsic Geometry of Survival",
-        "en": "Prognosis Without Prediction: The Intrinsic Geometry of Survival"
-      },
-      "summary": {
-        "ko": "Modeling systemic failure in high-dimensional environments is fundamentally limited by supervised algorithms that attempt to predict sparse, noisy or censored endpoints. To break this reliance on explicit outcome regression, we engineered the Self-Organizing Survival Manifolds (SOSM) framework, a deep learning architecture that decouples unsupervised representation learning from survival labels and treats time-to-event progression as an emergent geometric ",
-        "en": "Modeling systemic failure in high-dimensional environments is fundamentally limited by supervised algorithms that attempt to predict sparse, noisy or censored endpoints. To break this reliance on explicit outcome regression, we engineered the Self-Organizing Survival Manifolds (SOSM) framework, a deep learning architecture that decouples unsupervised representation learning from survival labels and treats time-to-event progression as an emergent geometric "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ec94fde14b2652aa",
-      "publishedAt": "2026-11-18T16:45:19Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24728v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 62,
-      "title": {
-        "ko": "How Generative Models Generate: A Concise Guide to the Generative AI Landscape",
-        "en": "How Generative Models Generate: A Concise Guide to the Generative AI Landscape"
-      },
-      "summary": {
-        "ko": "The rapidly expanding generative AI landscape brings together methods that differ in architecture, learning objective, mathematical representation and sampling procedure. A concise, selectively organised technical guide can provide an accessible starting point for developing a coherent understanding of this increasingly complex landscape. This article takes a generation-centred approach, connecting how models produce new observations with the modelling and",
-        "en": "The rapidly expanding generative AI landscape brings together methods that differ in architecture, learning objective, mathematical representation and sampling procedure. A concise, selectively organised technical guide can provide an accessible starting point for developing a coherent understanding of this increasingly complex landscape. This article takes a generation-centred approach, connecting how models produce new observations with the modelling and"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4d7a3df4b48dc75d",
-      "publishedAt": "2026-11-18T15:51:40Z",
-      "source": "Quanta Magazine",
-      "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118",
-      "category": "math",
-      "kind": "article",
-      "score": 51,
-      "title": {
-        "ko": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-        "en": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds"
-      },
-      "summary": {
-        "ko": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical Worlds first appeared on Quanta Magazine",
-        "en": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical Worlds first appeared on Quanta Magazine"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2e6cfdff601bc89d",
-      "publishedAt": "2026-11-18T14:57:06Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24557v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "The geometry of neural network decision boundaries",
-        "en": "The geometry of neural network decision boundaries"
-      },
-      "summary": {
-        "ko": "Artificial neural networks (ANNs) are built using well-understood mathematical operations, yet their complex nature poses significant challenges to intuitively understanding their decision-making processes. This work introduces a method for visualizing and measuring ANN decision boundary geometry directly in the high-dimensional input space, avoiding distortions found with traditional projection-based techniques. We analyze boundary curvatures and distance",
-        "en": "Artificial neural networks (ANNs) are built using well-understood mathematical operations, yet their complex nature poses significant challenges to intuitively understanding their decision-making processes. This work introduces a method for visualizing and measuring ANN decision boundary geometry directly in the high-dimensional input space, avoiding distortions found with traditional projection-based techniques. We analyze boundary curvatures and distance"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "a1fe07c7b38803ab",
-      "publishedAt": "2026-11-18T14:53:42Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24552v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 51,
-      "title": {
-        "ko": "NaviGATE: Noise-Aware Dual-View Generation for Multimodal Knowledge Graph Reasoning",
-        "en": "NaviGATE: Noise-Aware Dual-View Generation for Multimodal Knowledge Graph Reasoning"
-      },
-      "summary": {
-        "ko": "Multimodal knowledge graph reasoning (MKGR) aims to infer missing facts by jointly exploiting relational structures, textual descriptions, and visual evidence. Existing embedding-based methods effectively capture graph topology, but their fixed multimodal representations are less effective for query-specific fine-grained semantic reasoning, while generation-based methods are vulnerable to noisy retrieval and may produce invalid entities. To address these c",
-        "en": "Multimodal knowledge graph reasoning (MKGR) aims to infer missing facts by jointly exploiting relational structures, textual descriptions, and visual evidence. Existing embedding-based methods effectively capture graph topology, but their fixed multimodal representations are less effective for query-specific fine-grained semantic reasoning, while generation-based methods are vulnerable to noisy retrieval and may produce invalid entities. To address these c"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d55f20934db9f968",
-      "publishedAt": "2026-11-18T12:22:24Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24315v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Finding four vertices of a square of area $n$ in a grid by geometric construction",
-        "en": "Finding four vertices of a square of area $n$ in a grid by geometric construction"
-      },
-      "summary": {
-        "ko": "In this study, we consider geometric construction in an infinite square grid. Our purpose is to find efficient methods for constructing a square of area $n\\in\\mathbb{N}$ based on arithmetic properties of the sum of squares. As a consequence, for each $n\\in\\mathbb{N}$, we derive the optimal number of construction steps required to determine the four vertices of the square. Furthermore, we classify all positive integers into three classes according to these ",
-        "en": "In this study, we consider geometric construction in an infinite square grid. Our purpose is to find efficient methods for constructing a square of area $n\\in\\mathbb{N}$ based on arithmetic properties of the sum of squares. As a consequence, for each $n\\in\\mathbb{N}$, we derive the optimal number of construction steps required to determine the four vertices of the square. Furthermore, we classify all positive integers into three classes according to these "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "184d931227f2504d",
-      "publishedAt": "2026-11-18T10:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "category": "ai",
-      "kind": "article",
-      "score": 42,
-      "title": {
-        "ko": "The Silent Consensus",
-        "en": "The Silent Consensus"
-      },
-      "summary": {
-        "ko": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-        "en": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

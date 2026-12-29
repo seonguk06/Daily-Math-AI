@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:07:48.550956Z",
+  "generatedAt": "2026-12-29T04:13:09.316425Z",
   "demo": false,
   "health": {
-    "ok": 7,
-    "failed": 1
+    "ok": 8,
+    "failed": 0
   },
   "sources": [
     {
@@ -58,6 +58,204 @@
     }
   ],
   "articles": [
+    {
+      "id": "626a9cf1fa76876d",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "category": "ai",
+      "kind": "article",
+      "score": 46,
+      "title": {
+        "ko": "Dedicated cryptanalysis safeguards for Gemini",
+        "en": "Dedicated cryptanalysis safeguards for Gemini"
+      },
+      "summary": {
+        "ko": "Dedicated cryptanalysis safeguards for Gemini",
+        "en": "Dedicated cryptanalysis safeguards for Gemini"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "e1997e9f0c1bc810",
+      "publishedAt": "2026-12-26T17:53:42Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42961v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 51,
+      "title": {
+        "ko": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering",
+        "en": "CORVA: Contract-Orchestrated Visual Agents for Machine Learning Engineering"
+      },
+      "summary": {
+        "ko": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does not establish that exported predictions satisfy these requirements. The controller must decide whether to improve the model or repair its delivery, while retai",
+        "en": "Machine learning engineering agents automate model development by writing code, running experiments and refining candidate solutions. In visual tasks, this workflow must also preserve record identities, image geometry and evaluator formats as outputs pass between stages. A high validation score does not establish that exported predictions satisfy these requirements. The controller must decide whether to improve the model or repair its delivery, while retai"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "43e447b7f12145be",
+      "publishedAt": "2026-12-26T17:53:23Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42960v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires",
+        "en": "Machine Learning-Based Damage Probability Assessment of Structures in Wildland-Urban Interface Fires"
+      },
+      "summary": {
+        "ko": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration, and key challenges remain in representing physical fire exposure pathways and evaluating generalizability across independent incidents. This study develops an",
+        "en": "Wildland-urban interface (WUI) fires pose growing threats to communities, creating a need for reliable estimates of structure-level damage probability to support pre-fire risk assessment and mitigation planning. Few published data-driven studies report both discrimination and probability calibration, and key challenges remain in representing physical fire exposure pathways and evaluating generalizability across independent incidents. This study develops an"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "d60a2b0e1577abf5",
+      "publishedAt": "2026-12-26T16:50:40Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42926v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 75,
+      "title": {
+        "ko": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
+        "en": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs"
+      },
+      "summary": {
+        "ko": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and",
+        "en": "Large language models (LLMs) have shown promising capabilities in mathematical reasoning, yet their reliability remains challenging due to reasoning failures in generated proofs. Geometry proof tasks further amplify this challenge as they require multimodal understanding of diagrams and texts and logically consistent intermediate reasoning. In this work, we first analyze LLM-generated geometry proofs to characterize recurring reasoning failure patterns and"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "817d75082a605c8d",
+      "publishedAt": "2026-12-26T16:17:05Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42913v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 46,
+      "title": {
+        "ko": "A variable-length Gray encoding of unbounded integers with a tuned base for evolutionary algorithms",
+        "en": "A variable-length Gray encoding of unbounded integers with a tuned base for evolutionary algorithms"
+      },
+      "summary": {
+        "ko": "Natural-number variables without a known upper bound force binary evolutionary algorithms (EAs) to fix a word length. We propose $Vb$, a variable-length Gray encoding of the natural numbers in base $b$, as a genotype that needs no range. $Vb$ lists all finite base-$b$ strings by length and orders the strings of each length along a modular Gray code whose leading digit is incremented. The result is a bijection between the natural numbers and all finite base",
+        "en": "Natural-number variables without a known upper bound force binary evolutionary algorithms (EAs) to fix a word length. We propose $Vb$, a variable-length Gray encoding of the natural numbers in base $b$, as a genotype that needs no range. $Vb$ lists all finite base-$b$ strings by length and orders the strings of each length along a modular Gray code whose leading digit is incremented. The result is a bijection between the natural numbers and all finite base"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "759cacabf5d44339",
+      "publishedAt": "2026-12-26T10:54:44Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42724v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "Multiplicative Policy Optimization Algorithm for Reinforcement Learning",
+        "en": "Multiplicative Policy Optimization Algorithm for Reinforcement Learning"
+      },
+      "summary": {
+        "ko": "Stable policy improvement is a central challenge in policy-based reinforcement learning. Trust Region Policy Optimization (TRPO) obtains a policy-improvement bound by replacing the candidate-policy state-visitation distribution in the performance-difference formula with the current-policy distribution, and controlling the approximation through a Kullback-Leibler (KL) trust region. Proximal Policy Optimization (PPO) replaces the constrained update with a cl",
+        "en": "Stable policy improvement is a central challenge in policy-based reinforcement learning. Trust Region Policy Optimization (TRPO) obtains a policy-improvement bound by replacing the candidate-policy state-visitation distribution in the performance-difference formula with the current-policy distribution, and controlling the approximation through a Kullback-Leibler (KL) trust region. Proximal Policy Optimization (PPO) replaces the constrained update with a cl"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5f858880806be798",
+      "publishedAt": "2026-12-26T07:54:26Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42618v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 75,
+      "title": {
+        "ko": "HOLON: Holographic Fast-Weight Relativistic Optimization for Transformer and Post-Transformer Language Models",
+        "en": "HOLON: Holographic Fast-Weight Relativistic Optimization for Transformer and Post-Transformer Language Models"
+      },
+      "summary": {
+        "ko": "Orthogonalized matrix optimizers such as Muon have recently displaced AdamW as the frontier choice for language model pretraining, yet they suffer from three structural limitations: an $O(m^3)$ Newton-Schulz scaling bottleneck on CPU and wide matrices, sensitivity to non-uniform layer curvature in post-Transformer architectures, and a fixed isotropic step geometry that ignores local curvature and uphill energy dissipation. We introduce HOLON (Holographic F",
+        "en": "Orthogonalized matrix optimizers such as Muon have recently displaced AdamW as the frontier choice for language model pretraining, yet they suffer from three structural limitations: an $O(m^3)$ Newton-Schulz scaling bottleneck on CPU and wide matrices, sensitivity to non-uniform layer curvature in post-Transformer architectures, and a fixed isotropic step geometry that ignores local curvature and uphill energy dissipation. We introduce HOLON (Holographic F"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "2c3aa5cf52c05b83",
+      "publishedAt": "2026-12-26T06:22:59Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42566v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "Algebraic Positive Certificates of Schubert Structure Constants for Schubert times Two-Row Schur Polynomials",
+        "en": "Algebraic Positive Certificates of Schubert Structure Constants for Schubert times Two-Row Schur Polynomials"
+      },
+      "summary": {
+        "ko": "Manifest positivity of Schubert structure constants is a problem of wide interest in Schubert calculus. In this paper we study the special case for the multiplication of an arbitrary Schubert polynomial and a two-row Schur one and introduce the algebraic positive certificate of such a product, which rewrites the product as a positive sum of Schubert polynomials and a polynomial combination with respect to the Gröbner basis. We show that the positive certif",
+        "en": "Manifest positivity of Schubert structure constants is a problem of wide interest in Schubert calculus. In this paper we study the special case for the multiplication of an arbitrary Schubert polynomial and a two-row Schur one and introduce the algebraic positive certificate of such a product, which rewrites the product as a positive sum of Schubert polynomials and a polynomial combination with respect to the Gröbner basis. We show that the positive certif"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b2f07ce1c0a3cdc5",
+      "publishedAt": "2026-12-26T04:40:28Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.42531v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 53,
+      "title": {
+        "ko": "An Ultrafilter proof of the Polynomial van der Waerden Theorem",
+        "en": "An Ultrafilter proof of the Polynomial van der Waerden Theorem"
+      },
+      "summary": {
+        "ko": "An ultrafilter approach is developed to obtain a new proof of the polynomial extension of van der Waerden's theorem, employing the notions of tensor products and pseudo-sums of ultrafilters.",
+        "en": "An ultrafilter approach is developed to obtain a new proof of the polynomial extension of van der Waerden's theorem, employing the notions of tensor products and pseudo-sums of ultrafilters."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "6bee473bee37275e",
       "publishedAt": "2026-12-24T18:57:07Z",
@@ -7773,204 +7971,6 @@
       "summary": {
         "ko": "Random recursive sets have been used to model a wide range of fractal phenomena, but they can be slow and difficult to generate. $V$-variability address this problem by allowing these sets at most $V$ distinct shapes at each level of magnification. The formulae for the almost sure Hausdorff dimension of both classes is known, and it has been conjectured that (under mild assumptions) the $V$-variable dimension converges to the random recursive dimension as ",
         "en": "Random recursive sets have been used to model a wide range of fractal phenomena, but they can be slow and difficult to generate. $V$-variability address this problem by allowing these sets at most $V$ distinct shapes at each level of magnification. The formulae for the almost sure Hausdorff dimension of both classes is known, and it has been conjectured that (under mild assumptions) the $V$-variable dimension converges to the random recursive dimension as "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "ee08c57a00aab09f",
-      "publishedAt": "2026-11-19T12:34:46Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26022v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Conditional propagation of chaos for systems of particles with polynomial interactions",
-        "en": "Conditional propagation of chaos for systems of particles with polynomial interactions"
-      },
-      "summary": {
-        "ko": "We consider N interacting particles taking values in the real numbers and evolving in discrete time with time step 1/n. Each particle follows an individual dynamics, driven by its own noise, which depends on the total configuration via a polynomial interaction. Moreover, all particles receive the same collective perturbation. This perturbation is given by a multilinear homogeneous sum of order $ m \\geq 2$ of independent centered random fields which are eva",
-        "en": "We consider N interacting particles taking values in the real numbers and evolving in discrete time with time step 1/n. Each particle follows an individual dynamics, driven by its own noise, which depends on the total configuration via a polynomial interaction. Moreover, all particles receive the same collective perturbation. This perturbation is given by a multilinear homogeneous sum of order $ m \\geq 2$ of independent centered random fields which are eva"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "61ce1835d66d1187",
-      "publishedAt": "2026-11-19T10:46:47Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.25893v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "A very robust Ramsey theorem for hypergraph matchings",
-        "en": "A very robust Ramsey theorem for hypergraph matchings"
-      },
-      "summary": {
-        "ko": "A fundamental result in Ramsey theory due to Alon, Frankl and Lovász gives an exact formula for the $q$-colour Ramsey numbers of matchings in $r$-uniform hypergraphs: if $n\\ge\\mathsf{AFL}_r(\\mathbf{t})=(r-1)\\|\\mathbf{t}\\|_\\infty+1+\\sum_{j=1}^q(t_j-1)$ then in any $q$-edge-colouring of $K^r_n$ there is some colour $j$ with a matching of size $t_j$. We show that a very weak quasirandomness assumption suffices for this Ramsey property: we can replace $K^r_n$ ",
-        "en": "A fundamental result in Ramsey theory due to Alon, Frankl and Lovász gives an exact formula for the $q$-colour Ramsey numbers of matchings in $r$-uniform hypergraphs: if $n\\ge\\mathsf{AFL}_r(\\mathbf{t})=(r-1)\\|\\mathbf{t}\\|_\\infty+1+\\sum_{j=1}^q(t_j-1)$ then in any $q$-edge-colouring of $K^r_n$ there is some colour $j$ with a matching of size $t_j$. We show that a very weak quasirandomness assumption suffices for this Ramsey property: we can replace $K^r_n$ "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5f5a9d04ad7007bc",
-      "publishedAt": "2026-11-19T10:13:37Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.25863v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 43,
-      "title": {
-        "ko": "A note on the learning coefficient of exceptional singularities",
-        "en": "A note on the learning coefficient of exceptional singularities"
-      },
-      "summary": {
-        "ko": "We compute the learning coefficient of a polynomial neural network at a point of its neurovariety all of whose real parameters are good, and show that it equals $d/2$, with multiplicity one, where $d$ is the difference between the dimension of the parameter space and the dimension of the group of symmetries of the architecture. This is the value attained at a generic point of the neurovariety; consequently, exceptional singularities are invisible to the pa",
-        "en": "We compute the learning coefficient of a polynomial neural network at a point of its neurovariety all of whose real parameters are good, and show that it equals $d/2$, with multiplicity one, where $d$ is the difference between the dimension of the parameter space and the dimension of the group of symmetries of the architecture. This is the value attained at a generic point of the neurovariety; consequently, exceptional singularities are invisible to the pa"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "187013062612904a",
-      "publishedAt": "2026-11-19T09:39:51Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.25820v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Microscopic Probabilities for U-Statistics and Almost-Balanced Permutations",
-        "en": "Microscopic Probabilities for U-Statistics and Almost-Balanced Permutations"
-      },
-      "summary": {
-        "ko": "We estimate the probability that a vector of U-statistics lies within $C/n$ of a target in the range of typical fluctuations. For sufficiently large $C$, we prove a lower bound of the typical Gaussian order under finite variance, and a matching upper bound for bounded kernels. We show that under finite variance alone, stronger concentration may occur, and find the best possible asymptotic upper bound. Our proof is algorithmic, estimating probabilities by c",
-        "en": "We estimate the probability that a vector of U-statistics lies within $C/n$ of a target in the range of typical fluctuations. For sufficiently large $C$, we prove a lower bound of the typical Gaussian order under finite variance, and a matching upper bound for bounded kernels. We show that under finite variance alone, stronger concentration may occur, and find the best possible asymptotic upper bound. Our proof is algorithmic, estimating probabilities by c"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "2d5d939b45d133ad",
-      "publishedAt": "2026-11-19T08:56:24Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.25753v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "The Riemann Hypothesis and Prime Numbers",
-        "en": "The Riemann Hypothesis and Prime Numbers"
-      },
-      "summary": {
-        "ko": "The Riemann hypothesis is attracting a great deal of attention at present. It is one of the seven Millennium Prize Problems in mathematics, for each of which the Clay Mathematics Institute offers a prize of one million dollars. It is arguably the most important open problem in all of mathematics. Numerous results have so far been proved only under the assumption of the Riemann hypothesis. Yet the hypothesis itself sounds rather dull: it conjectures that th",
-        "en": "The Riemann hypothesis is attracting a great deal of attention at present. It is one of the seven Millennium Prize Problems in mathematics, for each of which the Clay Mathematics Institute offers a prize of one million dollars. It is arguably the most important open problem in all of mathematics. Numerous results have so far been proved only under the assumption of the Riemann hypothesis. Yet the hypothesis itself sounds rather dull: it conjectures that th"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7f0e95339c89d268",
-      "publishedAt": "2026-11-19T08:08:36Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.25693v1",
-      "category": "proof",
-      "kind": "paper",
-      "score": 45,
-      "title": {
-        "ko": "Constructible properties of minimal models",
-        "en": "Constructible properties of minimal models"
-      },
-      "summary": {
-        "ko": "We prove that, given a projective minimal model and a projective family of good minimal models, the subset of the base parametrizing fibers isomorphic (or birationally equivalent) to the given minimal model is constructible in the Zariski topology. Together with recent boundedness results for polarized log Calabi--Yau fibrations, this constructibility theorem provides new finiteness results predicted by the relative Kawamata--Morrison--Totaro cone conjectu",
-        "en": "We prove that, given a projective minimal model and a projective family of good minimal models, the subset of the base parametrizing fibers isomorphic (or birationally equivalent) to the given minimal model is constructible in the Zariski topology. Together with recent boundedness results for polarized log Calabi--Yau fibrations, this constructibility theorem provides new finiteness results predicted by the relative Kawamata--Morrison--Totaro cone conjectu"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "9342dbf934e428aa",
-      "publishedAt": "2026-11-19T08:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "category": "ai",
-      "kind": "article",
-      "score": 58,
-      "title": {
-        "ko": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-        "en": "How OpenAI’s Performance Factory keeps ChatGPT fast"
-      },
-      "summary": {
-        "ko": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-        "en": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "fd9bebbff7e69286",
-      "publishedAt": "2026-11-18T21:35:43Z",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
-      "category": "ai",
-      "kind": "article",
-      "score": 46,
-      "title": {
-        "ko": "Introducing Gemini 4 Neon",
-        "en": "Introducing Gemini 4 Neon"
-      },
-      "summary": {
-        "ko": "Introducing Gemini 4 Neon",
-        "en": "Introducing Gemini 4 Neon"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5c73732d0c0d8ab3",
-      "publishedAt": "2026-11-18T18:08:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.24846v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "Atomic MathReasoner: Instance-Level Composition of Atomic Reasoning Skills for Mathematical LLMs",
-        "en": "Atomic MathReasoner: Instance-Level Composition of Atomic Reasoning Skills for Mathematical LLMs"
-      },
-      "summary": {
-        "ko": "Most existing approaches enhance mathematical reasoning in large language models (LLMs) as a monolithic capability, despite the fact that different mathematical problems require different reasoning skills. Recent work has explored a more fine-grained perspective by decomposing mathematical reasoning into atomic skills and developing specialized modules for individual capabilities. However, how to effectively utilize these atomic abilities remains underexpl",
-        "en": "Most existing approaches enhance mathematical reasoning in large language models (LLMs) as a monolithic capability, despite the fact that different mathematical problems require different reasoning skills. Recent work has explored a more fine-grained perspective by decomposing mathematical reasoning into atomic skills and developing specialized modules for individual capabilities. However, how to effectively utilize these atomic abilities remains underexpl"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

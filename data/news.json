@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:13:09.316425Z",
+  "generatedAt": "2026-12-30T02:40:53.534948Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,94 @@
     }
   ],
   "articles": [
+    {
+      "id": "b03f6bf8d388d121",
+      "publishedAt": "2026-12-29T04:44:34Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45930v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 62,
+      "title": {
+        "ko": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models",
+        "en": "Steering Embeddings, Tilting Tokens: Reinforcement Learning for Continuous Diffusion Language Models"
+      },
+      "summary": {
+        "ko": "Continuous diffusion language models (CDLMs) now rival discrete diffusion and have scaled to billions of parameters, yet reinforcement learning (RL) post-training remains largely unexplored. We introduce reward-weighted denoising for CDLMs, a forward-process RL method that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It works with any sampler and requires only completed responses, avoiding critics, stored t",
+        "en": "Continuous diffusion language models (CDLMs) now rival discrete diffusion and have scaled to billions of parameters, yet reinforcement learning (RL) post-training remains largely unexplored. We introduce reward-weighted denoising for CDLMs, a forward-process RL method that trains the denoiser directly on freshly corrupted rollouts weighted by group-relative rewards. It works with any sampler and requires only completed responses, avoiding critics, stored t"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "5c1963fff4caf010",
+      "publishedAt": "2026-12-29T01:31:41Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45749v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications",
+        "en": "A Tutorial on Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications"
+      },
+      "summary": {
+        "ko": "Many machine learning systems must satisfy competing objectives. A recommender balances engagement against long-term satisfaction, while a language model may need to forget selected information without losing other capabilities. A weighted sum is a common starting point, but its weights can be costly to tune, and it can miss Pareto-optimal solutions on nonconvex fronts. This tutorial connects the geometry of Pareto optimality and stationarity to the design",
+        "en": "Many machine learning systems must satisfy competing objectives. A recommender balances engagement against long-term satisfaction, while a language model may need to forget selected information without losing other capabilities. A weighted sum is a common starting point, but its weights can be costly to tune, and it can miss Pareto-optimal solutions on nonconvex fronts. This tutorial connects the geometry of Pareto optimality and stationarity to the design"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "478df0e476c0a47f",
+      "publishedAt": "2026-12-28T22:50:54Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45639v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 58,
+      "title": {
+        "ko": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+        "en": "A Framework for Prompt Optimization and Translation Across Foundation Models"
+      },
+      "summary": {
+        "ko": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation ",
+        "en": "Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic contract and an interface contract under bounded regression risk. We propose a governed, hierarchical adaptation "
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ab9503d7dfec50a8",
+      "publishedAt": "2026-12-28T21:52:46Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.45595v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 61,
+      "title": {
+        "ko": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
+        "en": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models"
+      },
+      "summary": {
+        "ko": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text. ATOM represents each atom with a single element token and uses the model's existing rotary position embeddings to encode its location in space. Differences in rotary positions encode interatomic displacements, while a structure-aware mask allows bidirectio",
+        "en": "We introduce ATOM (Atomic Tokenization of Matter), a simple and versatile extension that enables a pretrained large language model to process three-dimensional atomic coordinates directly alongside text. ATOM represents each atom with a single element token and uses the model's existing rotary position embeddings to encode its location in space. Differences in rotary positions encode interatomic displacements, while a structure-aware mask allows bidirectio"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "626a9cf1fa76876d",
       "publishedAt": "2026-12-27T14:50:31Z",
@@ -7883,94 +7971,6 @@
       "summary": {
         "ko": "We show that Euler up-down numbers enumerate isoclasses of representations arising from quiver Grassmannians which provide an explicit realization of PBW degenerate flag varieties. Using this geometric realization, we derive several formulas connecting Euler up-down numbers, median Genocchi numbers, and Motzkin numbers. We also define a new $q$-analogue of Euler up-down numbers and derive several formulas for these polynomials. We describe a natural poset ",
         "en": "We show that Euler up-down numbers enumerate isoclasses of representations arising from quiver Grassmannians which provide an explicit realization of PBW degenerate flag varieties. Using this geometric realization, we derive several formulas connecting Euler up-down numbers, median Genocchi numbers, and Motzkin numbers. We also define a new $q$-analogue of Euler up-down numbers and derive several formulas for these polynomials. We describe a natural poset "
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "d09d5ad7a5714f3b",
-      "publishedAt": "2026-11-19T14:06:15Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26149v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Prime-Power Expansions and Boundary Corrections for the Secular Coefficients of Riemann-Zero Windows",
-        "en": "Prime-Power Expansions and Boundary Corrections for the Secular Coefficients of Riemann-Zero Windows"
-      },
-      "summary": {
-        "ko": "We study the secular coefficients of characteristic polynomials attached to finite windows of zeros of the Riemann zeta function, mapped onto the unit circle. Starting from the Riemann-von Mangoldt formula and Newton's identities, we derive a symmetric prime-power model for their generating function. The model carries an explicit boundary factor $(1-w)^{-ΔS}$, where $ΔS$ is the variation of $S(t)$ across the window. The boundary correction is determined by",
-        "en": "We study the secular coefficients of characteristic polynomials attached to finite windows of zeros of the Riemann zeta function, mapped onto the unit circle. Starting from the Riemann-von Mangoldt formula and Newton's identities, we derive a symmetric prime-power model for their generating function. The model carries an explicit boundary factor $(1-w)^{-ΔS}$, where $ΔS$ is the variation of $S(t)$ across the window. The boundary correction is determined by"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "f1c10b37dee64593",
-      "publishedAt": "2026-11-19T13:39:38Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26110v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Hilbert functions over the exterior algebra and f-vectors in higher rank III: Lattice points of the Kozlov polytope",
-        "en": "Hilbert functions over the exterior algebra and f-vectors in higher rank III: Lattice points of the Kozlov polytope"
-      },
-      "summary": {
-        "ko": "Let $E$ be the exterior algebra on $n$ generators and $F=\\bigoplus_{i=1}^r Eg_i$ a graded free $E$-module with $°g_i=d_i$. Part I of this series identified the convex hull of the Hilbert functions of the quotients $F/M$, $M$ a proper monomial submodule, as the Kozlov polytope $\\mathrm{Koz}(n;\\mathbf{d})$, a Minkowski sum of shifted Kozlov simplices, and described its vertices at rank two, conjecturing its facets there; Part II counted the Hilbert functions",
-        "en": "Let $E$ be the exterior algebra on $n$ generators and $F=\\bigoplus_{i=1}^r Eg_i$ a graded free $E$-module with $°g_i=d_i$. Part I of this series identified the convex hull of the Hilbert functions of the quotients $F/M$, $M$ a proper monomial submodule, as the Kozlov polytope $\\mathrm{Koz}(n;\\mathbf{d})$, a Minkowski sum of shifted Kozlov simplices, and described its vertices at rank two, conjecturing its facets there; Part II counted the Hilbert functions"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "4dc842acb63ceb34",
-      "publishedAt": "2026-11-19T13:06:46Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26063v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "Exponential generating functions of multiple polylogarithms at arbitrary integer indices",
-        "en": "Exponential generating functions of multiple polylogarithms at arbitrary integer indices"
-      },
-      "summary": {
-        "ko": "We give an explicit formula expressing any finite product of depth-one polylogarithms at arbitrary integer indices as a $\\mathbb{Q}$-linear combination of shuffle-type multivariable multiple polylogarithms. The proof starts with an exponential generating function. For any fixed positive multi-index $\\mathbf{s}=(s_1,\\ldots,s_r)$, the substitution $z_i\\mapsto z_i\\exp(x_1+\\cdots+x_i)$ in the corresponding shuffle-type multiple polylogarithm yields the exponen",
-        "en": "We give an explicit formula expressing any finite product of depth-one polylogarithms at arbitrary integer indices as a $\\mathbb{Q}$-linear combination of shuffle-type multivariable multiple polylogarithms. The proof starts with an exponential generating function. For any fixed positive multi-index $\\mathbf{s}=(s_1,\\ldots,s_r)$, the substitution $z_i\\mapsto z_i\\exp(x_1+\\cdots+x_i)$ in the corresponding shuffle-type multiple polylogarithm yields the exponen"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "27000a4f6bd13a2a",
-      "publishedAt": "2026-11-19T12:39:00Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26028v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 40,
-      "title": {
-        "ko": "On the dimension of $V$-variable fractals",
-        "en": "On the dimension of $V$-variable fractals"
-      },
-      "summary": {
-        "ko": "Random recursive sets have been used to model a wide range of fractal phenomena, but they can be slow and difficult to generate. $V$-variability address this problem by allowing these sets at most $V$ distinct shapes at each level of magnification. The formulae for the almost sure Hausdorff dimension of both classes is known, and it has been conjectured that (under mild assumptions) the $V$-variable dimension converges to the random recursive dimension as ",
-        "en": "Random recursive sets have been used to model a wide range of fractal phenomena, but they can be slow and difficult to generate. $V$-variability address this problem by allowing these sets at most $V$ distinct shapes at each level of magnification. The formulae for the almost sure Hausdorff dimension of both classes is known, and it has been conjectured that (under mild assumptions) the $V$-variable dimension converges to the random recursive dimension as "
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:43:17.680444Z",
+  "generatedAt": "2027-01-02T02:41:17.173103Z",
   "demo": false,
   "health": {
-    "ok": 8,
-    "failed": 0
+    "ok": 7,
+    "failed": 1
   },
   "sources": [
     {
@@ -58,6 +58,182 @@
     }
   ],
   "articles": [
+    {
+      "id": "2161b01a5b9f70cf",
+      "publishedAt": "2026-12-31T18:26:45Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.51080v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 54,
+      "title": {
+        "ko": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies",
+        "en": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies"
+      },
+      "summary": {
+        "ko": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical physics of two quantum gases with equidistant levels. The function of the first kind is the grand partition function of a Bose gas; that of the second kind is the discrete Mellin transform of the inverse of",
+        "en": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical physics of two quantum gases with equidistant levels. The function of the first kind is the grand partition function of a Bose gas; that of the second kind is the discrete Mellin transform of the inverse of"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "ddec19fced6801ee",
+      "publishedAt": "2026-12-31T17:08:23Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50916v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 70,
+      "title": {
+        "ko": "Report on the first Jane Street Math+AI Workshop",
+        "en": "Report on the first Jane Street Math+AI Workshop"
+      },
+      "summary": {
+        "ko": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities. This report, inspired by Oberwolfach Reports, compiles thirteen mathematical articles, ranging from traditional papers to non-traditional contributions, which showcase some of the work done during the two weeks. Also included ar",
+        "en": "From November 30 to December 11, 2026, a group of 18 mathematicians in algebraic geometry and algebraic topology gathered at Jane Street in New York to explore interactions between mathematics research and advanced AI capabilities. This report, inspired by Oberwolfach Reports, compiles thirteen mathematical articles, ranging from traditional papers to non-traditional contributions, which showcase some of the work done during the two weeks. Also included ar"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "009a1a45f0ed0508",
+      "publishedAt": "2026-12-31T16:23:44Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50818v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 67,
+      "title": {
+        "ko": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms",
+        "en": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms"
+      },
+      "summary": {
+        "ko": "Language models can write optimization algorithms, but in the usual loop every change costs a call. We present SwarmRefine, which separates writing from refining: the model only proposes algorithms, and a swarm of agents---programs with no language model, one per core---refines them without another call. The agents repair what does not run, test promising algorithms more and search their parameter values, first apart, then together. On the BBOB functions i",
+        "en": "Language models can write optimization algorithms, but in the usual loop every change costs a call. We present SwarmRefine, which separates writing from refining: the model only proposes algorithms, and a swarm of agents---programs with no language model, one per core---refines them without another call. The agents repair what does not run, test promising algorithms more and search their parameter values, first apart, then together. On the BBOB functions i"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "cf821ca4c518ea5a",
+      "publishedAt": "2026-12-31T15:16:52Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50677v1",
+      "category": "mathai",
+      "kind": "paper",
+      "score": 56,
+      "title": {
+        "ko": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+        "en": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks"
+      },
+      "summary": {
+        "ko": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feed",
+        "en": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution: an agent that iteratively explores the Pareto frontier of a problem can reveal trends, trade-offs, and knowledge gaps in the solution space. However, it is unclear what kind of feed"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "05843df97bf20bf6",
+      "publishedAt": "2026-12-31T14:44:26Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50611v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "Positivity of the $g$-polynomial",
+        "en": "Positivity of the $g$-polynomial"
+      },
+      "summary": {
+        "ko": "We prove Speyer's conjecture on the nonnegativity of the coefficients of the $g$-polynomial for arbitrary matroids. We reduce the conjecture to a topological vanishing statement for the product of the Bergman fans of the matroid and its dual, by applying Grothendieck weights on the permutohedral variety to the tautological classes of matroids defined by Berget, Eur, Spink, and Tseng. For matroids realizable over a field of arbitrary characteristic, we prov",
+        "en": "We prove Speyer's conjecture on the nonnegativity of the coefficients of the $g$-polynomial for arbitrary matroids. We reduce the conjecture to a topological vanishing statement for the product of the Bergman fans of the matroid and its dual, by applying Grothendieck weights on the permutohedral variety to the tautological classes of matroids defined by Berget, Eur, Spink, and Tseng. For matroids realizable over a field of arbitrary characteristic, we prov"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "aa3199548c595ba5",
+      "publishedAt": "2026-12-31T14:43:19Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50609v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 40,
+      "title": {
+        "ko": "A Multicomponent Lee-Yang Theorem",
+        "en": "A Multicomponent Lee-Yang Theorem"
+      },
+      "summary": {
+        "ko": "We prove a multicomponent Lee-Yang theorem for radial single-spin measures under the maximum coupling condition $J_{ij}^{(1)}\\geq\\max_{2\\leqα\\leq N}|J_{ij}^{(α)}|$. The single-spin Lee-Yang condition is imposed after multiplication by a Gaussian weight determined by the couplings. In particular, we obtain the Lee-Yang theorem for the classical $O(N)$ model on arbitrary finite graphs for every $N\\geq 2$.",
+        "en": "We prove a multicomponent Lee-Yang theorem for radial single-spin measures under the maximum coupling condition $J_{ij}^{(1)}\\geq\\max_{2\\leqα\\leq N}|J_{ij}^{(α)}|$. The single-spin Lee-Yang condition is imposed after multiplication by a Gaussian weight determined by the couplings. In particular, we obtain the Lee-Yang theorem for the classical $O(N)$ model on arbitrary finite graphs for every $N\\geq 2$."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "74ba612b154cea8e",
+      "publishedAt": "2026-12-31T14:29:25Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50584v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "Categories of matrix factorizations for (-1)-shifted potentials",
+        "en": "Categories of matrix factorizations for (-1)-shifted potentials"
+      },
+      "summary": {
+        "ko": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$. We then prove an equivalence between a quotient of this dg-category and the affine singularity category of Toën--Vezzosi, in the style of Orlov's theorem relating matrix factorizations and singularity categories for classical affine Landau--Ginzburg models.",
+        "en": "We construct a derived dg-category of matrix factorizations associated to an affine derived scheme Spec(A) and a cohomology class $f\\in H^{-1}(A)$. We then prove an equivalence between a quotient of this dg-category and the affine singularity category of Toën--Vezzosi, in the style of Orlov's theorem relating matrix factorizations and singularity categories for classical affine Landau--Ginzburg models."
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
+    {
+      "id": "b1b984a749d87ae0",
+      "publishedAt": "2026-12-31T14:26:46Z",
+      "source": "arXiv",
+      "url": "https://arxiv.org/abs/2612.50578v1",
+      "category": "math",
+      "kind": "paper",
+      "score": 43,
+      "title": {
+        "ko": "A coupled Brenier--Strassen Theorem for martingale transport with price impact",
+        "en": "A coupled Brenier--Strassen Theorem for martingale transport with price impact"
+      },
+      "summary": {
+        "ko": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone tr",
+        "en": "We construct optimal couplings and superhedging strategies for the one-period price-impact martingale optimal transport (PIMOT) problem introduced in Baytaktar et al. (2026). In this problem, the martingale constraint is replaced by a penalty on the deviation from martingality. For sufficiently small impact, we establish a Brenier--Strassen type theorem in the spirit of Gozlan and Juillet (2018), whereby every optimal coupling decomposes into a monotone tr"
+      },
+      "impact": {
+        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
+        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
+      },
+      "languageQuality": "source-only"
+    },
     {
       "id": "fc74be25c7420602",
       "publishedAt": "2026-12-30T21:09:23Z",
@@ -7795,182 +7971,6 @@
       "summary": {
         "ko": "Generative AI",
         "en": "Generative AI"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "7ad44f990f0c53ef",
-      "publishedAt": "2026-11-20T10:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "category": "ai",
-      "kind": "article",
-      "score": 39,
-      "title": {
-        "ko": "Combatting adversarial distillation",
-        "en": "Combatting adversarial distillation"
-      },
-      "summary": {
-        "ko": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-        "en": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "70cee396dc1bb02a",
-      "publishedAt": "2026-11-20T06:44:08Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.27204v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 46,
-      "title": {
-        "ko": "Rigidity in the Lichnerowicz inequality for word-length semigroups",
-        "en": "Rigidity in the Lichnerowicz inequality for word-length semigroups"
-      },
-      "summary": {
-        "ko": "We give an operator-algebraic characterization of Cayley graphs that are partial cubes, that is, embed isometrically into a hypercube. More precisely, noncommutative versions of the Lichnerowicz inequality control the spectral gap of the generator of a quantum Markov semigroup by the constant in the complete $Γ_2$-criterion of Junge and Zeng or the constant in the geometric Ricci criterion of Junge, LaRacuente and Li. We show that for word-length semigroup",
-        "en": "We give an operator-algebraic characterization of Cayley graphs that are partial cubes, that is, embed isometrically into a hypercube. More precisely, noncommutative versions of the Lichnerowicz inequality control the spectral gap of the generator of a quantum Markov semigroup by the constant in the complete $Γ_2$-criterion of Junge and Zeng or the constant in the geometric Ricci criterion of Junge, LaRacuente and Li. We show that for word-length semigroup"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "e6aece750c5103dd",
-      "publishedAt": "2026-11-20T04:39:22Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.27113v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 53,
-      "title": {
-        "ko": "The $n!$ theorem via quaternionic rotation of Cherednik algebras",
-        "en": "The $n!$ theorem via quaternionic rotation of Cherednik algebras"
-      },
-      "summary": {
-        "ko": "We give a proof of the $n!$ theorem based on the representation theory of Cherednik algebras and an analog of the rotation of complex structures arising from an action of the quaternions.",
-        "en": "We give a proof of the $n!$ theorem based on the representation theory of Cherednik algebras and an analog of the rotation of complex structures arising from an action of the quaternions."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "703bf0184752054a",
-      "publishedAt": "2026-11-20T01:51:40Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26974v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "Calabi-Yau at 50: mathematical discovery in the age of AI",
-        "en": "Calabi-Yau at 50: mathematical discovery in the age of AI"
-      },
-      "summary": {
-        "ko": "Using the golden jubilee of Yau's proof of the Calabi conjecture as a spring-board, we discuss how the dataset of Calabi-Yau manifolds brought together mathematicians and physicists since the 1980s, and then further brought in the world of machine-learning and AI since 2017. We give a historical account on the growth of the field of ``AI-assisted mathematics'' in the last decade, and comment on what culminated in 2026 as perhaps the most dramatic year in t",
-        "en": "Using the golden jubilee of Yau's proof of the Calabi conjecture as a spring-board, we discuss how the dataset of Calabi-Yau manifolds brought together mathematicians and physicists since the 1980s, and then further brought in the world of machine-learning and AI since 2017. We give a historical account on the growth of the field of ``AI-assisted mathematics'' in the last decade, and comment on what culminated in 2026 as perhaps the most dramatic year in t"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c9ded8196c1bc41b",
-      "publishedAt": "2026-11-20T00:45:11Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26934v1",
-      "category": "math",
-      "kind": "paper",
-      "score": 50,
-      "title": {
-        "ko": "On generation of the coefficient field of a primitive HMF by a single Fourier coefficient: An application of Nekovář's Theorem",
-        "en": "On generation of the coefficient field of a primitive HMF by a single Fourier coefficient: An application of Nekovář's Theorem"
-      },
-      "summary": {
-        "ko": "Let $f$ be a non-CM primitive Hilbert modular form (HMF) over a totally real number field, of parallel even weight $k\\geq 2$, with coefficient field $E_f$, and let $F_f \\subseteq E_f$ denote the field fixed by the inner twists of $f$. In this article, we establish an analogue of Ribet's large image theorem for the residual Galois representations associated with $f$, by applying Nekovář's large image theorem (cf.~\\cite[Theorem B.5.2]{Nek12}) to the automorp",
-        "en": "Let $f$ be a non-CM primitive Hilbert modular form (HMF) over a totally real number field, of parallel even weight $k\\geq 2$, with coefficient field $E_f$, and let $F_f \\subseteq E_f$ denote the field fixed by the inner twists of $f$. In this article, we establish an analogue of Ribet's large image theorem for the residual Galois representations associated with $f$, by applying Nekovář's large image theorem (cf.~\\cite[Theorem B.5.2]{Nek12}) to the automorp"
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "8145fefb47ff1ca9",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "category": "ai",
-      "kind": "article",
-      "score": 53,
-      "title": {
-        "ko": "Hebbia sees improvements in financial research with GPT-6 Astra",
-        "en": "Hebbia sees improvements in financial research with GPT-6 Astra"
-      },
-      "summary": {
-        "ko": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-        "en": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "c1a2af93db54bfcf",
-      "publishedAt": "2026-11-20T00:00:00Z",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "category": "ai",
-      "kind": "article",
-      "score": 50,
-      "title": {
-        "ko": "Can AI help scientists identify promising drug candidates?",
-        "en": "Can AI help scientists identify promising drug candidates?"
-      },
-      "summary": {
-        "ko": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-        "en": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-      },
-      "impact": {
-        "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
-        "en": "Only a title or short abstract was available in the public feed; consult the source before drawing research conclusions."
-      },
-      "languageQuality": "source-only"
-    },
-    {
-      "id": "5c43d5088517726c",
-      "publishedAt": "2026-11-19T18:20:01Z",
-      "source": "arXiv",
-      "url": "https://arxiv.org/abs/2611.26545v1",
-      "category": "mathai",
-      "kind": "paper",
-      "score": 64,
-      "title": {
-        "ko": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models",
-        "en": "The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models"
-      },
-      "summary": {
-        "ko": "Linear probes are the cheapest LLM lie detectors but often fail to transfer across kinds of lie. Label-free directions from honest and deceptive role-play are untested at 70B scale and on lies about knowledge, where a lie and an honest denial can be identical. We widen a published persona bank with roles that deny knowledge they have, plus honest counterparts. At each model's middle layer the resulting persona direction ranks lies across Liars' Bench bette",
-        "en": "Linear probes are the cheapest LLM lie detectors but often fail to transfer across kinds of lie. Label-free directions from honest and deceptive role-play are untested at 70B scale and on lies about knowledge, where a lie and an honest denial can be identical. We widen a published persona bank with roles that deny knowledge they have, plus honest counterparts. At each model's middle layer the resulting persona direction ranks lies across Liars' Bench bette"
       },
       "impact": {
         "ko": "원문과 논문을 확인하여 연구의 의미와 검증 상태를 판단하세요.",
